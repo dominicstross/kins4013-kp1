@@ -1,0 +1,195 @@
+{
+  "id": "back-squat",
+  "title": "Barbell Back Squat",
+  "category": "Squat Series",
+  "seriesOrder": 1,
+  "summarySheet": {
+    "primaryPattern": "Bilateral Knee-Dominant Squat",
+    "primaryAgonists": "Quadriceps femoris (Rectus femoris, Vastus lateralis, Vastus medialis, Vastus intermedius), Gluteus maximus",
+    "synergists": "Adductor magnus (posterior fibers), Hamstring complex (dynamic co-contraction), Soleus",
+    "stabilizers": "Erector spinae, Core cylinder (Transverse abdominis, Diaphragm, Obliques, Pelvic floor), Middle/Lower trapezius, Rhomboids",
+    "keyCues": [
+      "Tripod foot rooting (equal pressure across 1st MTP, 5th MTP, and calcaneus)",
+      "Establish 360-degree intra-abdominal pressure (IAP) before initiating descent",
+      "Break at the hips and knees simultaneously while keeping the bar centered over the midfoot",
+      "Drive upward into the bar while pushing the floor away evenly"
+    ]
+  },
+  "tabs": {
+    "execution": {
+      "videoUrl": "https://www.youtube-nocookie.com/embed/bEv6CCg2BC8",
+      "posters": [
+        {
+          "phase": "1. Setup & Unrack",
+          "img": "https://placehold.co/600x400/2a3b4c/ffffff?text=1.+Setup+%2F+Walkout",
+          "caption": "Bar secured firmly on upper traps (high-bar) or posterior deltoids (low-bar). Neutral spine, elbows tucked slightly under bar, 360-degree brace set."
+        },
+        {
+          "phase": "2. Bottom / Amortization",
+          "img": "https://placehold.co/600x400/2a3b4c/ffffff?text=2.+Bottom+%2F+Depth",
+          "caption": "Hip crease below top of patella (parallel or below). Knees tracking in line with toes, heels firmly planted, neutral torso-to-shin angle."
+        },
+        {
+          "phase": "3. Lockout",
+          "img": "https://placehold.co/600x400/2a3b4c/ffffff?text=3.+Terminal+Lockout",
+          "caption": "Full, simultaneous hip and knee extension. Ribs stacked directly over pelvis without excessive lumbar hyperextension."
+        }
+      ],
+      "cues": {
+        "setup": [
+          "Set rack J-hooks at mid-sternum height so you never have to rise onto your toes to unrack.",
+          "Grip the bar symmetrically, pull shoulder blades together and down to create a rigid muscular 'shelf' across the upper back.",
+          "Take a controlled 2-to-3 step walkout, setting feet roughly shoulder-width apart with 15–30° outward toe flare."
+        ],
+        "execution": [
+          "Inhale deeply into the abdomen and lock the ribcage down before unlocking hips and knees together.",
+          "Control the eccentric descent while tracking knees out over the 2nd and 3rd toes.",
+          "Maintain full foot contact—avoid rocking forward onto toes or rolling onto the medial arch.",
+          "Drive straight up out of the bottom, keeping the chest and hips rising at the same relative rate."
+        ]
+      },
+      "formativeCheck": {
+        "id": "fc-exec-1",
+        "question": "Where should the vertical projection of the barbell remain relative to the base of support throughout a mechanically efficient back squat?",
+        "options": [
+          "Directly over the anterior border of the toes",
+          "Centered directly over the midfoot",
+          "Posterior to the calcaneus (heel)",
+          "Shifting from the toes at the top to the heels at the bottom"
+        ],
+        "correctIndex": 1,
+        "rationale": "Keeping the combined center of mass of the lifter and barbell directly over the midfoot maintains balance, optimizes force transfer into the ground, and prevents excessive tipping torque at either the hips or ankles."
+      }
+    },
+    "biomechanics": {
+      "plane": "Sagittal (with Transverse/Frontal stabilization at the hips)",
+      "kineticChain": "Closed Kinetic Chain (CKC)",
+      "leverClass": "3rd Class Lever (Knee and Hip Joint Axes)",
+      "muscles": {
+        "agonists": [
+          "Quadriceps Femoris (Rectus Femoris, Vastus Lateralis, Vastus Medialis, Vastus Intermedius)",
+          "Gluteus Maximus"
+        ],
+        "synergists": [
+          "Adductor Magnus (especially out of the bottom hole)",
+          "Hamstring Complex (isometric/stabilizing role via Lombard's Paradox)",
+          "Soleus & Gastrocnemius"
+        ],
+        "stabilizers": [
+          "Erector Spinae (isometric spinal extension torque)",
+          "Transverse Abdominis, Internal/External Obliques (IAP bracing)",
+          "Upper/Middle Trapezius & Rhomboids (bar shelf integrity)"
+        ]
+      },
+      "interactiveWidget": {
+        "type": "moment-arm-slider",
+        "title": "Bar Drift & External Torque Explorer",
+        "description": "Observe how forward bar drift off the midfoot shifts the external moment arm, increasing lumbar flexion torque and shear demands at L4-S1."
+      },
+      "formativeCheck": {
+        "id": "fc-bio-1",
+        "question": "How does transitioning from a high-bar squat to a low-bar squat typically alter the external moment arms at the knee and hip joints?",
+        "options": [
+          "Increases the knee moment arm and decreases the hip moment arm",
+          "Increases the hip moment arm (more forward torso lean) and decreases the knee moment arm",
+          "Eliminates external torque at both the hip and knee joints",
+          "Converts the squat into an Open Kinetic Chain exercise"
+        ],
+        "correctIndex": 1,
+        "rationale": "Placing the bar lower on the posterior deltoids requires a more inclined torso to keep the bar over the midfoot. This shifts the hips farther behind the bar, lengthening the hip moment arm and shortening the knee moment arm."
+      }
+    },
+    "analysis": {
+      "missteps": [
+        {
+          "fault": "Dynamic Knee Valgus (Medial Collapse)",
+          "cause": "Weak hip abductors/external rotators (gluteus medius), limited ankle dorsiflexion, or motor control deficit under fatigue.",
+          "correction": "Cue 'spread the floor with your feet' or use a light mini-band around the knees for reactive neuromuscular training (RNT)."
+        },
+        {
+          "fault": "'Good Morning' Squat (Hips Rise Faster Than Chest)",
+          "cause": "Quadriceps fatigue relative to posterior chain strength, or loss of upper-back rigidity causing forward bar drift.",
+          "correction": "Incorporate tempo/pause squats or pin squats to reinforce upright torso positioning out of the bottom."
+        },
+        {
+          "fault": "Butt Wink (Posterior Pelvic Tilt at Depth)",
+          "cause": "Descending past active hip flexion capacity, restricted ankle dorsiflexion, or suboptimal stance width for hip morphology.",
+          "correction": "Adjust stance width/toe angle, elevate heels slightly (or wear lifting shoes), or constrain depth just above the tilt threshold."
+        }
+      ],
+      "formativeCheck": {
+        "id": "fc-err-1",
+        "question": "During the concentric ascent of a heavy back squat, a lifter's hips shoot upward noticeably faster than their shoulders. Which primary strategy best addresses this mechanical breakdown?",
+        "options": [
+          "Switch to a narrower stance to maximize forward knee travel",
+          "Build quadriceps strength and upper-back rigidity using pause squats and front squats",
+          "Instruct the lifter to look straight down at their toes",
+          "Eliminate intra-abdominal bracing so the torso can flex freely"
+        ],
+        "correctIndex": 1,
+        "rationale": "When hips rise prematurely, the lifter instinctively shifts the load off fatigued quadriceps onto the stronger posterior chain—lengthening the lumbar moment arm. Strengthening the quads and upper back maintains a consistent torso angle."
+      }
+    },
+    "applications": {
+      "everyday": "Standing up from low chairs, getting off the floor, and safely picking up heavy objects without rounding the lower back.",
+      "tactical": "Standing up under heavy armor/packs, breaching/lifting maneuvers, and sustaining lower-body structural resilience during long shifts.",
+      "performance": "Foundational driver of vertical ground reaction force, jump height, sprint acceleration, and lower-extremity bone mineral density.",
+      "progressions": [
+        {
+          "level": "Regression (Motor Pattern / Rehab)",
+          "exercise": "Box Squat to Target Height / Goblet Squat with Heel Elevation"
+        },
+        {
+          "level": "Baseline (Health & Foundation)",
+          "exercise": "Barbell High-Bar Back Squat"
+        },
+        {
+          "level": "Progression (Athletic Performance)",
+          "exercise": "Tempo/Pause Back Squat or Accommodating Resistance (Bands/Chains)"
+        }
+      ]
+    }
+  },
+  "summativeAssessment": {
+    "title": "Comprehensive Module Assessment",
+    "instructions": "Complete all questions below. Rationales and scores will be unlocked once you click 'Submit Assessment'.",
+    "questions": [
+      {
+        "id": "sum-1",
+        "question": "Which combination of joint motions occurs simultaneously during the concentric (ascent) phase of a barbell back squat?",
+        "options": [
+          "Hip flexion, knee flexion, ankle dorsiflexion",
+          "Hip extension, knee extension, ankle plantarflexion",
+          "Hip abduction, knee flexion, ankle inversion",
+          "Hip extension, knee flexion, ankle dorsiflexion"
+        ],
+        "correctIndex": 1,
+        "rationale": "Standing up out of the bottom of a closed-chain squat requires simultaneous extension of the hip and knee joints alongside ankle plantarflexion as the shins return to vertical."
+      },
+      {
+        "id": "sum-2",
+        "question": "Why is the Valsalva maneuver (360-degree intra-abdominal pressure) commonly taught for loaded barbell back squats?",
+        "options": [
+          "It relaxes the erector spinae so the spine can flex more easily",
+          "It increases trunk stiffness and creates an anterior fluid/air column that stabilizes the lumbar spine under axial compression",
+          "It decreases lower-body muscle recruitment to conserve energy",
+          "It shifts the center of mass toward the toes"
+        ],
+        "correctIndex": 1,
+        "rationale": "Building circumferential intra-abdominal pressure creates pneumatic rigidity inside the abdominal cavity, unloading spinal discs and helping transfer force efficiently from the legs to the barbell."
+      },
+      {
+        "id": "sum-3",
+        "question": "A lifter with limited ankle dorsiflexion consistently shifts their weight onto their toes and leans excessively forward at the bottom of the squat. Which immediate adjustment best improves their mechanics?",
+        "options": [
+          "Place small plates (or lifting wedges) under the heels to artificially increase available ankle range of motion",
+          "Have them perform squats barefoot on a soft foam pad",
+          "Instruct them to narrow their stance until their feet touch",
+          "Force them to keep their knees completely behind their toes at all costs"
+        ],
+        "correctIndex": 0,
+        "rationale": "Elevating the heels places the ankle in slight relative plantarflexion, freeing up functional dorsiflexion capacity so the knees can track forward and the torso can remain more upright."
+      }
+    ]
+  }
+}

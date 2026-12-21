@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise Instruction Engine</title>
+  <link rel="stylesheet" href="viewer.css">
+</head>
+<body>
+
+  <!-- Top App Bar -->
+  <header class="app-header">
+    <div class="header-left">
+      <button class="menu-toggle" id="btn-toggle-sidebar" aria-label="Toggle Navigation">☰ Index</button>
+      <h1 class="app-title" id="module-header-title">Loading Module...</h1>
+    </div>
+    <button class="btn-print" onclick="window.print()">
+      <span>⎙</span> Print / Save Cue Card (PDF)
+    </button>
+  </header>
+
+  <div class="app-layout">
+    <!-- Collapsible Sidebar -->
+    <aside class="sidebar" id="app-sidebar">
+      <h3>Course Modules</h3>
+      <ul class="sidebar-list">
+        <li class="sidebar-item"><a href="viewer.html?id=squat">Back Squat</a></li>
+        <li class="sidebar-item active"><a href="viewer.html?id=rdl">Barbell RDL</a></li>
+        <li class="sidebar-item"><a href="viewer.html?id=bench">Barbell Bench Press</a></li>
+        <li class="sidebar-item"><a href="viewer.html?id=overhead-press">Overhead Press</a></li>
+      </ul>
+    </aside>
+
+    <!-- Main Dynamic Viewer Area -->
+    <main class="main-content">
+      
+      <!-- PRINT ONLY CONTAINER: Shown solely when window.print() is executed -->
+      <section class="print-only-summary" id="print-cue-card"></section>
+
+      <!-- TAB NAVIGATION -->
+      <nav class="tabs-nav" role="tablist">
+        <button class="tab-btn active" data-tab="tab-execution">1. Execution & Cues</button>
+        <button class="tab-btn" data-tab="tab-biomechanics">2. Biomechanics & Torque</button>
+        <button class="tab-btn" data-tab="tab-analysis">3. Error Analysis</button>
+        <button class="tab-btn" data-tab="tab-applications">4. Applications & Exam</button>
+      </nav>
+
+      <!-- TAB 1: EXECUTION -->
+      <section id="tab-execution" class="tab-panel active">
+        <div class="card">
+          <h2>Technical Demonstration</h2>
+          <div class="video-responsive" id="video-container"></div>
+          
+          <h2>3-Frame Movement Sequence</h2>
+          <div class="poster-grid" id="poster-container"></div>
+
+          <div class="split-grid">
+            <div>
+              <h3>Setup Checkpoints</h3>
+              <ul class="bullet-list" id="cues-setup"></ul>
+            </div>
+            <div>
+              <h3>Execution Cues</h3>
+              <ul class="bullet-list" id="cues-execution"></ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="assessment-box" id="formative-exec"></div>
+      </section>
+
+      <!-- TAB 2: BIOMECHANICS & ANATOMY -->
+      <section id="tab-biomechanics" class="tab-panel">
+        <div class="card">
+          <h2>Kinesiological Classification</h2>
+          <table class="data-table">
+            <tr>
+              <th>Plane of Motion</th>
+              <td id="bio-plane"></td>
+            </tr>
+            <tr>
+              <th>Kinetic Chain</th>
+              <td id="bio-chain"></td>
+            </tr>
+            <tr>
+              <th>Lever System</th>
+              <td id="bio-lever"></td>
+            </tr>
+          </table>
+
+          <h2>Functional Muscle Actions</h2>
+          <div class="split-grid">
+            <div>
+              <h3>Prime Movers (Agonists)</h3>
+              <ul class="bullet-list" id="bio-agonists"></ul>
+              <h3 style="margin-top:1rem;">Synergists</h3>
+              <ul class="bullet-list" id="bio-synergists"></ul>
+            </div>
+            <div>
+              <h3>Stabilizers (Neutralizers/Fixators)</h3>
+              <ul class="bullet-list" id="bio-stabilizers"></ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Simulation Container -->
+        <div class="card interactive-sim-container">
+          <h2>Interactive Moment Arm Explorer</h2>
+          <div class="simulator-box">
+            <p>Simulate the effect of horizontal bar drift off the thighs on lumbar moment arm & shear force (assuming 100 kg system load):</p>
+            <div class="sim-slider-row">
+              <label for="bar-drift-slider">Bar Drift (cm):</label>
+              <input type="range" id="bar-drift-slider" min="0" max="15" value="1" step="0.5">
+              <span id="drift-val" style="font-weight:700;">1.0 cm</span>
+            </div>
+            <div class="sim-metrics">
+              <div class="metric-card">
+                <div class="val" id="metric-moment-arm">26.0 cm</div>
+                <div class="lbl">Total L4/S1 Moment Arm</div>
+              </div>
+              <div class="metric-card">
+                <div class="val" id="metric-torque">255 N·m</div>
+                <div class="lbl">External Flexion Torque</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="assessment-box" id="formative-bio"></div>
+      </section>
+
+      <!-- TAB 3: ERROR ANALYSIS -->
+      <section id="tab-analysis" class="tab-panel">
+        <div class="card">
+          <h2>Common Technical Missteps & Corrective Constraints</h2>
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Observed Fault</th>
+                <th>Underlying Root Cause</th>
+                <th>Corrective Drill / Constraint</th>
+              </tr>
+            </thead>
+            <tbody id="missteps-body"></tbody>
+          </table>
+        </div>
+
+        <div class="assessment-box" id="formative-err"></div>
+      </section>
+
+      <!-- TAB 4: APPLICATIONS & SUMMATIVE EXAM -->
+      <section id="tab-applications" class="tab-panel">
+        <div class="card">
+          <h2>Functional Transfer Demands</h2>
+          <div class="split-grid">
+            <div>
+              <h3>Activities of Daily Living (ADLs)</h3>
+              <p id="app-everyday"></p>
+              <h3 style="margin-top:1rem;">Tactical & Occupational</h3>
+              <p id="app-tactical"></p>
+            </div>
+            <div>
+              <h3>Athletic Performance</h3>
+              <p id="app-performance"></p>
+            </div>
+          </div>
+
+          <h2 style="margin-top:1.5rem;">Progression & Regression Spectrum</h2>
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Tier</th>
+                <th>Exercise Variation</th>
+              </tr>
+            </thead>
+            <tbody id="progressions-body"></tbody>
+          </table>
+        </div>
+
+        <!-- Summative Exam Section -->
+        <div class="card" id="summative-container">
+          <h2 id="sum-title">End-of-Module Competency Assessment</h2>
+          <p id="sum-instructions" style="color:var(--text-muted); margin-bottom:1rem;"></p>
+          <div id="sum-questions-list"></div>
+          <button class="btn-action" id="btn-submit-exam" style="margin-top:1rem; width:100%; padding:0.75rem;">Submit Assessment</button>
+          <div id="exam-score-banner" style="display:none; margin-top:1rem; padding:1rem; font-weight:700; text-align:center; border-radius:var(--radius);"></div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- SCRIPT ENGINE -->
+  <script>
+    let EXERCISE_DATA = null;
+
+    document.addEventListener("DOMContentLoaded", async () => {
+      // 1. Sidebar Toggle
+      document.getElementById("btn-toggle-sidebar").addEventListener("click", () => {
+        document.getElementById("app-sidebar").classList.toggle("hidden");
+      });
+
+      // 2. Tab Navigation Logic
+      const tabBtns = document.querySelectorAll(".tab-btn");
+      tabBtns.forEach(btn => {
+        btn.addEventListener("click", () => {
+          tabBtns.forEach(b => b.classList.remove("active"));
+          document.querySelectorAll(".tab-panel").forEach(p => p.classList.remove("active"));
+          btn.classList.add("active");
+          document.getElementById(btn.dataset.tab).classList.add("active");
+        });
+      });
+
+      // 3. Load JSON Data
+      const urlParams = new URLSearchParams(window.location.search);
+      const exerciseId = urlParams.get("id") || "rdl";
+
+      try {
+        const response = await fetch(`data/${exerciseId}.json`);
+        if (!response.ok) throw new Error("Module not found");
+        EXERCISE_DATA = await response.json();
+        renderModule(EXERCISE_DATA);
+      } catch (err) {
+        document.querySelector(".main-content").innerHTML = `
+          <div class="card" style="margin-top:2rem;">
+            <h2>Error Loading Module</h2>
+            <p>Could not locate the data file: <code>data/${exerciseId}.json</code>.</p>
+            <p>Ensure you are serving these files through a web server (e.g., Live Server or Python HTTP server).</p>
+          </div>
+        `;
+      }
+    });
+
+    function renderModule(data) {
+      document.title = `${data.title} | Learning Module`;
+      document.getElementById("module-header-title").textContent = data.title;
+
+      // Populate Print Cue Card
+      renderPrintView(data);
+
+      // Populate Tab 1: Execution
+      document.getElementById("video-container").innerHTML = `
+        <iframe src="${data.tabs.execution.videoUrl}" title="${data.title}" allowfullscreen></iframe>
+      `;
+      const posterContainer = document.getElementById("poster-container");
+      posterContainer.innerHTML = data.tabs.execution.posters.map(p => `
+        <div class="poster-item">
+          <img src="${p.img}" alt="${p.phase}">
+          <div class="poster-caption">
+            <strong>${p.phase}</strong>
+            ${p.caption}
+          </div>
+        </div>
+      `).join("");
+
+      document.getElementById("cues-setup").innerHTML = data.tabs.execution.cues.setup.map(c => `<li>${c}</li>`).join("");
+      document.getElementById("cues-execution").innerHTML = data.tabs.execution.cues.execution.map(c => `<li>${c}</li>`).join("");
+      renderFormativeCheck("formative-exec", data.tabs.execution.formativeCheck);
+
+      // Populate Tab 2: Biomechanics
+      document.getElementById("bio-plane").textContent = data.tabs.biomechanics.plane;
+      document.getElementById("bio-chain").textContent = data.tabs.biomechanics.kineticChain;
+      document.getElementById("bio-lever").textContent = data.tabs.biomechanics.leverClass;
+      document.getElementById("bio-agonists").innerHTML = data.tabs.biomechanics.muscles.agonists.map(m => `<li>${m}</li>`).join("");
+      document.getElementById("bio-synergists").innerHTML = data.tabs.biomechanics.muscles.synergists.map(m => `<li>${m}</li>`).join("");
+      document.getElementById("bio-stabilizers").innerHTML = data.tabs.biomechanics.muscles.stabilizers.map(m => `<li>${m}</li>`).join("");
+      initMomentArmSimulator();
+      renderFormativeCheck("formative-bio", data.tabs.biomechanics.formativeCheck);
+
+      // Populate Tab 3: Analysis
+      document.getElementById("missteps-body").innerHTML = data.tabs.analysis.missteps.map(m => `
+        <tr>
+          <td><strong>${m.fault}</strong></td>
+          <td>${m.cause}</td>
+          <td>${m.correction}</td>
+        </tr>
+      `).join("");
+      renderFormativeCheck("formative-err", data.tabs.analysis.formativeCheck);
+
+      // Populate Tab 4: Applications & Exam
+      document.getElementById("app-everyday").textContent = data.tabs.applications.everyday;
+      document.getElementById("app-tactical").textContent = data.tabs.applications.tactical;
+      document.getElementById("app-performance").textContent = data.tabs.applications.performance;
+      document.getElementById("progressions-body").innerHTML = data.tabs.applications.progressions.map(p => `
+        <tr>
+          <td><strong>${p.level}</strong></td>
+          <td>${p.exercise}</td>
+        </tr>
+      `).join("");
+      renderSummativeExam(data.summativeAssessment);
+    }
+
+    /* Formative Check Handler (Instant Feedback) */
+    function renderFormativeCheck(containerId, checkData) {
+      const container = document.getElementById(containerId);
+      container.innerHTML = `
+        <h3>Formative Concept Check</h3>
+        <p><strong>${checkData.question}</strong></p>
+        <div class="options-group">
+          ${checkData.options.map((opt, idx) => `
+            <label class="option-label">
+              <input type="radio" name="opt_${checkData.id}" value="${idx}">
+              <span>${opt}</span>
+            </label>
+          `).join("")}
+        </div>
+        <button class="btn-action" onclick="evalFormative('${checkData.id}', ${checkData.correctIndex}, '${encodeURIComponent(checkData.rationale)}')">Check Answer</button>
+        <div class="feedback-banner" id="feedback_${checkData.id}"></div>
+      `;
+    }
+
+    function evalFormative(questionId, correctIndex, encRationale) {
+      const selected = document.querySelector(`input[name="opt_${questionId}"]:checked`);
+      const feedback = document.getElementById(`feedback_${questionId}`);
+      if (!selected) {
+        alert("Please select an answer.");
+        return;
+      }
+      const isCorrect = parseInt(selected.value) === correctIndex;
+      const rationale = decodeURIComponent(encRationale);
+
+      feedback.className = `feedback-banner ${isCorrect ? 'correct' : 'incorrect'}`;
+      feedback.style.display = "block";
+      feedback.innerHTML = `
+        <strong>${isCorrect ? '✓ Correct' : '✗ Incorrect - Review Key Concept'}</strong>
+        <p>${rationale}</p>
+      `;
+    }
+
+    /* Summative Assessment Engine (Delayed Feedback) */
+    function renderSummativeExam(examData) {
+      document.getElementById("sum-title").textContent = examData.title;
+      document.getElementById("sum-instructions").textContent = examData.instructions;
+      
+      const list = document.getElementById("sum-questions-list");
+      list.innerHTML = examData.questions.map((q, qIdx) => `
+        <div style="margin-bottom: 1.5rem; border-bottom: 1px solid var(--border); padding-bottom: 1rem;">
+          <p><strong>${qIdx + 1}. ${q.question}</strong></p>
+          <div class="options-group">
+            ${q.options.map((opt, oIdx) => `
+              <label class="option-label">
+                <input type="radio" name="sum_q_${q.id}" value="${oIdx}">
+                <span>${opt}</span>
+              </label>
+            `).join("")}
+          </div>
+          <div class="feedback-banner" id="sum_fb_${q.id}"></div>
+        </div>
+      `).join("");
+
+      document.getElementById("btn-submit-exam").onclick = () => {
+        let score = 0;
+        let allAnswered = true;
+
+        examData.questions.forEach(q => {
+          const selected = document.querySelector(`input[name="sum_q_${q.id}"]:checked`);
+          if (!selected) allAnswered = false;
+        });
+
+        if (!allAnswered) {
+          if (!confirm("You have unanswered questions. Submit anyway?")) return;
+        }
+
+        examData.questions.forEach(q => {
+          const selected = document.querySelector(`input[name="sum_q_${q.id}"]:checked`);
+          const fb = document.getElementById(`sum_fb_${q.id}`);
+          fb.style.display = "block";
+
+          if (selected && parseInt(selected.value) === q.correctIndex) {
+            score++;
+            fb.className = "feedback-banner correct";
+            fb.innerHTML = `<strong>✓ Correct</strong> — ${q.rationale}`;
+          } else {
+            fb.className = "feedback-banner incorrect";
+            fb.innerHTML = `<strong>✗ Incorrect</strong> (Correct: ${q.options[q.correctIndex]}) — ${q.rationale}`;
+          }
+        });
+
+        const scoreBanner = document.getElementById("exam-score-banner");
+        const pct = Math.round((score / examData.questions.length) * 100);
+        scoreBanner.style.display = "block";
+        scoreBanner.style.background = pct >= 80 ? "var(--success-bg)" : "var(--danger-bg)";
+        scoreBanner.style.color = pct >= 80 ? "var(--success)" : "var(--danger)";
+        scoreBanner.style.border = `1px solid ${pct >= 80 ? "var(--success)" : "var(--danger)"}`;
+        scoreBanner.innerHTML = `Assessment Completed: ${score} / ${examData.questions.length} (${pct}%)`;
+        scoreBanner.scrollIntoView({ behavior: "smooth" });
+      };
+    }
+
+    /* Dynamic Moment Arm Simulator */
+    function initMomentArmSimulator() {
+      const slider = document.getElementById("bar-drift-slider");
+      const driftVal = document.getElementById("drift-val");
+      const metricArm = document.getElementById("metric-moment-arm");
+      const metricTorque = document.getElementById("metric-torque");
+
+      slider.addEventListener("input", (e) => {
+        const drift = parseFloat(e.target.value);
+        driftVal.textContent = `${drift.toFixed(1)} cm`;
+        
+        // Baseline anatomical horizontal moment arm to L4/S1 hinge: ~25cm
+        const baseMomentArmMeters = (25 + drift) / 100;
+        const totalMassKg = 100; // barbell load
+        const forceNewtons = totalMassKg * 9.81;
+        const torqueNm = Math.round(forceNewtons * baseMomentArmMeters);
+
+        metricArm.textContent = `${(baseMomentArmMeters * 100).toFixed(1)} cm`;
+        metricTorque.textContent = `${torqueNm} N·m`;
+      });
+    }
+
+    /* Print View Builder (Coaching Cue Card) */
+    function renderPrintView(data) {
+      const card = document.getElementById("print-cue-card");
+      card.innerHTML = `
+        <div class="print-header">
+          <h1>${data.title}</h1>
+          <p><strong>Series:</strong> ${data.category} | <strong>Movement Pattern:</strong> ${data.summarySheet.primaryPattern}</p>
+        </div>
+        
+        <div class="poster-grid">
+          ${data.tabs.execution.posters.map(p => `
+            <div class="poster-item">
+              <img src="${p.img}" alt="${p.phase}">
+              <div class="poster-caption">
+                <strong>${p.phase}</strong>
+                ${p.caption}
+              </div>
+            </div>
+          `).join("")}
+        </div>
+
+        <div class="print-grid">
+          <div class="print-card">
+            <h2>Primary Coaching Anchors</h2>
+            <ul class="bullet-list">
+              ${data.summarySheet.keyCues.map(c => `<li>${c}</li>`).join("")}
+            </ul>
+          </div>
+          <div class="print-card">
+            <h2>Functional Musculoskeletal Profile</h2>
+            <p><strong>Agonists:</strong> ${data.summarySheet.primaryAgonists}</p>
+            <p><strong>Synergists:</strong> ${data.summarySheet.synergists}</p>
+            <p><strong>Stabilizers:</strong> ${data.summarySheet.stabilizers}</p>
+          </div>
+        </div>
+
+        <div class="print-card" style="margin-top: 0.5rem;">
+          <h2>Quick Reference: Common Faults & Corrections</h2>
+          <table class="data-table" style="font-size: 8.5pt;">
+            <thead>
+              <tr>
+                <th>Technical Fault</th>
+                <th>Etiology</th>
+                <th>Corrective Strategy</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${data.tabs.analysis.missteps.map(m => `
+                <tr>
+                  <td><strong>${m.fault}</strong></td>
+                  <td>${m.cause}</td>
+                  <td>${m.correction}</td>
+                </tr>
+              `).join("")}
+            </tbody>
+          </table>
+        </div>
+      `;
+    }
+  </script>
+</body>
+</html>
