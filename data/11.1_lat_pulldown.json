@@ -1,0 +1,436 @@
+{
+    "moduleId": "11.1_lat_pulldown",
+    "course": "KP1: Kinesiology Practicum I",
+    "title": "Lat Pulldown",
+    "subtitle": "Vertical Pull — Scapular Depression, Torso Control & Upper-Chest Bar Path",
+    "videoUrl": "https://www.youtube-nocookie.com/embed/CAwf7n6Luuc",
+    "summarySheet": {
+        "primaryPattern": "Bilateral Vertical Pull (Open Kinetic Chain, Anteriorly Loaded, 3rd Class Lever)",
+        "primaryAgonists": "Latissimus dorsi, Teres major, Lower trapezius, Rhomboids",
+        "synergists": "Biceps brachii, Brachialis, Brachioradialis, Posterior deltoid, Pectoralis major (sternal fibers)",
+        "stabilizers": "Core cylinder (Transverse abdominis, Rectus abdominis, Obliques), Erector spinae, Rotator cuff (Infraspinatus, Teres minor, Subscapularis)",
+        "keyCues": [
+            "Lock thighs firmly under the knee pad with feet flat on the floor for a stable lower-body anchor",
+            "Initiate every repetition by depressing the shoulder blades ('tuck them into your back pockets') before bending the elbows",
+            "Maintain a tall, proud chest with a slight (~10–15°) lean back—freeze your ribs and avoid swinging backward",
+            "Pull elbows straight down toward the hips until the bar lightly taps the upper chest/clavicle, then return over 2–3 seconds"
+        ]
+    },
+    "posters": [
+        {
+            "phase": "1. Setup & Dead-Hang Start",
+            "img": "https://placehold.co/600x400/2a3b4c/ffffff?text=1.+Setup+%2F+Overhead+Reach",
+            "caption": "Thighs secured tightly beneath pads, spine tall with slight ~10–15° lean back. Arms fully extended overhead, scapulae elevated slightly in a controlled stretch under load."
+        },
+        {
+            "phase": "2. Concentric Pull / Clavicle Touch",
+            "img": "https://placehold.co/600x400/2a3b4c/ffffff?text=2.+Bottom+%2F+Peak+Pull",
+            "caption": "Scapulae depressed and retracted; elbows driven down toward the iliac crest/hips. Bar brought smoothly to the upper chest/clavicle without rounding the shoulders forward."
+        },
+        {
+            "phase": "3. Controlled Eccentric Return",
+            "img": "https://placehold.co/600x400/2a3b4c/ffffff?text=3.+Controlled+Return",
+            "caption": "Bar guided upward smoothly to full elbow extension while maintaining core bracing—stopping just above touching so the stack maintains continuous tension."
+        }
+    ],
+    "interactiveWidget": {
+        "type": "moment-arm-slider",
+        "title": "Torso Lean & Cable Line-of-Pull Explorer",
+        "description": "Observe how excessive backward leaning converts a vertical pull (latissimus dorsi dominant) into a horizontal row, altering the external moment arm at the glenohumeral joint and lumbar spine."
+    },
+    "concepts": [
+        {
+            "id": "c1",
+            "number": 1,
+            "title": "Purpose & Framework Placement",
+            "image": {
+                "src": "https://placehold.co/900x400/eff6ff/1e3a8a?text=Image+1.1%3A+The+Cable+Lat+Pulldown+(Open-Chain+Vertical+Pull)",
+                "alt": "Side-view illustration of a lifter performing a front cable lat pulldown with thighs locked under the pad, chest proud, slight 10–15° lean back, and bar touching the clavicle.",
+                "caption": "Figure 1.1 — The Cable Lat Pulldown is KP1's primary adjustable-load Vertical Pull pattern."
+            },
+            "content": [
+                "The Cable Lat Pulldown is KP1's primary open-chain (OKC), anteriorly loaded Vertical Pull pattern. Because the load is easily adjustable via pin selection on the weight stack, every student regardless of starting strength can master strict scapular control and full range of motion before progressing to bodyweight pull-ups.",
+                "Kinetic chain classification depends on whether the distal segment is fixed or free: in the Lat Pulldown, the hands (distal segment) move freely through space pulling a bar toward a stationary torso (OKC), whereas in a Pull-Up, the hands are fixed to an immovable bar while the body moves (CKC)."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "The Cable Lat Pulldown is classified as an open-chain (OKC), anteriorly loaded Vertical Pull.",
+                        "answer": true,
+                        "feedback": "True. The hands move freely in space pulling the bar down in front of the body toward a stationary torso."
+                    },
+                    {
+                        "q": "A Bodyweight Pull-Up is classified as an Open Kinetic Chain (OKC) exercise.",
+                        "answer": false,
+                        "feedback": "False. In a pull-up, the hands are fixed to an immovable bar while the body moves, making it Closed Kinetic Chain (CKC)."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "In the Cable Lat Pulldown, the hands move freely through space pulling a bar, making it an ___ Kinetic Chain exercise.",
+                        "answer": "open",
+                        "altAnswers": [
+                            "OKC"
+                        ],
+                        "hint": "Opposite of closed"
+                    },
+                    {
+                        "sentence": "The Cable Lat Pulldown serves as KP1's primary adjustable-load ___ Pull pattern.",
+                        "answer": "vertical",
+                        "altAnswers": [],
+                        "hint": "Pulling straight down overhead"
+                    }
+                ],
+                "shortAnswer": {
+                    "q": "Why is the Cable Lat Pulldown preferred over the Pull-Up as KP1's primary lab vertical pull?",
+                    "sampleAnswer": "The load is easily adjustable with the weight stack, allowing every student regardless of starting strength to perform clean, full-ROM repetitions with strict scapular control."
+                }
+            }
+        },
+        {
+            "id": "c2",
+            "number": 2,
+            "title": "Safety, Setup & the 5-Step Execution Sequence",
+            "image": {
+                "src": "https://placehold.co/900x400/ecfdf5/065f46?text=Image+2.1%3A+5-Step+Lat+Pulldown+Setup+(Anchor,+Grip,+Depress,+Pull,+Return)",
+                "alt": "Five-step sequence showing snug thigh pad, wrapped-thumb grip, scapular depression, 10-15 degree lean, and upper-chest finish.",
+                "caption": "Figure 2.1 — Proper anchor, scapular initiation, ~10–15° torso lean, and controlled eccentric return."
+            },
+            "content": [
+                "Before pulling, complete the safety check: adjust the thigh pad snugly over the lower/top thighs so the hips cannot lift off the seat, verify the carabiner clip is fully closed, plant both feet flat on the floor, and take an overhand (pronated) grip roughly 1.25–1.5× shoulder width (just outside the bend of the bar) with thumbs wrapped securely and wrists neutral.",
+                "Initiate every repetition by depressing your shoulder blades ('tuck your shoulder blades into your back pockets') BEFORE bending your elbows. Maintain a tall, proud chest with a slight, controlled backward lean of ~10–15°. Drive your elbows straight down and slightly inward toward your hips/ribs until the bar lightly taps the upper chest / collarbone. Hold a 1-second pause with neutral wrists, then return the weight stack smoothly over 2–3 seconds to full overhead extension—stopping just above touching so the stack maintains continuous tension."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "You should bend your elbows as fast as possible before moving your shoulder blades.",
+                        "answer": false,
+                        "feedback": "False. Always initiate with scapular depression ('back pockets') before bending the elbows to engage the lats."
+                    },
+                    {
+                        "q": "Under KP1's Stop-for-Safety policy, pulling behind the neck or violently rocking backward (>25°) triggers an immediate pause for correction.",
+                        "answer": true,
+                        "feedback": "True. Both actions place unnecessary stress on the shoulder/cervical or lumbar joints and cap the station score at 70% until corrected."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "Maintain a slight, controlled backward lean of roughly ___ degrees while keeping the chest proud.",
+                        "answer": "10-15",
+                        "altAnswers": [
+                            "10–15",
+                            "10 to 15",
+                            "15"
+                        ],
+                        "hint": "Just enough lean for the bar to clear your face"
+                    },
+                    {
+                        "sentence": "Take an overhand (pronated) grip roughly ___ times shoulder width (just outside the bend of the bar).",
+                        "answer": "1.25-1.5",
+                        "altAnswers": [
+                            "1.25–1.5",
+                            "1.5",
+                            "1.25"
+                        ],
+                        "hint": "Slightly wider than shoulder width"
+                    }
+                ],
+                "ordering": {
+                    "prompt": "Place the 5 execution phases of the Cable Lat Pulldown in the correct order (1–5):",
+                    "steps": [
+                        "Anchor thighs snugly under the pad, feet flat, take a 360° brace with wrapped thumbs.",
+                        "Depress the shoulder blades down and back ('back pockets') before bending the elbows.",
+                        "Pull elbows straight down toward the ribs/hips until the bar lightly taps the upper chest / collarbone.",
+                        "Pause for 1 full second at the bottom with shoulders depressed and wrists neutral.",
+                        "Control the return over 2–3 seconds to full overhead extension just above touching the stack."
+                    ]
+                },
+                "shortAnswer": {
+                    "q": "Why should the weight plates stop just above touching at the top of each repetition?",
+                    "sampleAnswer": "Stopping just above touching prevents slamming the stack, maintains continuous muscular tension on the lats, and protects the cable equipment."
+                }
+            }
+        },
+        {
+            "id": "c3",
+            "number": 3,
+            "title": "Functional Anatomy (The 4 Muscle Roles)",
+            "image": {
+                "src": "https://placehold.co/900x400/f3e8ff/581c87?text=Image+3.1%3A+Lat+Pulldown+Anatomy+(Lats,+Teres+Major,+Lower+Traps,+Rhomboids,+Biceps)",
+                "alt": "Diagram showing the latissimus dorsi, teres major, lower trapezius, rhomboids, and biceps during a cable lat pulldown.",
+                "caption": "Figure 3.1 — Primary prime movers, elbow-flexion synergists, and isometric torso stabilizers."
+            },
+            "content": [
+                "The primary Agonists (prime movers) are the Latissimus Dorsi, Teres Major, Lower Trapezius, and Rhomboids (driving shoulder adduction/extension and scapular depression/retraction). Assisting as Synergists are the Biceps Brachii, Brachialis, Brachioradialis (elbow flexion), Posterior Deltoid, and Pectoralis Major (sternal fibers, initial adduction from overhead).",
+                "Meanwhile, the Core Cylinder (Transverse abdominis, Rectus abdominis, Obliques), Erector Spinae (maintaining fixed ~10–15° torso angle), and Rotator Cuff (Infraspinatus, Teres minor, Subscapularis) act as Fixators (stabilizers) contracting isometrically to keep ribs down and prevent violent swinging."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "The core and erector spinae act as the primary agonists pulling the bar down toward the chest.",
+                        "answer": false,
+                        "feedback": "False. They act as fixators (stabilizers) isometrically to prevent swinging; the lats, teres major, lower traps, and rhomboids are the prime movers."
+                    },
+                    {
+                        "q": "During the concentric pull, the glenohumeral joint performs adduction and extension while the scapula performs depression and downward rotation.",
+                        "answer": true,
+                        "feedback": "True. These coupled motions bring the elbows smoothly down toward the sides of the torso."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "During the concentric phase of the lat pulldown, the scapula performs ___ and downward rotation.",
+                        "answer": "depression",
+                        "altAnswers": [
+                            "scapular depression"
+                        ],
+                        "hint": "Think 'shoulder blades in your back pockets'"
+                    }
+                ],
+                "matching": {
+                    "prompt": "Match each muscle group to its primary biomechanical role during the Cable Lat Pulldown:",
+                    "pairs": [
+                        {
+                            "item": "Latissimus Dorsi, Teres Major & Lower Traps",
+                            "match": "Primary Agonist (Prime Mover)"
+                        },
+                        {
+                            "item": "Biceps Brachii, Brachialis & Brachioradialis",
+                            "match": "Synergist (Elbow flexion)"
+                        },
+                        {
+                            "item": "Rectus Abdominis, Obliques & Erectors",
+                            "match": "Fixator (Torso stabilization)"
+                        },
+                        {
+                            "item": "Rotator Cuff (IST / Subscap)",
+                            "match": "Fixator (Glenohumeral centering)"
+                        }
+                    ]
+                },
+                "shortAnswer": {
+                    "q": "Which joint motion should initiate the downward concentric phase of a mechanically sound Cable Lat Pulldown?",
+                    "sampleAnswer": "Scapular depression ('tucking the shoulder blades into your back pockets') before flexing the elbows."
+                }
+            }
+        },
+        {
+            "id": "c4",
+            "number": 4,
+            "title": "Biomechanical Foundations (Plane, Lever & Line of Pull)",
+            "image": {
+                "src": "https://placehold.co/900x400/fffbeb/92400e?text=Image+4.1%3A+Front+Pulldown+vs.+Excessive+Lean+%2F+Behind-the-Neck",
+                "alt": "Side-view comparison showing proper 10–15° lean with vertical cable path versus 45° rowing lean and behind-the-neck impingement risk.",
+                "caption": "Figure 4.1 — Keep the torso steady at ~10–15° so the cable line of pull stays aligned vertically with the lats."
+            },
+            "content": [
+                "Operating in the Frontal / Scapular planes as an Open Kinetic Chain (OKC) movement and 3rd Class Lever (glenohumeral and elbow joint axes), the Cable Lat Pulldown requires a fixed, slight backward lean (~10–15°). If a lifter leans back to a 45° angle, the line of pull shifts from vertical to horizontal—converting the lift into an angled seated row that recruits more mid-back/rhomboids and reduces pure vertical lat isolation.",
+                "EMG analyses show front pulldowns (to the upper chest/clavicle) deliver equal or superior latissimus dorsi activation compared to behind-the-neck pulldowns—without forcing extreme shoulder external rotation, horizontal abduction, and forward cervical flexion that stress the anterior capsule and risk impingement."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "Pulling behind the neck increases latissimus dorsi activation by over 50% compared to front pulldowns.",
+                        "answer": false,
+                        "feedback": "False. Front pulldowns recruit the lats just as effectively or better without placing the shoulder capsule into high-risk impingement."
+                    },
+                    {
+                        "q": "Leaning backward to a 45° angle converts a vertical lat pulldown into an angled horizontal row.",
+                        "answer": true,
+                        "feedback": "True. Excessive lean shifts the line of pull horizontally toward mid-back musculature."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "Relative to the glenohumeral and elbow joint axes, the Lat Pulldown is a ___ class lever.",
+                        "answer": "3rd",
+                        "altAnswers": [
+                            "third",
+                            "3"
+                        ],
+                        "hint": "Effort between fulcrum and load"
+                    }
+                ],
+                "shortAnswer": {
+                    "q": "In 1–2 sentences, explain what happens biomechanically when a lifter leans backward to 45° during every repetition of a lat pulldown.",
+                    "sampleAnswer": "It changes the line of pull from vertical to horizontal, recruiting more mid-back/rhomboid musculature and reducing pure vertical latissimus dorsi isolation."
+                }
+            }
+        },
+        {
+            "id": "c5",
+            "number": 5,
+            "title": "Common Missteps, Faults & Coaching Cues",
+            "image": {
+                "src": "https://placehold.co/900x400/fef2f2/991b1b?text=Image+5.1%3A+Common+Lat+Pulldown+Errors+(Swing,+Behind+Neck,+Shrug,+Wrist+Curl)",
+                "alt": "Comparison of correct front upper-chest pulldown versus behind-the-neck pull, violent torso swinging, and shrugged shoulders.",
+                "caption": "Figure 5.1 — Diagnosing momentum, behind-the-neck pulling, shrugged shoulders, rolling forward, and wrist curling."
+            },
+            "content": [
+                "1. Violent Backward Swinging / 'Hip Heaving': Load exceeds strict pulling strength, using lumbar extension momentum. Cue: 'Freeze your ribs—keep your torso tall and still.'",
+                "2. Pulling Behind the Neck: Forces excessive shoulder external rotation and neck flexion. Prohibited under KP1 Stop-for-Safety policy—always pull to the front upper chest/clavicle.",
+                "3. Shoulders Shrugging or Rolling Forward at Bottom: Pulling too low toward the stomach loses lat leverage and rolls shoulders into internal rotation. Cue: 'Shoulders down away from your ears—meet the bar with your upper chest.'",
+                "4. Wrists Bending/Curling & Stack Slamming: Turns the pull into an arm exercise or drops tension. Cues: 'Pull with your elbows—your hands are just hooks' and 'Take 3 seconds up—land the stack quietly.'",
+                "5. Overly Wide Grip: Gripping the far ends shortens shoulder adduction ROM and increases joint torque. Fix: Bring hands just outside the outer bends (~1.25–1.5× shoulder width)."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "'Pull with your elbows—your hands are just hooks' is the best cue for a lifter who is aggressively curling their wrists.",
+                        "answer": true,
+                        "feedback": "True. Treating the hands as hooks keeps wrists neutral and directs tension into the lats."
+                    },
+                    {
+                        "q": "Pulling the bar past the upper chest all the way down to the stomach maximizes lat activation.",
+                        "answer": false,
+                        "feedback": "False. Once the bar passes clavicle level, the lats lose leverage and shoulders roll forward into internal rotation."
+                    }
+                ],
+                "matching": {
+                    "prompt": "Match each common error to the best positive KP1 coaching cue:",
+                    "pairs": [
+                        {
+                            "item": "Violent backward swing",
+                            "match": "Freeze your ribs—keep your torso tall and still."
+                        },
+                        {
+                            "item": "Shrugged shoulders / rolling forward",
+                            "match": "Shoulders down away from your ears—meet bar with upper chest."
+                        },
+                        {
+                            "item": "Wrists bending / curling",
+                            "match": "Pull with your elbows—your hands are just hooks."
+                        },
+                        {
+                            "item": "Weight stack slamming",
+                            "match": "Take 3 seconds up—land the stack quietly."
+                        }
+                    ]
+                },
+                "shortAnswer": {
+                    "q": "At the bottom of every rep, a lifter's shoulders roll forward into internal rotation as they push the bar toward their stomach. What is the best coaching fix?",
+                    "sampleAnswer": "End the pull at the upper chest/clavicle while driving the elbows straight down toward the hips with a proud chest."
+                }
+            }
+        },
+        {
+            "id": "c6",
+            "number": 6,
+            "title": "Progressions & Regressions",
+            "image": {
+                "src": "https://placehold.co/900x400/ecfeff/155e75?text=Image+6.1%3A+Vertical+Pull+Ladder+(Neutral%2FSingle-Arm+%E2%86%92+Lat+Pulldown+%E2%86%92+Pull-Up)",
+                "alt": "Progression ladder moving from Single-Arm and Neutral-Grip V-Bar Pulldowns to Front Lat Pulldown and Strict/Weighted Pull-Ups.",
+                "caption": "Figure 6.1 — Scale grip neutrality or bodyweight assistance to match every lifter's shoulder comfort and strength."
+            },
+            "content": [
+                "Regressions (Motor Pattern / Rehab): Neutral-Grip (V-Bar) Lat Pulldown, Single-Arm Cable Pulldown, or Straight-Arm Cable Pulldown—keeps shoulders in a safer, tucked alignment if a lifter feels front-shoulder pinching on a wide grip.",
+                "Baseline (Health & Foundation): Front Cable Lat Pulldown (Medium Pronated or Neutral Grip, 1.25–1.5× shoulder width).",
+                "Progressions (Athletic Performance): Band-Assisted Pull-Up → Eccentric (Negative) Pull-Up → Strict Bodyweight Pull-Up / Chin-Up → Weighted Pull-Up."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "If a peer feels front-shoulder pinching on a wide-grip pulldown, you should tell them to pull behind the neck instead.",
+                        "answer": false,
+                        "feedback": "False. Behind-the-neck pulls increase impingement risk. Switch to a Neutral-Grip (V-Bar) or Single-Arm Cable Pulldown."
+                    }
+                ],
+                "shortAnswer": {
+                    "q": "Name one shoulder-friendly regression and one bodyweight progression for the Cable Lat Pulldown.",
+                    "sampleAnswer": "Regression: Neutral-Grip (V-Bar) or Single-Arm Cable Pulldown. Progression: Band-Assisted Pull-Up, Eccentric (Negative) Pull-Up, or Strict/Weighted Pull-Up."
+                }
+            }
+        },
+        {
+            "id": "c7",
+            "number": 7,
+            "title": "Derivatives & Grip Variations ('The Family Tree')",
+            "image": {
+                "src": "https://placehold.co/900x400/f1f5f9/0f172a?text=Image+7.1%3A+Vertical+Pull+Family+Tree+(Pronated,+Neutral+V-Bar,+Supinated,+Straight-Arm)",
+                "alt": "Comparison grid showing four vertical pull grip variations: Pronated Front Pulldown, Neutral V-Bar, Supinated Underhand, and Straight-Arm Pulldown.",
+                "caption": "Figure 7.1 — Adjusting grip width and forearm rotation tunes shoulder extension ROM and biceps leverage."
+            },
+            "content": [
+                "The Lat Pulldown adapts seamlessly across grip styles. A shoulder-width Neutral or Supinated (underhand) grip keeps the elbows tucked closer to the torso in the sagittal plane, allowing the greatest shoulder extension range of motion and placing the biceps brachii in the strongest mechanical line of pull.",
+                "The Straight-Arm Cable Pulldown isolates pure glenohumeral extension without elbow flexion, making it a staple activation and scapular-depression drill."
+            ],
+            "formative": {
+                "cloze": [
+                    {
+                        "sentence": "A shoulder-width ___ or supinated grip keeps elbows tucked closer and maximizes biceps leverage.",
+                        "answer": "neutral",
+                        "altAnswers": [
+                            "V-bar",
+                            "underhand"
+                        ],
+                        "hint": "Palms facing each other"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "c8",
+            "number": 8,
+            "title": "Everyday, Tactical, Rehab & Performance Applications",
+            "image": {
+                "src": "https://placehold.co/900x400/eff6ff/1e3a8a?text=Image+8.1%3A+Vertical+Pull+in+Everyday,+Tactical,+Rehab+%26+Performance",
+                "alt": "Split panel showing a neutral-grip rehab pulldown and a climbing/tactical athlete performing vertical pulling.",
+                "caption": "Figure 8.1 — Vertical pulling strength transfers directly to overhead reaching, climbing, swimming, and grappling."
+            },
+            "content": [
+                "Everyday Function: Pulling heavy items down from high overhead shelves, opening heavy overhead hatches/garage doors, and pulling oneself upward when climbing.",
+                "Tactical Applications: Scaling walls or obstacles, rope climbing preparation, and dragging heavy overhead/elevated rescue rigging.",
+                "Rehabilitation Framing: Adjustable-load neutral-grip or single-arm pulldowns restore pain-free scapular depression and lower-trapezius strength without forcing end-range shoulder impingement.",
+                "Athletic Performance: Primary strength builder and regression toward strict bodyweight pull-ups; builds vertical pulling power for swimming, climbing, rowing, and grappling."
+            ],
+            "formative": {
+                "shortAnswer": {
+                    "q": "Give one everyday or tactical example where Cable Lat Pulldown strength transfers directly.",
+                    "sampleAnswer": "Examples: Pulling heavy items down from high overhead shelves, scaling walls/obstacles, rope climbing, or opening heavy overhead hatches/doors."
+                }
+            }
+        }
+    ],
+    "flashcards": [
+        {
+            "front": "What movement pattern & kinetic chain is the Cable Lat Pulldown?",
+            "back": "Vertical Pull (Open-Chain / OKC, Anteriorly Loaded, 3rd Class Lever)."
+        },
+        {
+            "front": "Why is the Lat Pulldown OKC while the Pull-Up is CKC?",
+            "back": "Pulldown: hands move freely pulling bar. Pull-Up: hands fixed on bar while body moves."
+        },
+        {
+            "front": "Primary Agonists (prime movers) of the Lat Pulldown?",
+            "back": "Latissimus Dorsi, Teres Major, Lower Trapezius, and Rhomboids."
+        },
+        {
+            "front": "What should you do FIRST to initiate every repetition?",
+            "back": "Depress the shoulder blades ('tuck them into your back pockets') before bending the elbows."
+        },
+        {
+            "front": "Standard KP1 grip width and thumb placement?",
+            "back": "Overhand (pronated), ~1.25–1.5× shoulder width (just outside bend), with thumbs wrapped securely."
+        },
+        {
+            "front": "Ideal torso lean during the concentric pull?",
+            "back": "Slight, controlled backward lean of ~10–15° with a proud chest."
+        },
+        {
+            "front": "Where should the bar lightly tap at the bottom of the rep?",
+            "back": "In front of the body at the upper chest / collarbone (target tempo: 1s pull / 1s pause / 2–3s return)."
+        },
+        {
+            "front": "Why is pulling behind the neck prohibited in KP1?",
+            "back": "Forces extreme shoulder external rotation and neck flexion, increasing impingement/injury risk without extra lat activation."
+        },
+        {
+            "front": "Best cue for wrists bending/curling?",
+            "back": "'Pull with your elbows—your hands are just hooks.'"
+        },
+        {
+            "front": "Best shoulder-friendly regression for front-shoulder pinching?",
+            "back": "Neutral-Grip (V-Bar) Lat Pulldown or Single-Arm Cable Pulldown."
+        }
+    ]
+}

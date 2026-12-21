@@ -1,0 +1,444 @@
+{
+    "moduleId": "7.5_deadlift",
+    "course": "KP1: Kinesiology Practicum I",
+    "title": "Deadlift",
+    "subtitle": "Phase 1: Core Lift — Bilateral Floor-Pull Hip-Hinge Pattern",
+    "videoUrl": "https://www.youtube-nocookie.com/embed/wYREQkVtvEc",
+    "summarySheet": {
+        "primaryPattern": "Bilateral Floor-Pull Hip Hinge (Closed Kinetic Chain, 3rd Class Lever)",
+        "primaryAgonists": "Gluteus maximus, Hamstring complex (Semitendinosus, Semimembranosus, Biceps femoris long head), Quadriceps femoris (initial knee extension drive off floor)",
+        "synergists": "Adductor magnus (posterior fibers), Erector spinae (Iliocostalis, Longissimus, Spinalis), Soleus & Gastrocnemius",
+        "stabilizers": "Latissimus dorsi, Upper/Middle trapezius, Rhomboids, Forearm flexors (grip), Core cylinder (Transverse abdominis, Diaphragm, Obliques, Pelvic floor)",
+        "keyCues": [
+            "Center barbell directly over the midfoot (approx. 1 inch from shins before bending)",
+            "Hips and shoulders must rise at the same relative rate off the floor—avoid premature hip shooting",
+            "Pull the slack out of the bar: engage lats ('squeeze oranges in your armpits') and flatten the back before leg drive",
+            "Push the floor away with the legs until the bar passes the knees, then drive hips smoothly through to lockout"
+        ]
+    },
+    "posters": [
+        {
+            "phase": "1. Setup & Pulling Slack",
+            "img": "https://placehold.co/600x400/2a3b4c/ffffff?text=1.+Setup+%2F+Pull+Slack",
+            "caption": "Feet hip-width, bar over midfoot. Shins touch bar gently, hips sit above knees and below shoulders. Spine neutral, lats locked, tension built into the bar prior to liftoff."
+        },
+        {
+            "phase": "2. Mid-Pull (Knee Pass)",
+            "img": "https://placehold.co/600x400/2a3b4c/ffffff?text=2.+Knee+Pass+%2F+Drive",
+            "caption": "Barbell tracks straight vertically against the legs. Hips and shoulders maintain constant torso angle until the bar clears the patella."
+        },
+        {
+            "phase": "3. Dynamic Lockout",
+            "img": "https://placehold.co/600x400/2a3b4c/ffffff?text=3.+Terminal+Lockout",
+            "caption": "Full, simultaneous hip and knee extension via glute contraction. Shoulders aligned over hips without hyperextending the lumbar spine."
+        }
+    ],
+    "interactiveWidget": {
+        "type": "moment-arm-slider",
+        "title": "Bar Drift & Lumbar Moment Arm Explorer",
+        "description": "Adjust the horizontal distance of the barbell from the midfoot/shin to observe how even 2–3 cm of forward bar drift multiplies external flexion torque at L4-S1."
+    },
+    "concepts": [
+        {
+            "id": "c1",
+            "number": 1,
+            "title": "Purpose & Framework Placement",
+            "image": {
+                "src": "https://placehold.co/900x400/ecfdf5/065f46?text=Image+1.1%3A+The+Conventional+Deadlift+(Dead-Stop+Start+Over+Midfoot)",
+                "alt": "Side-view illustration of a lifter set up for a conventional deadlift with the barbell resting on the floor directly over the midfoot.",
+                "caption": "Figure 1.1 — The deadlift builds raw posterior-chain strength starting from a dead stop on the floor."
+            },
+            "content": [
+                "The Conventional Deadlift is the flagship hip-hinge lift of Phase 1 (Core 4 Lifts). It is unique because every repetition begins from a dead stop on the floor—meaning there is no lowering (eccentric) stretch beforehand to bounce out of. You must generate full-body tension from zero momentum to break the barbell free from gravity.",
+                "Functionally, the deadlift teaches the exact skill of picking a heavy object safely off the ground with a braced, neutral spine. It recruits more total muscle mass than almost any other strength exercise, placing primary demand on the posterior chain (glutes, hamstrings, and spinal erectors) while simultaneously challenging grip strength and core bracing."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "The Conventional Deadlift is classified as a bilateral floor-pull hip-hinge pattern.",
+                        "answer": true,
+                        "feedback": "True. It primarily hinges at the hips to recruit the glutes and hamstrings from a dead stop."
+                    },
+                    {
+                        "q": "Every repetition of a conventional deadlift begins with an eccentric lowering phase before the concentric pull.",
+                        "answer": false,
+                        "feedback": "False. It starts from a dead stop on the floor with a concentric pull upward."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "The conventional deadlift builds raw strength across the ___ chain (glutes, hamstrings, and back).",
+                        "answer": "posterior",
+                        "altAnswers": [],
+                        "hint": "Back side of the body"
+                    },
+                    {
+                        "sentence": "Because the bar starts motionless on the floor, every rep begins from a ___ stop.",
+                        "answer": "dead",
+                        "altAnswers": [],
+                        "hint": "No momentum"
+                    }
+                ],
+                "shortAnswer": {
+                    "q": "In 1–2 sentences, explain why the deadlift is considered one of the most practical real-world strength patterns.",
+                    "sampleAnswer": "It directly trains lifting heavy objects safely off the ground using strong hips and legs while keeping the spine braced and neutral, reducing lower-back injury risk in daily life and sports."
+                }
+            }
+        },
+        {
+            "id": "c2",
+            "number": 2,
+            "title": "Technical Execution (The 5-Step Setup)",
+            "image": {
+                "src": "https://placehold.co/900x400/eff6ff/1e3a8a?text=Image+2.1%3A+The+5-Step+Deadlift+Setup+(Midfoot,+Grip,+Shins,+Chest+Up,+Pull)",
+                "alt": "Five-panel illustration showing the step-by-step conventional deadlift setup from walking up over midfoot to tall glute lockout.",
+                "caption": "Figure 2.1 — A repeatable 5-step setup guarantees the bar stays close to the body before breaking the floor."
+            },
+            "content": [
+                "Consistency comes from a strict 5-step setup that never rolls the barbell around: (1) Walk up with feet hip-width apart so the barbell bisects the midfoot (shoelace knot, ~1 inch from shins). (2) Hinge down with straight legs and take a double-overhand, hook, or mixed grip just outside the shins without moving the bar. (3) Bend knees forward until shins lightly touch the bar—do not push it away or drop hips excessively low.",
+                "(4) Take a 360° diaphragmatic breath, lift chest proud, flatten the lower back, pack the lats downward ('squeeze oranges in your armpits'), and pull upward slightly ('pull the slack out') until the bar clicks against the plates. (5) Drive the floor away with the quadriceps—keeping torso angle constant and dragging the bar up the shins/thighs—then aggressively drive hips forward to glute lockout once past the knees (never leaning backward). Reverse by hinging hips back first until clearing the patella, then bending knees to lower softly."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "When setting up, you should roll the barbell out toward your toes as your shins bend forward.",
+                        "answer": false,
+                        "feedback": "False. Keep the barbell parked directly over your midfoot—never roll it forward."
+                    },
+                    {
+                        "q": "At the top lockout of a deadlift, you should lean far backward and hyperextend your lower back.",
+                        "answer": false,
+                        "feedback": "False. Finish tall with stacked joints and squeezed glutes—no leaning backward."
+                    },
+                    {
+                        "q": "During the lowering (eccentric) phase, hinging the hips back first keeps the bar from hitting the knees.",
+                        "answer": true,
+                        "feedback": "True. Hinging hips back first clears the patella so the bar travels cleanly straight down."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "At the start of the setup, the barbell should sit directly over your ___.",
+                        "answer": "midfoot",
+                        "altAnswers": [
+                            "mid-foot",
+                            "laces"
+                        ],
+                        "hint": "Center of the foot"
+                    },
+                    {
+                        "sentence": "Pre-tensioning the lats, spine, and hips before lifting off is called pulling the ___ out of the bar.",
+                        "answer": "slack",
+                        "altAnswers": [],
+                        "hint": "Removes barbell click/looseness"
+                    }
+                ],
+                "ordering": {
+                    "prompt": "Put the 5 deadlift execution steps in correct chronological order:",
+                    "steps": [
+                        "Walk up with feet hip-width apart and bar bisecting the midfoot (~1 inch from shins).",
+                        "Hinge down and grip just outside your shins (double-overhand, hook, or mixed) without moving the bar.",
+                        "Bend knees until shins lightly touch the bar without dropping hips too low.",
+                        "Brace 360°, pack lats downward, and pull the slack out of the bar.",
+                        "Drive through midfoot keeping torso angle constant, then drive hips through at lockout."
+                    ]
+                },
+                "shortAnswer": {
+                    "q": "Why is 'pulling the slack out of the bar' recommended before initiating maximal leg drive off the floor?",
+                    "sampleAnswer": "It pre-tensions the lats, spinal erectors, and hips while taking up slight barbell flex, preventing a sudden violent jerk that causes lumbar rounding."
+                }
+            }
+        },
+        {
+            "id": "c3",
+            "number": 3,
+            "title": "Functional Anatomy (The 4 Muscle Roles)",
+            "image": {
+                "src": "https://placehold.co/900x400/f3e8ff/581c87?text=Image+3.1%3A+Deadlift+Anatomy+(Glutes,+Hamstrings,+Quads,+Erectors,+Lats,+Forearms)",
+                "alt": "Posterior and anterior muscle diagram highlighting the gluteus maximus, hamstrings, quadriceps, erector spinae, latissimus dorsi, and forearm flexors.",
+                "caption": "Figure 3.1 — The glutes and hamstrings drive hip extension while the back, lats, and core keep the torso rigid."
+            },
+            "content": [
+                "The deadlift recruits nearly every muscle on the back of the body. The primary Agonists (prime movers) are the Gluteus Maximus, Hamstring Complex (Semitendinosus, Semimembranosus, Biceps femoris long head), and Quadriceps Femoris (initial knee-extension drive off the floor). Assisting as Synergists are the Adductor Magnus (posterior fibers), Erector Spinae (Iliocostalis, Longissimus, Spinalis), and Soleus & Gastrocnemius.",
+                "Meanwhile, the Latissimus Dorsi (preventing forward bar drift), Upper/Middle Trapezius & Rhomboids (scapular integrity), Forearm Flexors (grip strength), and Core Cylinder (Transverse abdominis, Diaphragm, Obliques, Pelvic floor) act as critical Fixators (stabilizers) contracting isometrically."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "The gluteus maximus, hamstrings, and quadriceps (initial drive off floor) are the primary agonists of the deadlift.",
+                        "answer": true,
+                        "feedback": "True. Quads break the bar off the floor while glutes and hamstrings drive hip extension."
+                    },
+                    {
+                        "q": "During a deadlift, the erector spinae should actively round and flex under heavy load.",
+                        "answer": false,
+                        "feedback": "False. The erector spinae contract isometrically to hold a neutral, flat spine."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "The ___ act as a primary driver during the first few inches to extend the knees off the floor.",
+                        "answer": "quadriceps",
+                        "altAnswers": [
+                            "quads"
+                        ],
+                        "hint": "Front of the thigh"
+                    },
+                    {
+                        "sentence": "Your ___ flexors act as fixators to maintain a strong grip on the barbell.",
+                        "answer": "forearm",
+                        "altAnswers": [
+                            "grip"
+                        ],
+                        "hint": "Lower arm muscles"
+                    }
+                ],
+                "matching": {
+                    "prompt": "Match each muscle group to its primary role in the Conventional Deadlift:",
+                    "pairs": [
+                        {
+                            "item": "Gluteus Maximus & Hamstrings",
+                            "match": "Agonist (Hip extension drive)"
+                        },
+                        {
+                            "item": "Quadriceps Femoris",
+                            "match": "Agonist/Synergist (Knee extension off floor)"
+                        },
+                        {
+                            "item": "Adductor Magnus & Erector Spinae",
+                            "match": "Synergist (Hip extension & spine control)"
+                        },
+                        {
+                            "item": "Latissimus Dorsi & Forearm Flexors",
+                            "match": "Fixator (Bar proximity & grip)"
+                        }
+                    ]
+                },
+                "shortAnswer": {
+                    "q": "Why are the latissimus dorsi considered fixators rather than prime movers during a deadlift?",
+                    "sampleAnswer": "They contract isometrically without pulling the arm backward, preventing the barbell from drifting forward away from the shins and center of mass."
+                }
+            }
+        },
+        {
+            "id": "c4",
+            "number": 4,
+            "title": "Biomechanical Foundations (Moment Arms)",
+            "image": {
+                "src": "https://placehold.co/900x400/fffbeb/92400e?text=Image+4.1%3A+Deadlift+Moment+Arm+(Bar+Close+vs.+Bar+Drifting+Forward)",
+                "alt": "Side-by-side line diagram showing a short horizontal moment arm when the bar stays over midfoot versus a long moment arm increasing lumbar stress when the bar drifts forward.",
+                "caption": "Figure 4.1 — Every inch the bar drifts forward away from the midfoot lengthens the moment arm on your lower back."
+            },
+            "content": [
+                "Operating in the Sagittal plane as a Closed Kinetic Chain (CKC) exercise and 3rd Class Lever (hip, knee, and lumbar spine axes), the single most important biomechanical variable in the deadlift is the moment arm—the horizontal distance between the barbell and your hip joint/L4–S1 lumbar spine.",
+                "At liftoff, the scapulae should be stacked directly over the barbell (placing the shoulder joints slightly ahead of the bar) so the arms hang vertically and the bar stays glued to the shins. If the bar drifts even 2–4 cm forward toward the toes, the external flexion moment arm multiplies lumbar shear stress and makes the lift feel instantly heavier."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "Letting the barbell drift 4 inches forward away from your shins reduces stress on the lower back.",
+                        "answer": false,
+                        "feedback": "False. Forward drift lengthens the moment arm and dramatically increases lumbar shear stress."
+                    },
+                    {
+                        "q": "At liftoff, the scapulae should sit directly over the barbell with shoulder joints slightly in front of the bar.",
+                        "answer": true,
+                        "feedback": "True. This keeps the arms hanging vertically and the bar glued to the midfoot."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "The horizontal distance between the barbell and your hip joint or lower back is called the ___ arm.",
+                        "answer": "moment",
+                        "altAnswers": [
+                            "lever"
+                        ],
+                        "hint": "Biomechanics term for leverage distance"
+                    },
+                    {
+                        "sentence": "Keeping the barbell dragged against your shins keeps the bar balanced directly over your ___.",
+                        "answer": "midfoot",
+                        "altAnswers": [
+                            "mid-foot"
+                        ],
+                        "hint": "Center of the foot"
+                    }
+                ],
+                "shortAnswer": {
+                    "q": "In 1 sentence, explain what happens to lower-back stress when a lifter lets the barbell roll forward off their shins.",
+                    "sampleAnswer": "The horizontal moment arm between the bar and the lumbar spine increases, multiplying shear stress on the lower back."
+                }
+            }
+        },
+        {
+            "id": "c5",
+            "number": 5,
+            "title": "Common Missteps, Faults & Coaching Cues",
+            "image": {
+                "src": "https://placehold.co/900x400/fef2f2/991b1b?text=Image+5.1%3A+Common+Deadlift+Errors+(Cat+Back,+Stripper+Pull,+Bar+Drift)",
+                "alt": "Three-panel illustration showing lumbar rounding, hips shooting up early, and the barbell drifting away from the shins.",
+                "caption": "Figure 5.1 — Spot and correct lumbar rounding, early hip shoot, and bar drift with one short, positive cue."
+            },
+            "content": [
+                "1. Hips Shooting Up Prematurely ('Stripper Pull'): Starting with hips too low (squatting the deadlift), weak quads off the floor, or failing to pull slack out. Fix: Start hips slightly higher (scapulae over bar), cue 'hips and shoulders rise together' or 'push the floor away with your legs,' and use tempo deadlifts.",
+                "2. Lumbar Flexion (Rounding Lower Back): Excessive load, inadequate IAP bracing, or jerking the bar off the floor. Fix: Reduce load, reinforce diaphragmatic bracing and neutral hinge via block pulls or RDLs.",
+                "3. Bar Drifting Forward Off Shins: Setting up with bar too far toward toes or weak lat engagement. Fix: Start with bar bisecting midfoot; cue 'shave your legs with the bar,' or attach a light resistance band pulling the bar away to train isometric lat depression."
+            ],
+            "formative": {
+                "matching": {
+                    "prompt": "Match each Deadlift fault to its primary coaching cue or fix:",
+                    "pairs": [
+                        {
+                            "item": "Hips Shooting Up ('Stripper Pull')",
+                            "match": "Start hips higher / 'push the floor away'"
+                        },
+                        {
+                            "item": "Lumbar Flexion (Rounding Back)",
+                            "match": "Reduce load / reinforce IAP via block pulls"
+                        },
+                        {
+                            "item": "Bar Drifting Forward Off Shins",
+                            "match": "'Shave your legs' / band-resisted lat drill"
+                        }
+                    ]
+                },
+                "shortAnswer": {
+                    "q": "A partner's hips shoot up first while their chest stays flat to the floor. Give ONE short, positive coaching cue to fix it.",
+                    "sampleAnswer": "Examples: 'Hips and shoulders rise together,' 'Push the floor away with your legs,' or 'Chest proud as you pull.'"
+                }
+            }
+        },
+        {
+            "id": "c6",
+            "number": 6,
+            "title": "Progressions & Regressions",
+            "image": {
+                "src": "https://placehold.co/900x400/ecfeff/155e75?text=Image+6.1%3A+Deadlift+Regression+Ladder+(KB+DL+%E2%86%92+Block+Pull+%E2%86%92+Conventional+%E2%86%92+Deficit)",
+                "alt": "Progression arrow moving from Kettlebell Deadlift to Elevated Block Pull to Conventional Barbell Deadlift to Deficit Deadlift.",
+                "caption": "Figure 6.1 — Adjust height, implement, or tempo to match every lifter's current mobility and strength."
+            },
+            "content": [
+                "Regressions (Motor Pattern / Rehab): Kettlebell Deadlift, Elevated Block Pull (raising bar 2–6 inches), or Trap Bar (Hex Bar) Deadlift (load beside hips shortens lumbar moment arm).",
+                "Baseline (Health & Foundation): Barbell Conventional Deadlift from floor.",
+                "Progressions (Athletic Performance): Deficit Deadlift (standing on 1–2 in plate), Pause Deadlift (2-second pause below knee), or Banded Accommodating Resistance Deadlift."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "Raising the barbell on blocks/mats makes it easier to keep a neutral spine for lifters with tight hamstrings.",
+                        "answer": true,
+                        "feedback": "True. Block pulls shorten the range of motion to match active hip-hinge mobility."
+                    },
+                    {
+                        "q": "A Deficit Deadlift is an easier beginner regression than a Kettlebell Deadlift.",
+                        "answer": false,
+                        "feedback": "False. A deficit deadlift increases range of motion and difficulty; it is an advanced progression."
+                    }
+                ],
+                "shortAnswer": {
+                    "q": "A brand-new lifter cannot reach a barbell on the floor without rounding their lower back. Which regression would you assign today, and why?",
+                    "sampleAnswer": "An Elevated Block Pull, Kettlebell Deadlift, or Trap Bar Deadlift—it raises the starting height and/or centers the load so they can hinge cleanly with a neutral spine."
+                }
+            }
+        },
+        {
+            "id": "c7",
+            "number": 7,
+            "title": "Derivatives & Related Exercises ('The Family Tree')",
+            "image": {
+                "src": "https://placehold.co/900x400/f1f5f9/0f172a?text=Image+7.1%3A+Deadlift+Family+Tree+(Conventional,+Trap+Bar,+Sumo,+RDL)",
+                "alt": "Comparison chart of four deadlift variations: Conventional, Trap Bar, Sumo, and Romanian Deadlift (RDL).",
+                "caption": "Figure 7.1 — Changing stance width, bar shape, or starting position shifts the muscular emphasis."
+            },
+            "content": [
+                "The Conventional Deadlift anchors an entire family of hip-hinge derivatives. The Trap Bar (Hex Bar) Deadlift places the lifter inside a hexagonal frame with neutral handles, moving the load directly alongside the body—shortening the lumbar moment arm and allowing slightly more knee bend/quadriceps drive.",
+                "The Sumo Deadlift uses a very wide stance with toes turned out and hands gripping inside the knees, creating a more upright torso that increases adductor/inner-thigh demand. Finally, the Romanian Deadlift (RDL — Week 9) starts from the top with soft, fixed knees to maximize eccentric hamstring stretch."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "The Trap Bar Deadlift reduces lower-back moment arm by positioning the load beside your center of mass.",
+                        "answer": true,
+                        "feedback": "True. Stepping inside the hex frame puts the load directly over the midfoot."
+                    },
+                    {
+                        "q": "In a Sumo Deadlift, your hands grip the barbell outside your legs.",
+                        "answer": false,
+                        "feedback": "False. Sumo deadlifts use a wide stance with hands gripping INSIDE the knees."
+                    }
+                ],
+                "shortAnswer": {
+                    "q": "In 1 sentence, explain one reason a strength coach might choose a Trap Bar Deadlift instead of a Conventional Deadlift.",
+                    "sampleAnswer": "It reduces shear stress on the lower back, feels more natural for beginners, and allows higher lifting velocity/quad drive."
+                }
+            }
+        },
+        {
+            "id": "c8",
+            "number": 8,
+            "title": "Everyday, Tactical, Rehab & Performance Applications",
+            "image": {
+                "src": "https://placehold.co/900x400/ecfdf5/065f46?text=Image+8.1%3A+Deadlift+in+Everyday,+Tactical,+Rehab+%26+Performance",
+                "alt": "Split panel showing a physical therapy patient performing a light block pull and a field athlete performing a conventional deadlift for strength.",
+                "caption": "Figure 8.1 — Same pattern, different dose: shortened ROM for rehab vs. full-range force for performance."
+            },
+            "content": [
+                "Everyday Function: Safely lifting heavy boxes, furniture, laundry baskets, or small children directly from floor level using total-body hip and leg drive.",
+                "Tactical Applications: Lifting casualties, breaching equipment, ammo cans, and heavy field gear from the ground under time and fatigue constraints.",
+                "Rehabilitation Framing: Physical therapists reintroduce hip hinging using light kettlebell deadlifts, block pulls, or trap bar deadlifts—shortening ROM and/or centering load to minimize lumbar shear stress.",
+                "Athletic Performance: Builds maximal posterior-chain and grip strength, vertical force production, trunk rigidity, and structural resilience across all field and court sports."
+            ],
+            "formative": {
+                "cloze": [
+                    {
+                        "sentence": "Patients recovering from mild low-back irritation often start with ___ pulls to shorten the range of motion.",
+                        "answer": "block",
+                        "altAnswers": [
+                            "elevated",
+                            "rack"
+                        ],
+                        "hint": "Plates raised on mats"
+                    }
+                ],
+                "shortAnswer": {
+                    "q": "Elena is recovering from a mild lower-back strain and finds floor-height conventional deadlifts stiff. Which derivative would you prescribe and why?",
+                    "sampleAnswer": "An Elevated Block Pull or Trap Bar Deadlift—it shortens the range of motion and/or moves the load closer to the body's center of mass, reducing lumbar shear stress."
+                }
+            }
+        }
+    ],
+    "flashcards": [
+        {
+            "front": "Kinetic chain & lever class of the Conventional Deadlift?",
+            "back": "Closed Kinetic Chain (CKC); 3rd Class Lever (hip, knee, and lumbar spine axes)."
+        },
+        {
+            "front": "Where should the barbell sit over your feet during setup?",
+            "back": "Directly over the midfoot (~1 inch from the shins)—never roll it forward."
+        },
+        {
+            "front": "Where should the scapulae sit at liftoff?",
+            "back": "Directly over the barbell (shoulder joints slightly ahead of the bar)."
+        },
+        {
+            "front": "Why 'pull the slack out of the bar' before lifting?",
+            "back": "Pre-tensions lats, spine, and hips, preventing a sudden jerk that causes lumbar rounding."
+        },
+        {
+            "front": "Primary Agonists of the Conventional Deadlift?",
+            "back": "Gluteus Maximus, Hamstring Complex, and Quadriceps Femoris (initial drive off floor)."
+        },
+        {
+            "front": "What is a 'Stripper Pull'?",
+            "back": "When hips shoot upward faster than shoulders off the floor. Fix: 'Push the floor away' / start hips slightly higher."
+        },
+        {
+            "front": "Proper eccentric (lowering) joint sequence?",
+            "back": "Hinge hips back first until the bar clears the patella, then bend knees to return softly."
+        },
+        {
+            "front": "Why is a Trap Bar Deadlift a safer regression for lower-back rehab?",
+            "back": "Neutral side handles center the load beside the hips, shortening the lumbar moment arm."
+        }
+    ]
+}

@@ -1,0 +1,437 @@
+{
+    "moduleId": "10.1_oh_press",
+    "course": "KP1: Kinesiology Practicum I",
+    "title": "Overhead Press",
+    "subtitle": "Phase 2: Movement Variant — Bilateral Vertical Push Pattern",
+    "videoUrl": "https://www.youtube-nocookie.com/embed/2yjwXTZQDDI",
+    "summarySheet": {
+        "primaryPattern": "Bilateral Vertical Press (OKC upper extremity / closed-chain axial force transmission through legs, 3rd Class Lever)",
+        "primaryAgonists": "Anterior deltoid, Lateral deltoid, Triceps brachii (lateral, medial, long heads), Pectoralis major (clavicular head)",
+        "synergists": "Upper trapezius, Lower trapezius, Serratus anterior, Supraspinatus",
+        "stabilizers": "Core cylinder (Rectus abdominis, Transverse abdominis, Obliques, Diaphragm), Erector spinae, Gluteus maximus, Quadriceps, Rotator cuff (Infraspinatus, Teres minor, Subscapularis)",
+        "keyCues": [
+            "Full-body tension: tripod foot rooting, glutes squeezed, quadriceps locked, ribs pinned down over pelvis",
+            "Vertical forearms directly under the bar in the front-rack starting position",
+            "Clear the face: tuck the chin slightly back ('double chin') as the bar travels straight up past the forehead",
+            "Head through the window: push torso slightly forward and stack the bar over ears, shoulders, hips, and midfoot"
+        ]
+    },
+    "posters": [
+        {
+            "phase": "1. Setup & Front Rack",
+            "img": "https://placehold.co/600x400/2a3b4c/ffffff?text=1.+Setup+%2F+Rack",
+            "caption": "Feet hip-to-shoulder width apart, glutes and quads locked. Bar resting on anterior deltoids/upper clavicle, elbows positioned slightly in front of the bar, forearms vertical."
+        },
+        {
+            "phase": "2. Mid-Range / Clearing Face",
+            "img": "https://placehold.co/600x400/2a3b4c/ffffff?text=2.+Mid-Range+%2F+Path",
+            "caption": "Head retracts slightly posteriorly to allow a straight vertical bar path directly past the nose and forehead without arching the lumbar spine."
+        },
+        {
+            "phase": "3. Dynamic Lockout",
+            "img": "https://placehold.co/600x400/2a3b4c/ffffff?text=3.+Terminal+Lockout",
+            "caption": "Elbows fully extended, scapulae upwardly rotated, and head pushed slightly forward ('through the window') so the bar stacks directly over the ears, shoulders, hips, and midfoot."
+        }
+    ],
+    "interactiveWidget": {
+        "type": "moment-arm-slider",
+        "title": "Forward Bar Drift & Lumbar Moment Arm Explorer",
+        "description": "Observe how pressing the barbell forward in front of the forehead increases the external moment arm at the shoulder and creates a destabilizing lumbar hyperextension torque."
+    },
+    "concepts": [
+        {
+            "id": "c1",
+            "number": 1,
+            "title": "Purpose & Framework Placement",
+            "image": {
+                "src": "https://placehold.co/900x400/f3e8ff/581c87?text=Image+1.1%3A+The+Strict+Overhead+Press+(Vertical+Push+Variant)",
+                "alt": "Side-view illustration of a lifter standing tall pressing a barbell vertically overhead with knees locked, glutes squeezed, and bar stacked directly over the ears and midfoot.",
+                "caption": "Figure 1.1 — The Strict Overhead Press launches Phase 2 as KP1's primary vertical push pattern."
+            },
+            "content": [
+                "Welcome to Phase 2 (Movement Variants)! The Strict Overhead Press (also known as the Military Press) is KP1's foundational vertical push pattern. Unlike the Bench Press—where a flat bench stabilizes your entire torso externally—the standing overhead press forces you to support weight vertically overhead while balancing on your own two feet.",
+                "It is called a 'strict' press because the lower body stays completely still (no knee bending or hip dipping to help launch the bar). Every ounce of upward force comes strictly from the shoulders, triceps, and a rock-solid, braced core—building total-body stability and healthy overhead shoulder mechanics."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "The Strict Overhead Press is classified as a bilateral vertical push movement pattern.",
+                        "answer": true,
+                        "feedback": "True. Resistance moves straight overhead parallel to the spine."
+                    },
+                    {
+                        "q": "In a 'strict' overhead press, you should bend your knees and dip slightly to help launch the barbell off your shoulders.",
+                        "answer": false,
+                        "feedback": "False. Using leg drive turns the lift into a Push Press (Week 12). In a strict press, the legs stay locked straight."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "The standing overhead press trains the ___ push movement pattern without any external bench support.",
+                        "answer": "vertical",
+                        "altAnswers": [],
+                        "hint": "Straight up overhead"
+                    },
+                    {
+                        "sentence": "Because no knee bend or leg drive is allowed, this variation is called a ___ press.",
+                        "answer": "strict",
+                        "altAnswers": [
+                            "military"
+                        ],
+                        "hint": "Opposite of push press"
+                    }
+                ],
+                "shortAnswer": {
+                    "q": "In 1–2 sentences, explain the biggest stability difference between a Barbell Bench Press and a Standing Strict Overhead Press.",
+                    "sampleAnswer": "In a bench press, the bench externally stabilizes your torso and spine. In a standing overhead press, your core, glutes, and legs must stabilize your entire body against gravity on your own two feet."
+                }
+            }
+        },
+        {
+            "id": "c2",
+            "number": 2,
+            "title": "Technical Execution (The 5-Step Setup)",
+            "image": {
+                "src": "https://placehold.co/900x400/eff6ff/1e3a8a?text=Image+2.1%3A+The+5-Step+Overhead+Press+Setup+(Grip,+Rack,+Brace,+Chin+Back,+Lockout)",
+                "alt": "Five-panel illustration showing the barbell overhead press from front-rack setup and bracing to chin tuck, vertical bar path past the forehead, and stacked overhead lockout.",
+                "caption": "Figure 2.1 — Move your head around the bar (not the bar around your head) for the straightest possible bar path."
+            },
+            "content": [
+                "Great overhead pressing starts with a tight, stacked front-rack position: (1) Set rack J-hooks at upper-sternum height, grip the bar just outside shoulder width, seating it over the heel of the palm with straight, stacked wrists and wrapped thumbs. (2) Unrack onto your anterior deltoids/upper clavicle, stepping back 1–2 steps into a hip-to-shoulder width stance with tripod feet and elbows positioned slightly forward of the bar so forearms remain strictly vertical.",
+                "(3) Squeeze glutes, lock quadriceps, pull ribs down, and inhale into the abdomen for 360° intra-abdominal pressure (IAP). (4) Gently retract your chin straight back ('double chin') to clear the face and press straight upward past the nose and forehead. (5) The instant the bar clears the forehead, push your head and chest gently forward ('head through the window') to lock out with elbows fully extended, scapulae upwardly rotated, and bar stacked over ears, shoulders, hips, and midfoot. Reverse smoothly back to the front rack."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "Before starting the press, your elbows should point slightly in front of the barbell so your forearms stay strictly vertical.",
+                        "answer": true,
+                        "feedback": "True. Forearms stacked vertically beneath the bar create the strongest launch position."
+                    },
+                    {
+                        "q": "During the upward press, you should push the barbell far forward around your nose so you don't have to move your head.",
+                        "answer": false,
+                        "feedback": "False. Keep the bar path straight vertical and tuck your chin back gently so the bar clears your face closely."
+                    },
+                    {
+                        "q": "At lockout, the barbell should sit directly over your ears, glenohumeral joints, hips, and midfoot.",
+                        "answer": true,
+                        "feedback": "True. Vertical joint stacking supports the load cleanly without straining the lower back."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "To clear your face while keeping the bar path vertical, gently pull your ___ straight back.",
+                        "answer": "chin",
+                        "altAnswers": [
+                            "head"
+                        ],
+                        "hint": "Double chin cue"
+                    },
+                    {
+                        "sentence": "Once the bar clears your forehead, push your head forward—often cued as 'poke your head through the ___.'",
+                        "answer": "window",
+                        "altAnswers": [],
+                        "hint": "Framed opening in a wall"
+                    }
+                ],
+                "ordering": {
+                    "prompt": "Put the 5 Strict Overhead Press steps in correct chronological order:",
+                    "steps": [
+                        "Grip just outside shoulder-width over heel of palm with stacked wrists.",
+                        "Unrack onto anterior deltoids/clavicle with elbows slightly ahead of bar (vertical forearms).",
+                        "Squeeze glutes, lock quads, ribs down, and lock in 360° IAP.",
+                        "Tuck chin gently back and press the bar straight vertically past the face.",
+                        "Push head through the window and lock out directly over ears, shoulders, hips, and midfoot."
+                    ]
+                },
+                "shortAnswer": {
+                    "q": "What role do the gluteus maximus and quadriceps perform during a strict standing Barbell Overhead Press?",
+                    "sampleAnswer": "They contract isometrically to create a rigid lower-body pillar that prevents excessive anterior pelvic tilt and lumbar hyperextension."
+                }
+            }
+        },
+        {
+            "id": "c3",
+            "number": 3,
+            "title": "Functional Anatomy (The 4 Muscle Roles)",
+            "image": {
+                "src": "https://placehold.co/900x400/ecfdf5/065f46?text=Image+3.1%3A+Overhead+Press+Anatomy+(Delts,+Triceps,+Traps,+Serratus,+Core)",
+                "alt": "Anterior and posterior muscle diagram labeling the anterior and lateral deltoids, triceps brachii, upper and lower trapezius, serratus anterior, and core abdominals.",
+                "caption": "Figure 3.1 — Deltoids, triceps, and clavicular pec drive the bar up while the scapular force couple clears shoulder space."
+            },
+            "content": [
+                "The Strict Overhead Press relies on seamless coordination between the shoulder, arm, and scapular muscles. The primary Agonists are the Anterior Deltoid, Lateral Deltoid, Triceps Brachii (lateral, medial, long heads), and Pectoralis Major (clavicular head).",
+                "Three muscles work together as the primary upward-rotation force couple for safe scapulohumeral rhythm: the Upper Trapezius, Lower Trapezius, and Serratus Anterior (assisted by Supraspinatus for initial abduction). Meanwhile, the Core Cylinder (Rectus abdominis, Transverse abdominis, Obliques, Diaphragm), Erector Spinae, Gluteus Maximus, Quadriceps, and Rotator Cuff (Infraspinatus, Teres minor, Subscapularis) act as Fixators."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "The Upper Trapezius, Lower Trapezius, and Serratus Anterior form the primary force couple that upwardly rotates the scapula.",
+                        "answer": true,
+                        "feedback": "True. Upward rotation of the glenoid fossa clears subacromial space for safe overhead flexion."
+                    },
+                    {
+                        "q": "The quadriceps are the primary agonists pushing the barbell up during a strict overhead press.",
+                        "answer": false,
+                        "feedback": "False. The deltoids, triceps, and clavicular pec are the primary agonists; the quads act as isometric stabilizers."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "The upper trapezius, lower trapezius, and ___ anterior form the primary upward-rotation force couple.",
+                        "answer": "serratus",
+                        "altAnswers": [],
+                        "hint": "Upward rotator along the ribs"
+                    },
+                    {
+                        "sentence": "The ___ brachii extend the elbows to finish the overhead lockout.",
+                        "answer": "triceps",
+                        "altAnswers": [],
+                        "hint": "Back of the upper arm"
+                    }
+                ],
+                "matching": {
+                    "prompt": "Match each muscle group to its primary role in the Strict Overhead Press:",
+                    "pairs": [
+                        {
+                            "item": "Anterior/Lateral Deltoid & Triceps",
+                            "match": "Agonist (Prime Mover)"
+                        },
+                        {
+                            "item": "Upper/Lower Traps & Serratus Anterior",
+                            "match": "Synergist (Upward rotation force couple)"
+                        },
+                        {
+                            "item": "Core Cylinder, Glutes & Quads",
+                            "match": "Fixator (Rigid pillar against hyperextension)"
+                        },
+                        {
+                            "item": "Rotator Cuff (IST/Subscap)",
+                            "match": "Fixator (Glenohumeral centering)"
+                        }
+                    ]
+                },
+                "shortAnswer": {
+                    "q": "Why must your shoulder blades rotate upward (rather than stay pinned down) as you press a barbell straight overhead?",
+                    "sampleAnswer": "Upward rotation keeps the ball-and-socket joint aligned and opens subacromial space, preventing shoulder tendon impingement at the top."
+                }
+            }
+        },
+        {
+            "id": "c4",
+            "number": 4,
+            "title": "Biomechanical Foundations (Stacked Lockout)",
+            "image": {
+                "src": "https://placehold.co/900x400/fffbeb/92400e?text=Image+4.1%3A+Stacked+Lockout+(Zero+Moment+Arm)+vs.+Forward+Bar+Path+(High+Stress)",
+                "alt": "Side-by-side line diagram showing a vertical plumb line through bar, ears, shoulders, hips, and midfoot versus a forward-drifting bar creating lumbar arching.",
+                "caption": "Figure 4.1 — Stacking the bar directly over the ears eliminates awkward horizontal moment arms."
+            },
+            "content": [
+                "Operating in the Sagittal / Scapular planes as an Open Kinetic Chain (OKC) movement for the upper extremity (with closed-chain axial force transmission through the legs) and a 3rd Class Lever across the shoulder and elbow axes, the Strict Overhead Press obeys a simple rule: vertical is strongest.",
+                "The barbell must travel in a straight vertical line over the midfoot. Any forward drift in front of the forehead lengthens the external moment arm at the shoulder and creates destabilizing lumbar hyperextension torque. Pushing the head forward at lockout stacks the bar directly over the ears, glenohumeral joints, hips, and midfoot."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "Pressing the barbell 4 inches forward in front of your forehead shortens the moment arm and makes the lift easier.",
+                        "answer": false,
+                        "feedback": "False. Forward drift lengthens the moment arm, making the lift heavier and stressing the lower back."
+                    },
+                    {
+                        "q": "At proper overhead lockout, a vertical plumb line should pass through the barbell, ears, shoulders, hips, and midfoot.",
+                        "answer": true,
+                        "feedback": "True. Vertical stacking maximizes skeletal support and minimizes strain."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "The Strict Overhead Press operates in the sagittal / ___ plane.",
+                        "answer": "scapular",
+                        "altAnswers": [],
+                        "hint": "Plane aligned with the shoulder blade"
+                    },
+                    {
+                        "sentence": "Keeping the bar close to your face minimizes the horizontal ___ arm.",
+                        "answer": "moment",
+                        "altAnswers": [
+                            "lever"
+                        ],
+                        "hint": "Distance creating torque"
+                    }
+                ],
+                "shortAnswer": {
+                    "q": "In 1–2 sentences, explain what happens to a lifter's lower back when the barbell finishes too far forward in front of their head.",
+                    "sampleAnswer": "The lifter often arches their lower back backward ('banana back') to balance the forward load, placing compressive shear stress on the lumbar facet joints."
+                }
+            }
+        },
+        {
+            "id": "c5",
+            "number": 5,
+            "title": "Common Missteps, Faults & Coaching Cues",
+            "image": {
+                "src": "https://placehold.co/900x400/fef2f2/991b1b?text=Image+5.1%3A+Common+OHP+Errors+(Banana+Back,+Forward+Bar+Path,+Bent+Wrists)",
+                "alt": "Three-panel illustration showing excessive lumbar hyperextension ('banana back'), pressing the bar forward around the face, and bent wrists.",
+                "caption": "Figure 5.1 — Spot lumbar arching, forward bar drift, and bent wrists early; fix each with one crisp cue."
+            },
+            "content": [
+                "1. Excessive Lumbar Hyperextension ('Laying Back' / 'Banana Back'): Caused by limited thoracic extension/shoulder flexion mobility, weak anterior core bracing, or excessive load. Fix: Reduce load, cue 'ribs down, glutes tight,' and add dead bugs, thoracic foam rolling, or seated Z-presses.",
+                "2. Bar Looping Forward Around the Face: Failure to tuck the chin back on initiation. Fix: Cue 'double chin—move your face out of the way, press straight to the ceiling' with lighter tempo reps.",
+                "3. Hyperextended Wrists / Elbows Flared Behind Bar: Gripping too high in fingers or failing to set elbows anterior to the bar. Fix: Seat bar over heel of the palm and cue 'knuckles to the ceiling / stack your wrists.'"
+            ],
+            "formative": {
+                "matching": {
+                    "prompt": "Match each Overhead Press fault to its primary coaching cue or fix:",
+                    "pairs": [
+                        {
+                            "item": "Excessive Lumbar Arch ('Banana Back')",
+                            "match": "Reduce load / 'ribs down, glutes tight'"
+                        },
+                        {
+                            "item": "Bar Looping Forward Around Face",
+                            "match": "'Double chin—press straight to ceiling'"
+                        },
+                        {
+                            "item": "Hyperextended Wrists / Flared Elbows",
+                            "match": "Heel of palm / 'knuckles to ceiling'"
+                        }
+                    ]
+                },
+                "shortAnswer": {
+                    "q": "A partner leans sharply backward every time they press the bar past their forehead. Give ONE cue for their core/glutes and ONE cue for their head.",
+                    "sampleAnswer": "Core/Glutes: 'Ribs down and squeeze your glutes.' Head: 'Double chin / poke your head through the window.'"
+                }
+            }
+        },
+        {
+            "id": "c6",
+            "number": 6,
+            "title": "Progressions & Regressions",
+            "image": {
+                "src": "https://placehold.co/900x400/ecfeff/155e75?text=Image+6.1%3A+OHP+Ladder+(Landmine+Press+%E2%86%92+Seated+DB+%E2%86%92+Standing+BB+%E2%86%92+Z-Press)",
+                "alt": "Progression ladder moving from Half-Kneeling Landmine Press and Seated DB Press to Standing Barbell Overhead Press and Z-Press.",
+                "caption": "Figure 6.1 — Adjust pressing angle or torso support to match every lifter's shoulder mobility and core strength."
+            },
+            "content": [
+                "Regressions (Motor Pattern / Rehab): Half-Kneeling Landmine Press (angled upward-and-forward arc reduces end-range glenohumeral flexion demands while training upward rotation and anti-extension core control) or Neutral-Grip Seated Dumbbell Press.",
+                "Baseline (Health & Foundation): Standing Strict Barbell Overhead Press.",
+                "Progressions (Athletic Performance): Barbell Push Press (adding explosive leg drive) or Barbell Z-Press (seated flat on floor with legs straight out—zero back support or leg cheating!)."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "A Half-Kneeling Landmine Press is a shoulder-friendly regression because its angled path reduces end-range shoulder flexion demands.",
+                        "answer": true,
+                        "feedback": "True. It avoids impingement while still training upward scapular rotation and core bracing."
+                    },
+                    {
+                        "q": "A Z-Press sitting on the floor is an easier beginner regression than a seated back-supported press.",
+                        "answer": false,
+                        "feedback": "False. The Z-Press removes all back support and leg bracing—it is a strict advanced progression."
+                    }
+                ],
+                "shortAnswer": {
+                    "q": "Which overhead press regression would you give a client who feels a mild pinch in the front of their shoulder pressing a straight bar overhead?",
+                    "sampleAnswer": "A Half-Kneeling Landmine Press (or Neutral-Grip Dumbbell Press)—it adjusts the pressing angle/grip to open subacromial shoulder space."
+                }
+            }
+        },
+        {
+            "id": "c7",
+            "number": 7,
+            "title": "Derivatives & Related Exercises ('The Family Tree')",
+            "image": {
+                "src": "https://placehold.co/900x400/f1f5f9/0f172a?text=Image+7.1%3A+Vertical+Push+Family+Tree+(Strict+OHP,+Seated+DB,+Arnold+Press,+Push+Press)",
+                "alt": "Comparison grid showing four vertical push variations: Strict Barbell OHP, Seated DB Press, Arnold Press, and Push Press.",
+                "caption": "Figure 7.1 — Changing equipment, rotation, or leg drive tailors the vertical push to hypertrophy or power."
+            },
+            "content": [
+                "The Strict Overhead Press anchors a rich family of vertical pressing exercises. The Seated Dumbbell Press isolates shoulder hypertrophy with less standing core fatigue. The Arnold Press adds a smooth rotation from palms-facing-you at the bottom to palms-forward at the top for complete deltoid stimulation.",
+                "When you add an explosive lower-body dip-and-drive to launch heavier weight overhead, the lift transforms into the Push Press (Phase 3 — Week 12), shifting the goal from strict strength to kinetic-chain power."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "Adding an explosive lower-body dip-and-drive to the overhead press creates a Push Press.",
+                        "answer": true,
+                        "feedback": "True. Push Press is our Phase 3 ballistic push (Week 12)."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "The ___ Press rotates the dumbbells from palms-in at the bottom to palms-forward at the top.",
+                        "answer": "Arnold",
+                        "altAnswers": [
+                            "arnold"
+                        ],
+                        "hint": "Named after a famous bodybuilder"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "c8",
+            "number": 8,
+            "title": "Everyday, Tactical, Rehab & Performance Applications",
+            "image": {
+                "src": "https://placehold.co/900x400/f3e8ff/581c87?text=Image+8.1%3A+Vertical+Push+in+Everyday,+Tactical,+Rehab+%26+Performance",
+                "alt": "Split panel showing a physical therapy client doing an angled landmine press and an overhead athlete performing a strict barbell press.",
+                "caption": "Figure 8.1 — Landmine presses protect healing shoulders; strict presses build overhead stability and lockout strength."
+            },
+            "content": [
+                "Everyday Function: Placing heavy boxes, luggage, or household supplies onto high shelves safely without straining the lower back or neck.",
+                "Tactical Applications: Lifting gear or supplies over obstacles, overhead rigging/stabilization, and climbing/pushing overhead during rescue operations.",
+                "Rehabilitation Framing: Physical therapists prescribe half-kneeling landmine presses or light neutral-grip dumbbell presses for overhead athletes recovering from shoulder impingement—strengthening the serratus anterior in a pain-free scapular plane.",
+                "Athletic Performance: Foundational upper-body vertical pressing strength, scapulohumeral stability, and overhead force transfer for throwing, swimming, and Olympic weightlifting."
+            ],
+            "formative": {
+                "cloze": [
+                    {
+                        "sentence": "In shoulder rehab, landmine presses safely train the ___ anterior without forcing vertical impingement.",
+                        "answer": "serratus",
+                        "altAnswers": [],
+                        "hint": "Upward rotator along the ribs"
+                    }
+                ],
+                "shortAnswer": {
+                    "q": "A competitive swimmer feels mild front-shoulder pinching during straight-bar overhead presses. Which derivative would you prescribe and why?",
+                    "sampleAnswer": "A Half-Kneeling Landmine Press (or Neutral-Grip DB Press)—it shifts the press to a safer angled path that keeps subacromial space open while building serratus anterior strength."
+                }
+            }
+        }
+    ],
+    "flashcards": [
+        {
+            "front": "Kinetic chain & lever class of the Strict Overhead Press?",
+            "back": "OKC upper extremity (closed-chain axial force through legs); 3rd Class Lever (shoulder & elbow axes)."
+        },
+        {
+            "front": "Which three muscles form the upward-rotation scapular force couple?",
+            "back": "Upper Trapezius, Lower Trapezius, and Serratus Anterior."
+        },
+        {
+            "front": "Primary Agonists of the Strict Overhead Press?",
+            "back": "Anterior/Lateral Deltoids, Triceps Brachii, and Pectoralis Major (clavicular head)."
+        },
+        {
+            "front": "How do you clear your face while keeping the bar path vertical?",
+            "back": "Retract chin straight back ('double chin')—never loop the bar around your nose."
+        },
+        {
+            "front": "At lockout, where should the barbell align from the side view?",
+            "back": "Stacked directly over the ears, glenohumeral joints, hips, and midfoot ('head through the window')."
+        },
+        {
+            "front": "What role do glutes and quads play in a strict standing OHP?",
+            "back": "Isometric stabilizers creating a rigid base to prevent anterior pelvic tilt and lumbar hyperextension."
+        },
+        {
+            "front": "Best regression for a client with front-shoulder pinching overhead?",
+            "back": "Half-Kneeling Landmine Press (angled path) or Neutral-Grip Seated Dumbbell Press."
+        },
+        {
+            "front": "Strict Overhead Press vs. Push Press: biggest difference?",
+            "back": "Strict OHP uses zero leg drive; Push Press adds an explosive dip-and-drive."
+        }
+    ]
+}

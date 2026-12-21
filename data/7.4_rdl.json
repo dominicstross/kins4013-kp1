@@ -1,0 +1,448 @@
+{
+    "moduleId": "7.4_rdl",
+    "course": "KP1: Kinesiology Practicum I",
+    "title": "Romanian Deadlift (RDL)",
+    "subtitle": "Phase 2: Movement Variant — Eccentric Hip-Hinge Pattern",
+    "videoUrl": "https://www.youtube-nocookie.com/embed/JCXUYuzwNrM",
+    "summarySheet": {
+        "primaryPattern": "Bilateral Hip Hinge (Closed Kinetic Chain, 3rd Class Lever)",
+        "primaryAgonists": "Gluteus maximus, Hamstring complex (Biceps femoris, Semitendinosus, Semimembranosus)",
+        "synergists": "Adductor magnus (posterior/ischiocondylar fibers), Erector spinae (Iliocostalis, Longissimus, Spinalis)",
+        "stabilizers": "Latissimus dorsi, Middle/Lower trapezius, Rhomboids, Core cylinder (Transverse abdominis, Obliques, Diaphragm, Pelvic floor), Forearm flexors",
+        "keyCues": [
+            "Tripod foot rooting (equal pressure across 1st MTP, 5th MTP, and calcaneus)",
+            "Soft knees: unlock once at top (15–20° fixed flexion), then hold knee angle fixed throughout hinge",
+            "Reach pelvis backward like closing a car door with your glutes; stop when posterior pelvic translation ceases",
+            "Bar skim: engage lats to maintain constant light contact against thighs/shins"
+        ]
+    },
+    "posters": [
+        {
+            "phase": "1. Setup & Unrack",
+            "img": "https://placehold.co/600x400/2a3b4c/ffffff?text=1.+Setup+%2F+Rooting",
+            "caption": "Tall standing posture, lats packed ('armpits locked'), pelvis neutral, ribs pinned down over hips."
+        },
+        {
+            "phase": "2. End-Range Hinge",
+            "img": "https://placehold.co/600x400/2a3b4c/ffffff?text=2.+End-Range+Hinge",
+            "caption": "Maximal posterior pelvic translation. Shins remain perpendicular to floor. Neutral cervical/thoracic/lumbar spine."
+        },
+        {
+            "phase": "3. Dynamic Lockout",
+            "img": "https://placehold.co/600x400/2a3b4c/ffffff?text=3.+Terminal+Lockout",
+            "caption": "Full hip extension via glute contraction. Avoid lumbar hyperextension or backward leaning."
+        }
+    ],
+    "interactiveWidget": {
+        "type": "moment-arm-slider",
+        "title": "Bar Drift & External Torque Explorer",
+        "description": "Adjust the horizontal distance of the barbell from the hip joint to observe the exponential increase in external flexion moment experienced across the lumbar spine (L4-S1)."
+    },
+    "concepts": [
+        {
+            "id": "c1",
+            "number": 1,
+            "title": "Purpose & Framework Placement",
+            "image": {
+                "src": "https://placehold.co/900x400/ecfdf5/065f46?text=Image+1.1%3A+Romanian+Deadlift+(Top-Down+Eccentric+Hip+Hinge)",
+                "alt": "Side-view illustration of a lifter performing a Romanian Deadlift (RDL) with a flat neutral back, soft locked knees, hips pushed far backward, and the barbell gliding just below the knees.",
+                "caption": "Figure 1.1 — The RDL isolates the posterior chain under continuous tension without touching the floor."
+            },
+            "content": [
+                "The Romanian Deadlift (RDL) is the hip-hinge variant of Phase 2. Unlike the Conventional Deadlift (Week 2)—which starts from a dead stop on the floor with a concentric pull upward—the RDL begins standing tall at the top with an eccentric (lowering) hip hinge.",
+                "Because the barbell never rests on the floor between reps, the hamstrings, glutes, and spinal erectors stay under continuous tension throughout the entire set. Functionally, the RDL is the premier exercise for building hamstring hypertrophy, eccentric resilience (crucial for sprint deceleration), and teaching the exact 'hang' position used in Phase 3's Jump Shrug (Week 11)."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "Like the Conventional Deadlift, every repetition of a Romanian Deadlift begins from a dead stop on the floor.",
+                        "answer": false,
+                        "feedback": "False. The RDL starts standing tall with an eccentric lowering phase and never rests on the floor between reps."
+                    },
+                    {
+                        "q": "The RDL keeps the hamstrings and glutes under continuous muscular tension throughout the set.",
+                        "answer": true,
+                        "feedback": "True. Stopping once posterior pelvic translation ceases without resting maintains constant posterior-chain tension."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "Unlike a conventional deadlift, the RDL starts standing tall with an ___ (lowering) phase.",
+                        "answer": "eccentric",
+                        "altAnswers": [],
+                        "hint": "Lengthening under control"
+                    },
+                    {
+                        "sentence": "Mastering the RDL teaches the exact mid-thigh '___' position used later in Phase 3's Jump Shrug.",
+                        "answer": "hang",
+                        "altAnswers": [
+                            "power"
+                        ],
+                        "hint": "Bar hanging against thighs"
+                    }
+                ],
+                "shortAnswer": {
+                    "q": "In 1–2 sentences, explain the biggest difference in starting phase and resting tension between a Conventional Deadlift and an RDL.",
+                    "sampleAnswer": "The Conventional Deadlift starts from a dead stop on the floor with a concentric pull and rests between reps; the RDL starts standing tall with an eccentric lowering phase and maintains continuous tension without touching the floor."
+                }
+            }
+        },
+        {
+            "id": "c2",
+            "number": 2,
+            "title": "Technical Execution (The 5-Step Setup)",
+            "image": {
+                "src": "https://placehold.co/900x400/eff6ff/1e3a8a?text=Image+2.1%3A+The+5-Step+RDL+Setup+(Unrack,+Soft+Knees,+Hinge+Back,+Stop,+Drive)",
+                "alt": "Five-panel illustration showing the RDL sequence from standing tall holding the bar against thighs, unlocking soft knees, pushing hips far backward with bar shaved close, stopping when hips stop moving back, and driving hips forward to tall lockout.",
+                "caption": "Figure 2.1 — Push your hips straight backward until they stop moving—never chase the floor with your lower back."
+            },
+            "content": [
+                "Mastering the RDL is about hip travel, not depth: (1) Root feet hip-width apart (tripod feet, toes forward or 5–10° outward turnout), holding the barbell against your upper thighs with an overhand grip just outside your hips and lats engaged ('armpits locked'). (2) Unlock your knees slightly into a soft (15–20° fixed flexion) bend and freeze that joint angle.",
+                "(3) Establish 360° intra-abdominal pressure (IAP) via diaphragmatic breath and initiate descent entirely by translating the pelvis posteriorly toward the wall behind you ('close a car door behind you')—shaving the barbell smoothly down your legs while keeping your spine neutral (eyes ~6 feet ahead). (4) Reverse direction the exact instant posterior pelvic translation ceases (usually just below the knees/mid-shin) without lumbar flexion. (5) Drive the floor away to extend the hips to full glute lockout (no lumbar hyperextension)."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "During an RDL, you should keep lowering the barbell until the weight plates touch the floor, even if your lower back rounds.",
+                        "answer": false,
+                        "feedback": "False. Depth is strictly determined by active hip-hinge capacity—stop once posterior pelvic translation ceases."
+                    },
+                    {
+                        "q": "You should maintain a soft (15–20°), fixed bend in your knees throughout the entire RDL.",
+                        "answer": true,
+                        "feedback": "True. Fixed soft knees maximize hamstring stretch without turning the lift into a squat."
+                    },
+                    {
+                        "q": "Dragging the barbell smoothly down your thighs keeps the load balanced over your midfoot.",
+                        "answer": true,
+                        "feedback": "True. Engaged lats keep the bar pinned close to your legs to minimize the external spinal moment arm."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "Unlock your knees slightly into a soft (___ degree) fixed bend and freeze that angle during the hinge.",
+                        "answer": "15-20",
+                        "altAnswers": [
+                            "15",
+                            "15°",
+                            "10-15"
+                        ],
+                        "hint": "Small angle between 15 and 20"
+                    },
+                    {
+                        "sentence": "Stop lowering the barbell the exact moment your ___ stop moving backward.",
+                        "answer": "hips",
+                        "altAnswers": [
+                            "pelvis"
+                        ],
+                        "hint": "Main joint hinging back"
+                    }
+                ],
+                "ordering": {
+                    "prompt": "Put the 5 RDL execution steps in correct chronological order:",
+                    "steps": [
+                        "Root tripod feet hip-width apart and hold bar against thighs with engaged lats.",
+                        "Unlock knees into a soft (15–20°) fixed bend and freeze that angle.",
+                        "Establish 360° IAP and translate pelvis posteriorly, shaving the bar down legs.",
+                        "Stop lowering the instant posterior pelvic translation ceases (no lumbar flexion).",
+                        "Drive the floor away to extend hips to full glute lockout (no hyperextension)."
+                    ]
+                },
+                "shortAnswer": {
+                    "q": "What is the single most reliable technical indicator that the descent phase of an RDL is complete?",
+                    "sampleAnswer": "Posterior translation of the pelvis ceases without lumbar flexion (typically just below the knees or mid-shin)."
+                }
+            }
+        },
+        {
+            "id": "c3",
+            "number": 3,
+            "title": "Functional Anatomy (The 4 Muscle Roles)",
+            "image": {
+                "src": "https://placehold.co/900x400/f3e8ff/581c87?text=Image+3.1%3A+RDL+Anatomy+(Hamstrings,+Glutes,+Adductor+Magnus,+Erectors,+Lats)",
+                "alt": "Posterior anatomical diagram highlighting the hamstrings (biceps femoris, semitendinosus, semimembranosus), gluteus maximus, adductor magnus, erector spinae, and latissimus dorsi.",
+                "caption": "Figure 3.1 — With knees fixed, the hamstrings experience an intense eccentric stretch alongside the glutes."
+            },
+            "content": [
+                "The RDL is arguably the #1 barbell exercise for targeted posterior-chain development. Its primary Agonists (prime movers) are the Gluteus Maximus and the Hamstring Complex (Semitendinosus, Semimembranosus, Biceps Femoris long head). Assisting as Synergists are the Adductor Magnus (posterior/ischiocondylar portion) and Erector Spinae (Iliocostalis, Longissimus, Spinalis).",
+                "Meanwhile, the Latissimus Dorsi (producing shoulder extension torque to control bar drift), Core Cylinder (Transverse abdominis, Obliques, Diaphragm, Pelvic floor), Middle/Lower Trapezius, Rhomboids, and Forearm Flexors act as continuous Fixators (stabilizers) holding a flat neutral spine and pinning the barbell tight against the legs."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "The hamstrings and gluteus maximus are the primary agonists of the Romanian Deadlift.",
+                        "answer": true,
+                        "feedback": "True. Fixed soft knees isolate hip extension onto the hamstrings and glutes."
+                    },
+                    {
+                        "q": "The quadriceps undergo the primary eccentric lengthening during the descent phase of the RDL.",
+                        "answer": false,
+                        "feedback": "False. Because the knees stay fixed while the hips flex, the hamstring complex undergoes active eccentric lengthening."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "Because the knees remain nearly fixed, the ___ undergo an intense eccentric stretch during the RDL.",
+                        "answer": "hamstrings",
+                        "altAnswers": [],
+                        "hint": "Back of the thigh"
+                    },
+                    {
+                        "sentence": "The ___ dorsi act as fixators keeping the barbell pinned close to the thighs.",
+                        "answer": "latissimus",
+                        "altAnswers": [
+                            "lats",
+                            "lat"
+                        ],
+                        "hint": "Large side-back muscles"
+                    }
+                ],
+                "matching": {
+                    "prompt": "Match each muscle group to its primary role in the Romanian Deadlift:",
+                    "pairs": [
+                        {
+                            "item": "Hamstrings & Gluteus Maximus",
+                            "match": "Agonist (Eccentric stretch & hip extension)"
+                        },
+                        {
+                            "item": "Adductor Magnus & Erector Spinae",
+                            "match": "Synergist (Hip extension & spine control)"
+                        },
+                        {
+                            "item": "Latissimus Dorsi",
+                            "match": "Fixator (Prevents forward bar drift)"
+                        },
+                        {
+                            "item": "Core Cylinder & Mid/Lower Traps",
+                            "match": "Fixator (IAP stiffness & scapular stability)"
+                        }
+                    ]
+                },
+                "shortAnswer": {
+                    "q": "Why is the latissimus dorsi considered an essential dynamic stabilizer during the RDL?",
+                    "sampleAnswer": "The lats exert shoulder extension torque that pulls the barbell posteriorly into the thighs, preventing forward drift and shortening the spinal moment arm."
+                }
+            }
+        },
+        {
+            "id": "c4",
+            "number": 4,
+            "title": "Biomechanical Foundations (Eccentric Length-Tension)",
+            "image": {
+                "src": "https://placehold.co/900x400/fffbeb/92400e?text=Image+4.1%3A+RDL+Biomechanics+(Length-Tension+Stretch+%26+Midfoot+Moment+Arm)",
+                "alt": "Side-view diagram showing long horizontal hip moment arm as hips push back, keeping the bar path vertical over midfoot while the hamstrings lengthen eccentrically.",
+                "caption": "Figure 4.1 — Pushing the hips backward creates a long hip moment arm with a tight vertical bar path."
+            },
+            "content": [
+                "Operating in the Sagittal plane as a Closed Kinetic Chain (CKC) exercise and 3rd Class Lever (hip joint fulcrum, muscle effort insertion between fulcrum and external load), the RDL highlights two essential biomechanical principles: (1) Eccentric Length-Tension Loading—controlled lowering (2–4 seconds down) loads the hamstrings while stretched long, triggering tendon durability that helps protect against sprint strains.",
+                "(2) The External Moment Arm—by pushing the hips backward and keeping the barbell glued to the legs, you maximize hip-extensor overload while minimizing L4–S1 lumbar shear. Allowing the barbell to drift even 5 cm forward off the thighs significantly increases the external flexion moment arm and spinal shear."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "Controlling the eccentric lowering phase for 2–4 seconds increases hamstring tension and tendon resilience.",
+                        "answer": true,
+                        "feedback": "True. Eccentric loading under stretch is one of the best defenses against hamstring strains."
+                    },
+                    {
+                        "q": "Allowing the barbell to drift forward away from the thighs reduces torque demand on the lumbar spine.",
+                        "answer": false,
+                        "feedback": "False. Horizontal bar drift lengthens the external moment arm, significantly increasing required muscle torque and spinal shear."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "A slow, controlled lowering phase is called ___ loading.",
+                        "answer": "eccentric",
+                        "altAnswers": [],
+                        "hint": "Lengthening under tension"
+                    },
+                    {
+                        "sentence": "Relative to the hip joint fulcrum, the RDL is classified structurally as a ___ class lever.",
+                        "answer": "3rd",
+                        "altAnswers": [
+                            "third",
+                            "3"
+                        ],
+                        "hint": "Effort between fulcrum and load"
+                    }
+                ],
+                "shortAnswer": {
+                    "q": "In 1–2 sentences, explain why athletes can usually build strong hamstrings with much lighter weight on an RDL than on a Conventional Deadlift.",
+                    "sampleAnswer": "The RDL maximizes the horizontal hip moment arm, keeps constant tension without resting on the floor, and emphasizes a slow eccentric stretch."
+                }
+            }
+        },
+        {
+            "id": "c5",
+            "number": 5,
+            "title": "Common Missteps, Faults & Coaching Cues",
+            "image": {
+                "src": "https://placehold.co/900x400/fef2f2/991b1b?text=Image+5.1%3A+Common+RDL+Errors+(Knee+Squatting,+Lumbar+Flexion,+Bar+Drift)",
+                "alt": "Three-panel illustration showing a lifter rounding their lower back to touch the floor, bending their knees deeply like a squat, and letting the bar drift forward off their shins.",
+                "caption": "Figure 5.1 — Spot knee-squatting, spinal flexion, and bar drift early; fix each with one crisp cue."
+            },
+            "content": [
+                "1. Knee Squatting (Excessive Knee Flexion): Attempting to achieve artificial depth by bending knees forward, shifting load to the anterior chain. Fix: Perform RDL with shins touching a flat bench or use a wall-tap hinge progression; cue 'keep shins vertical—hips back!'",
+                "2. Spinal Flexion (Rounding Lower Back): Reaching down toward the floor after hips stop moving back, exceeding hamstring flexibility. Fix: Constrain range of motion to the depth where spinal neutrality is maintained (e.g., just below patella); cue 'proud chest' and 'pack armpits.'",
+                "3. Bar Drift / Floating Off Legs: Lack of latissimus dorsi engagement during descent. Fix: Attach a light resistance band pulling the bar forward to force isometric lat engagement; cue 'paint/shave the front of your legs with the bar.'"
+            ],
+            "formative": {
+                "matching": {
+                    "prompt": "Match each RDL fault to its primary coaching cue or fix:",
+                    "pairs": [
+                        {
+                            "item": "Knee Squatting (Excessive Flexion)",
+                            "match": "Shins touching flat bench / wall-tap hinge"
+                        },
+                        {
+                            "item": "Spinal Flexion (Rounding Back)",
+                            "match": "Constrain ROM to neutral spine / 'proud chest'"
+                        },
+                        {
+                            "item": "Bar Drift / Floating Off Legs",
+                            "match": "Light resistance band pulling forward / 'paint legs'"
+                        }
+                    ]
+                },
+                "shortAnswer": {
+                    "q": "A partner rounds their lower back during the last 4 inches trying to touch the floor on an RDL. Give ONE short, positive coaching cue to fix it.",
+                    "sampleAnswer": "Examples: 'Stop when your hips stop going back,' 'Flat back—stop at your mid-shin,' or 'Close the car door with your hips.'"
+                }
+            }
+        },
+        {
+            "id": "c6",
+            "number": 6,
+            "title": "Progressions & Regressions",
+            "image": {
+                "src": "https://placehold.co/900x400/ecfeff/155e75?text=Image+6.1%3A+RDL+Ladder+(Dowel+Hinge+%E2%86%92+DB%2FKB+RDL+%E2%86%92+Barbell+RDL+%E2%86%92+Single-Leg+%2F+Bands)",
+                "alt": "Progression ladder moving from Dowel Rod 3-Point Hinge and Elevated KB/DB RDL to Barbell RDL and Single-Leg DB RDL / Accommodating Resistance.",
+                "caption": "Figure 6.1 — Scale load, stance, or balance to match every lifter's hinge skill and symmetry."
+            },
+            "content": [
+                "Regressions (Motor Pattern / Rehab): Dowel Rod 3-Point Hinge, Elevated Kettlebell Hinge to Blocks, or Dumbbell RDL (natural neutral grip and easier control).",
+                "Baseline (Health & Foundation): Barbell Romanian Deadlift with neutral spine and fixed soft knees.",
+                "Progressions (Athletic Performance): Accommodating Resistance RDL (with Bands), Single-Leg Dumbbell RDL (unilateral hip stability and symmetry), or 4-second Tempo Eccentric RDL."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "A Dumbbell RDL or Dowel Rod 3-Point Hinge is a great beginner regression for mastering hip-hinge mechanics.",
+                        "answer": true,
+                        "feedback": "True. Lighter loads and tactile feedback let beginners learn neutral-spine hinging safely."
+                    },
+                    {
+                        "q": "A Single-Leg RDL requires less balance and hip stability than a standard Barbell RDL.",
+                        "answer": false,
+                        "feedback": "False. Standing on one leg dramatically increases balance and lateral hip-stabilization demand."
+                    }
+                ],
+                "shortAnswer": {
+                    "q": "Which RDL progression would you assign to a soccer player who has mild left-to-right hamstring strength asymmetry?",
+                    "sampleAnswer": "A Single-Leg Dumbbell RDL—it forces each leg to stabilize and work independently to close the strength gap."
+                }
+            }
+        },
+        {
+            "id": "c7",
+            "number": 7,
+            "title": "Derivatives & Related Exercises ('The Family Tree')",
+            "image": {
+                "src": "https://placehold.co/900x400/f1f5f9/0f172a?text=Image+7.1%3A+RDL+Family+Tree+(Barbell+RDL,+Single-Leg,+Good+Morning,+Cable+Pull-Through)",
+                "alt": "Comparison grid showing four hip-hinge derivatives: Barbell RDL, Single-Leg RDL, Good Morning, and Cable Pull-Through.",
+                "caption": "Figure 7.1 — Every RDL derivative shifts load location, stability, or lumbar stress."
+            },
+            "content": [
+                "The RDL anchors a versatile family of posterior-chain exercises. The Cable Pull-Through pulls horizontally backward between the legs from a low pulley—teaching hip extension with almost zero lower-back axial compression. The Good Morning places the barbell across the upper back (like a high-bar squat) during a hip hinge—dramatically lengthening the lumbar lever arm.",
+                "In sports performance, mastering the RDL directly unlocks the Hang Position used for the Jump Shrug (Phase 3 — Week 11) and Olympic weightlifting cleans."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "A Cable Pull-Through trains the hip hinge with minimal downward spinal compression.",
+                        "answer": true,
+                        "feedback": "True. Horizontal pulley tension makes it very low-back friendly."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "Placing a barbell across the upper back during a hip hinge creates a Good ___.",
+                        "answer": "Morning",
+                        "altAnswers": [
+                            "morning"
+                        ],
+                        "hint": "Greeting at sunrise"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "c8",
+            "number": 8,
+            "title": "Everyday, Tactical, Rehab & Performance Applications",
+            "image": {
+                "src": "https://placehold.co/900x400/ecfdf5/065f46?text=Image+8.1%3A+RDL+in+Everyday,+Tactical,+Rehab+%26+Performance",
+                "alt": "Split panel showing a physical therapy patient performing a controlled single-leg DB RDL and a track sprinter performing a barbell RDL.",
+                "caption": "Figure 8.1 — Controlled eccentric RDLs protect daily backs, tactical duty, healing hamstrings, and sprinters."
+            },
+            "content": [
+                "Everyday Function: Safely lifting boxes, laundry baskets, or heavy household items from knee height using a hip-dominant strategy rather than lumbar spinal flexion.",
+                "Tactical Applications: Lifting field gear, dragging wounded comrades/equipment, and fortifying the posterior chain against heavy vest/pack loads.",
+                "Rehabilitation Framing: Physical therapists rely on controlled Dumbbell RDLs and Single-Leg RDLs when returning athletes from hamstring strains—eccentric loading in a lengthened position remodels tendon tissue where sprinting injuries occur.",
+                "Athletic Performance: Direct transfer to maximal horizontal ground reaction forces, sprinting speed, vertical jumping, and hamstring strain mitigation via eccentric overload."
+            ],
+            "formative": {
+                "cloze": [
+                    {
+                        "sentence": "In hamstring rehab, RDLs rebuild strength specifically in a ___ (stretched) muscle position.",
+                        "answer": "lengthened",
+                        "altAnswers": [
+                            "stretched",
+                            "eccentric"
+                        ],
+                        "hint": "Opposite of shortened"
+                    }
+                ],
+                "shortAnswer": {
+                    "q": "A track sprinter is recovering from a mild right hamstring strain and needs controlled eccentric loading. Which RDL derivative would you prescribe and why?",
+                    "sampleAnswer": "A light Single-Leg Dumbbell RDL (or slow tempo DB RDL)—it delivers controlled eccentric loading directly to the recovering hamstring while correcting left-to-right asymmetry."
+                }
+            }
+        }
+    ],
+    "flashcards": [
+        {
+            "front": "How does an RDL start differently from a Conventional Deadlift?",
+            "back": "RDL starts standing tall with an eccentric lowering phase; Conventional starts from a dead stop on the floor."
+        },
+        {
+            "front": "What is the #1 rule telling you when to stop lowering an RDL?",
+            "back": "Stop the exact instant posterior pelvic translation ceases without lumbar flexion."
+        },
+        {
+            "front": "What should your knee angle do during an RDL?",
+            "back": "Stay softly bent (15–20° fixed flexion)—do not squat forward."
+        },
+        {
+            "front": "Kinetic chain & lever class of the Barbell RDL?",
+            "back": "Closed Kinetic Chain (CKC); 3rd Class Lever (hip joint fulcrum, effort between fulcrum and load)."
+        },
+        {
+            "front": "Primary Agonists of the Romanian Deadlift?",
+            "back": "Gluteus Maximus and Hamstring Complex (Biceps femoris, Semitendinosus, Semimembranosus)."
+        },
+        {
+            "front": "Why is the latissimus dorsi an essential stabilizer in the RDL?",
+            "back": "It exerts shoulder extension torque pulling the bar into the thighs, preventing drift and shortening the spinal moment arm."
+        },
+        {
+            "front": "Best regression for a beginner who rounds their back?",
+            "back": "Dowel Rod 3-Point Hinge, Elevated KB Hinge to Blocks, or Dumbbell RDL."
+        },
+        {
+            "front": "Which Phase 3 explosive lift builds directly on the RDL's hang position?",
+            "back": "The Jump Shrug (Week 11)."
+        }
+    ]
+}

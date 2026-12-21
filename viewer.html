@@ -1,473 +1,1101 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Exercise Instruction Engine</title>
-  <link rel="stylesheet" href="viewer.css">
-</head>
-<body>
-
-  <!-- Top App Bar -->
-  <header class="app-header">
-    <div class="header-left">
-      <button class="menu-toggle" id="btn-toggle-sidebar" aria-label="Toggle Navigation">☰ Index</button>
-      <h1 class="app-title" id="module-header-title">Loading Module...</h1>
-    </div>
-    <button class="btn-print" onclick="window.print()">
-      <span>⎙</span> Print / Save Cue Card (PDF)
-    </button>
-  </header>
-
-  <div class="app-layout">
-    <!-- Collapsible Sidebar -->
-    <aside class="sidebar" id="app-sidebar">
-      <h3>Course Modules</h3>
-      <ul class="sidebar-list">
-        <li class="sidebar-item"><a href="viewer.html?id=squat">Back Squat</a></li>
-        <li class="sidebar-item active"><a href="viewer.html?id=rdl">Barbell RDL</a></li>
-        <li class="sidebar-item"><a href="viewer.html?id=bench">Barbell Bench Press</a></li>
-        <li class="sidebar-item"><a href="viewer.html?id=overhead-press">Overhead Press</a></li>
-      </ul>
-    </aside>
-
-    <!-- Main Dynamic Viewer Area -->
-    <main class="main-content">
-      
-      <!-- PRINT ONLY CONTAINER: Shown solely when window.print() is executed -->
-      <section class="print-only-summary" id="print-cue-card"></section>
-
-      <!-- TAB NAVIGATION -->
-      <nav class="tabs-nav" role="tablist">
-        <button class="tab-btn active" data-tab="tab-execution">1. Execution & Cues</button>
-        <button class="tab-btn" data-tab="tab-biomechanics">2. Biomechanics & Torque</button>
-        <button class="tab-btn" data-tab="tab-analysis">3. Error Analysis</button>
-        <button class="tab-btn" data-tab="tab-applications">4. Applications & Exam</button>
-      </nav>
-
-      <!-- TAB 1: EXECUTION -->
-      <section id="tab-execution" class="tab-panel active">
-        <div class="card">
-          <h2>Technical Demonstration</h2>
-          <div class="video-responsive" id="video-container"></div>
-          
-          <h2>3-Frame Movement Sequence</h2>
-          <div class="poster-grid" id="poster-container"></div>
-
-          <div class="split-grid">
-            <div>
-              <h3>Setup Checkpoints</h3>
-              <ul class="bullet-list" id="cues-setup"></ul>
-            </div>
-            <div>
-              <h3>Execution Cues</h3>
-              <ul class="bullet-list" id="cues-execution"></ul>
-            </div>
-          </div>
-        </div>
-
-        <div class="assessment-box" id="formative-exec"></div>
-      </section>
-
-      <!-- TAB 2: BIOMECHANICS & ANATOMY -->
-      <section id="tab-biomechanics" class="tab-panel">
-        <div class="card">
-          <h2>Kinesiological Classification</h2>
-          <table class="data-table">
-            <tr>
-              <th>Plane of Motion</th>
-              <td id="bio-plane"></td>
-            </tr>
-            <tr>
-              <th>Kinetic Chain</th>
-              <td id="bio-chain"></td>
-            </tr>
-            <tr>
-              <th>Lever System</th>
-              <td id="bio-lever"></td>
-            </tr>
-          </table>
-
-          <h2>Functional Muscle Actions</h2>
-          <div class="split-grid">
-            <div>
-              <h3>Prime Movers (Agonists)</h3>
-              <ul class="bullet-list" id="bio-agonists"></ul>
-              <h3 style="margin-top:1rem;">Synergists</h3>
-              <ul class="bullet-list" id="bio-synergists"></ul>
-            </div>
-            <div>
-              <h3>Stabilizers (Neutralizers/Fixators)</h3>
-              <ul class="bullet-list" id="bio-stabilizers"></ul>
-            </div>
-          </div>
-        </div>
-
-        <!-- Interactive Simulation Container -->
-        <div class="card interactive-sim-container">
-          <h2>Interactive Moment Arm Explorer</h2>
-          <div class="simulator-box">
-            <p>Simulate the effect of horizontal bar drift off the thighs on lumbar moment arm & shear force (assuming 100 kg system load):</p>
-            <div class="sim-slider-row">
-              <label for="bar-drift-slider">Bar Drift (cm):</label>
-              <input type="range" id="bar-drift-slider" min="0" max="15" value="1" step="0.5">
-              <span id="drift-val" style="font-weight:700;">1.0 cm</span>
-            </div>
-            <div class="sim-metrics">
-              <div class="metric-card">
-                <div class="val" id="metric-moment-arm">26.0 cm</div>
-                <div class="lbl">Total L4/S1 Moment Arm</div>
-              </div>
-              <div class="metric-card">
-                <div class="val" id="metric-torque">255 N·m</div>
-                <div class="lbl">External Flexion Torque</div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="assessment-box" id="formative-bio"></div>
-      </section>
-
-      <!-- TAB 3: ERROR ANALYSIS -->
-      <section id="tab-analysis" class="tab-panel">
-        <div class="card">
-          <h2>Common Technical Missteps & Corrective Constraints</h2>
-          <table class="data-table">
-            <thead>
-              <tr>
-                <th>Observed Fault</th>
-                <th>Underlying Root Cause</th>
-                <th>Corrective Drill / Constraint</th>
-              </tr>
-            </thead>
-            <tbody id="missteps-body"></tbody>
-          </table>
-        </div>
-
-        <div class="assessment-box" id="formative-err"></div>
-      </section>
-
-      <!-- TAB 4: APPLICATIONS & SUMMATIVE EXAM -->
-      <section id="tab-applications" class="tab-panel">
-        <div class="card">
-          <h2>Functional Transfer Demands</h2>
-          <div class="split-grid">
-            <div>
-              <h3>Activities of Daily Living (ADLs)</h3>
-              <p id="app-everyday"></p>
-              <h3 style="margin-top:1rem;">Tactical & Occupational</h3>
-              <p id="app-tactical"></p>
-            </div>
-            <div>
-              <h3>Athletic Performance</h3>
-              <p id="app-performance"></p>
-            </div>
-          </div>
-
-          <h2 style="margin-top:1.5rem;">Progression & Regression Spectrum</h2>
-          <table class="data-table">
-            <thead>
-              <tr>
-                <th>Tier</th>
-                <th>Exercise Variation</th>
-              </tr>
-            </thead>
-            <tbody id="progressions-body"></tbody>
-          </table>
-        </div>
-
-        <!-- Summative Exam Section -->
-        <div class="card" id="summative-container">
-          <h2 id="sum-title">End-of-Module Competency Assessment</h2>
-          <p id="sum-instructions" style="color:var(--text-muted); margin-bottom:1rem;"></p>
-          <div id="sum-questions-list"></div>
-          <button class="btn-action" id="btn-submit-exam" style="margin-top:1rem; width:100%; padding:0.75rem;">Submit Assessment</button>
-          <div id="exam-score-banner" style="display:none; margin-top:1rem; padding:1rem; font-weight:700; text-align:center; border-radius:var(--radius);"></div>
-        </div>
-      </section>
-
-    </main>
-  </div>
-
-  <!-- SCRIPT ENGINE -->
-  <script>
-    let EXERCISE_DATA = null;
-
-    document.addEventListener("DOMContentLoaded", async () => {
-      // 1. Sidebar Toggle
-      document.getElementById("btn-toggle-sidebar").addEventListener("click", () => {
-        document.getElementById("app-sidebar").classList.toggle("hidden");
-      });
-
-      // 2. Tab Navigation Logic
-      const tabBtns = document.querySelectorAll(".tab-btn");
-      tabBtns.forEach(btn => {
-        btn.addEventListener("click", () => {
-          tabBtns.forEach(b => b.classList.remove("active"));
-          document.querySelectorAll(".tab-panel").forEach(p => p.classList.remove("active"));
-          btn.classList.add("active");
-          document.getElementById(btn.dataset.tab).classList.add("active");
-        });
-      });
-
-      // 3. Load JSON Data
-      const urlParams = new URLSearchParams(window.location.search);
-      const exerciseId = urlParams.get("id") || "rdl";
-
-      try {
-        const response = await fetch(`data/${exerciseId}.json`);
-        if (!response.ok) throw new Error("Module not found");
-        EXERCISE_DATA = await response.json();
-        renderModule(EXERCISE_DATA);
-      } catch (err) {
-        document.querySelector(".main-content").innerHTML = `
-          <div class="card" style="margin-top:2rem;">
-            <h2>Error Loading Module</h2>
-            <p>Could not locate the data file: <code>data/${exerciseId}.json</code>.</p>
-            <p>Ensure you are serving these files through a web server (e.g., Live Server or Python HTTP server).</p>
-          </div>
-        `;
-      }
-    });
-
-    function renderModule(data) {
-      document.title = `${data.title} | Learning Module`;
-      document.getElementById("module-header-title").textContent = data.title;
-
-      // Populate Print Cue Card
-      renderPrintView(data);
-
-      // Populate Tab 1: Execution
-      document.getElementById("video-container").innerHTML = `
-        <iframe src="${data.tabs.execution.videoUrl}" title="${data.title}" allowfullscreen></iframe>
-      `;
-      const posterContainer = document.getElementById("poster-container");
-      posterContainer.innerHTML = data.tabs.execution.posters.map(p => `
-        <div class="poster-item">
-          <img src="${p.img}" alt="${p.phase}">
-          <div class="poster-caption">
-            <strong>${p.phase}</strong>
-            ${p.caption}
-          </div>
-        </div>
-      `).join("");
-
-      document.getElementById("cues-setup").innerHTML = data.tabs.execution.cues.setup.map(c => `<li>${c}</li>`).join("");
-      document.getElementById("cues-execution").innerHTML = data.tabs.execution.cues.execution.map(c => `<li>${c}</li>`).join("");
-      renderFormativeCheck("formative-exec", data.tabs.execution.formativeCheck);
-
-      // Populate Tab 2: Biomechanics
-      document.getElementById("bio-plane").textContent = data.tabs.biomechanics.plane;
-      document.getElementById("bio-chain").textContent = data.tabs.biomechanics.kineticChain;
-      document.getElementById("bio-lever").textContent = data.tabs.biomechanics.leverClass;
-      document.getElementById("bio-agonists").innerHTML = data.tabs.biomechanics.muscles.agonists.map(m => `<li>${m}</li>`).join("");
-      document.getElementById("bio-synergists").innerHTML = data.tabs.biomechanics.muscles.synergists.map(m => `<li>${m}</li>`).join("");
-      document.getElementById("bio-stabilizers").innerHTML = data.tabs.biomechanics.muscles.stabilizers.map(m => `<li>${m}</li>`).join("");
-      initMomentArmSimulator();
-      renderFormativeCheck("formative-bio", data.tabs.biomechanics.formativeCheck);
-
-      // Populate Tab 3: Analysis
-      document.getElementById("missteps-body").innerHTML = data.tabs.analysis.missteps.map(m => `
-        <tr>
-          <td><strong>${m.fault}</strong></td>
-          <td>${m.cause}</td>
-          <td>${m.correction}</td>
-        </tr>
-      `).join("");
-      renderFormativeCheck("formative-err", data.tabs.analysis.formativeCheck);
-
-      // Populate Tab 4: Applications & Exam
-      document.getElementById("app-everyday").textContent = data.tabs.applications.everyday;
-      document.getElementById("app-tactical").textContent = data.tabs.applications.tactical;
-      document.getElementById("app-performance").textContent = data.tabs.applications.performance;
-      document.getElementById("progressions-body").innerHTML = data.tabs.applications.progressions.map(p => `
-        <tr>
-          <td><strong>${p.level}</strong></td>
-          <td>${p.exercise}</td>
-        </tr>
-      `).join("");
-      renderSummativeExam(data.summativeAssessment);
-    }
-
-    /* Formative Check Handler (Instant Feedback) */
-    function renderFormativeCheck(containerId, checkData) {
-      const container = document.getElementById(containerId);
-      container.innerHTML = `
-        <h3>Formative Concept Check</h3>
-        <p><strong>${checkData.question}</strong></p>
-        <div class="options-group">
-          ${checkData.options.map((opt, idx) => `
-            <label class="option-label">
-              <input type="radio" name="opt_${checkData.id}" value="${idx}">
-              <span>${opt}</span>
-            </label>
-          `).join("")}
-        </div>
-        <button class="btn-action" onclick="evalFormative('${checkData.id}', ${checkData.correctIndex}, '${encodeURIComponent(checkData.rationale)}')">Check Answer</button>
-        <div class="feedback-banner" id="feedback_${checkData.id}"></div>
-      `;
-    }
-
-    function evalFormative(questionId, correctIndex, encRationale) {
-      const selected = document.querySelector(`input[name="opt_${questionId}"]:checked`);
-      const feedback = document.getElementById(`feedback_${questionId}`);
-      if (!selected) {
-        alert("Please select an answer.");
-        return;
-      }
-      const isCorrect = parseInt(selected.value) === correctIndex;
-      const rationale = decodeURIComponent(encRationale);
-
-      feedback.className = `feedback-banner ${isCorrect ? 'correct' : 'incorrect'}`;
-      feedback.style.display = "block";
-      feedback.innerHTML = `
-        <strong>${isCorrect ? '✓ Correct' : '✗ Incorrect - Review Key Concept'}</strong>
-        <p>${rationale}</p>
-      `;
-    }
-
-    /* Summative Assessment Engine (Delayed Feedback) */
-    function renderSummativeExam(examData) {
-      document.getElementById("sum-title").textContent = examData.title;
-      document.getElementById("sum-instructions").textContent = examData.instructions;
-      
-      const list = document.getElementById("sum-questions-list");
-      list.innerHTML = examData.questions.map((q, qIdx) => `
-        <div style="margin-bottom: 1.5rem; border-bottom: 1px solid var(--border); padding-bottom: 1rem;">
-          <p><strong>${qIdx + 1}. ${q.question}</strong></p>
-          <div class="options-group">
-            ${q.options.map((opt, oIdx) => `
-              <label class="option-label">
-                <input type="radio" name="sum_q_${q.id}" value="${oIdx}">
-                <span>${opt}</span>
-              </label>
-            `).join("")}
-          </div>
-          <div class="feedback-banner" id="sum_fb_${q.id}"></div>
-        </div>
-      `).join("");
-
-      document.getElementById("btn-submit-exam").onclick = () => {
-        let score = 0;
-        let allAnswered = true;
-
-        examData.questions.forEach(q => {
-          const selected = document.querySelector(`input[name="sum_q_${q.id}"]:checked`);
-          if (!selected) allAnswered = false;
-        });
-
-        if (!allAnswered) {
-          if (!confirm("You have unanswered questions. Submit anyway?")) return;
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KP1 Online Learning Module</title>
+    <style>
+        :root {
+            --primary: #1e3a8a;
+            --primary-light: #eff6ff;
+            --accent: #0f766e;
+            --accent-light: #f0fdfa;
+            --bg: #f8fafc;
+            --card: #ffffff;
+            --text: #1e293b;
+            --muted: #64748b;
+            --border: #e2e8f0;
+            --ok-bg: #dcfce7;
+            --ok-text: #166534;
+            --err-bg: #fee2e2;
+            --err-text: #991b1b;
+            --warn-bg: #fef3c7;
+            --warn-text: #92400e;
         }
 
-        examData.questions.forEach(q => {
-          const selected = document.querySelector(`input[name="sum_q_${q.id}"]:checked`);
-          const fb = document.getElementById(`sum_fb_${q.id}`);
-          fb.style.display = "block";
+        * {
+            box-sizing: border-box;
+        }
 
-          if (selected && parseInt(selected.value) === q.correctIndex) {
-            score++;
-            fb.className = "feedback-banner correct";
-            fb.innerHTML = `<strong>✓ Correct</strong> — ${q.rationale}`;
-          } else {
-            fb.className = "feedback-banner incorrect";
-            fb.innerHTML = `<strong>✗ Incorrect</strong> (Correct: ${q.options[q.correctIndex]}) — ${q.rationale}`;
-          }
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.65;
+        }
+
+        /* Sticky Header Banner with Integrated Tabs */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: var(--primary);
+            color: #fff;
+            padding: 1.15rem 1.25rem 0;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(15, 23, 42, 0.14);
+        }
+
+        .header-top {
+            max-width: 960px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.75rem;
+            text-align: left;
+        }
+
+        .header-titles {
+            flex: 1;
+            min-width: 240px;
+        }
+
+        header small {
+            opacity: 0.85;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            font-size: 0.72rem;
+            display: block;
+        }
+
+        header h1 {
+            margin: 0.1rem 0 0.05rem;
+            font-size: 1.45rem;
+            line-height: 1.2;
+        }
+
+        header p {
+            margin: 0;
+            opacity: 0.88;
+            font-size: 0.86rem;
+        }
+
+        .module-nav {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+
+        .module-nav a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 0.82rem;
+            background: rgba(255, 255, 255, 0.16);
+            padding: 0.36rem 0.7rem;
+            border-radius: 6px;
+            font-weight: 600;
+        }
+
+        .module-nav a:hover {
+            background: rgba(255, 255, 255, 0.28);
+        }
+
+        #summary-pdf-btn {
+            background: var(--accent);
+            color: #fff;
+            border: none;
+            border-radius: 6px;
+            padding: 0.36rem 0.75rem;
+            font-size: 0.82rem;
+            font-weight: 600;
+            cursor: pointer;
+            display: none;
+        }
+
+        #summary-pdf-btn:hover {
+            opacity: 0.92;
+        }
+
+        .module-nav select {
+            background: #fff;
+            color: #0f172a;
+            border: none;
+            border-radius: 6px;
+            padding: 0.36rem 0.65rem;
+            font-size: 0.82rem;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        /* Tabs inside Sticky Banner */
+        .tab-bar {
+            max-width: 960px;
+            margin: 0.9rem auto 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.35rem;
+            justify-content: flex-start;
+        }
+
+        .tab-btn {
+            background: rgba(255, 255, 255, 0.14);
+            color: rgba(255, 255, 255, 0.92);
+            border: none;
+            border-radius: 8px 8px 0 0;
+            padding: 0.48rem 0.88rem;
+            font-size: 0.84rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.15s ease, color 0.15s ease;
+        }
+
+        .tab-btn:hover {
+            background: rgba(255, 255, 255, 0.26);
+        }
+
+        .tab-btn.active {
+            background: var(--bg);
+            color: var(--primary);
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 1.25rem 1rem 4rem;
+        }
+
+        .tab-panel {
+            display: none;
+        }
+
+        .tab-panel.active {
+            display: block;
+        }
+
+        /* Cards */
+        .concept-card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 1.6rem;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+        }
+
+        .badge {
+            display: inline-block;
+            background: var(--primary-light);
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 0.78rem;
+            padding: 0.2rem 0.65rem;
+            border-radius: 999px;
+            margin-bottom: 0.4rem;
+        }
+
+        h2 {
+            margin: 0.2rem 0 0.85rem;
+            font-size: 1.4rem;
+            color: #0f172a;
+        }
+
+        /* Video */
+        .video-wrap {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            border-radius: 10px;
+            margin-bottom: 1.25rem;
+            border: 1px solid var(--border);
+            background: #0f172a;
+        }
+
+        .video-wrap iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        figure {
+            margin: 1rem 0 1.25rem;
+        }
+
+        figure img {
+            width: 100%;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+            display: block;
+        }
+
+        figcaption {
+            font-size: 0.83rem;
+            color: var(--muted);
+            margin-top: 0.35rem;
+            text-align: center;
+        }
+
+        /* 3-Phase Posters */
+        .poster-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0.9rem;
+            margin-top: 1.25rem;
+        }
+
+        @media (max-width: 720px) {
+            .poster-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .poster-card {
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            overflow: hidden;
+            background: #f8fafc;
+        }
+
+        .poster-card img {
+            width: 100%;
+            display: block;
+        }
+
+        .poster-card .poster-body {
+            padding: 0.7rem;
+            font-size: 0.84rem;
+        }
+
+        .poster-card strong {
+            display: block;
+            color: var(--primary);
+            margin-bottom: 0.25rem;
+        }
+
+        /* Interactive Moment-Arm Slider */
+        .widget-box {
+            background: #f8fafc;
+            border: 1px solid #cbd5e1;
+            border-radius: 10px;
+            padding: 1.25rem;
+            margin-top: 1.25rem;
+        }
+
+        .widget-box h3 {
+            margin: 0 0 0.25rem;
+            color: var(--primary);
+            font-size: 1.08rem;
+        }
+
+        .widget-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.25rem;
+            align-items: center;
+            margin-top: 0.85rem;
+        }
+
+        @media (max-width: 700px) {
+            .widget-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .slider-control label {
+            display: flex;
+            justify-content: space-between;
+            font-weight: 600;
+            font-size: 0.9rem;
+            margin-bottom: 0.35rem;
+        }
+
+        .slider-control input[type="range"] {
+            width: 100%;
+            cursor: pointer;
+            accent-color: var(--primary);
+        }
+
+        .torque-bars {
+            margin-top: 0.9rem;
+            font-size: 0.86rem;
+        }
+
+        .bar-row {
+            margin-bottom: 0.65rem;
+        }
+
+        .bar-label {
+            display: flex;
+            justify-content: space-between;
+            font-weight: 600;
+            margin-bottom: 0.2rem;
+        }
+
+        .bar-track {
+            height: 12px;
+            background: #e2e8f0;
+            border-radius: 999px;
+            overflow: hidden;
+        }
+
+        .bar-fill {
+            height: 100%;
+            border-radius: 999px;
+            transition: width 0.15s ease, background 0.15s ease;
+        }
+
+        .widget-status {
+            margin-top: 0.75rem;
+            padding: 0.6rem 0.8rem;
+            border-radius: 6px;
+            font-size: 0.86rem;
+            font-weight: 600;
+        }
+
+        .svg-wrap {
+            background: #fff;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 0.5rem;
+            text-align: center;
+        }
+
+        /* Inline Formative Check Section */
+        .formative-inline {
+            margin-top: 1.5rem;
+            padding-top: 1.25rem;
+            border-top: 2px dashed var(--border);
+        }
+
+        .formative-inline h3 {
+            margin: 0 0 0.85rem;
+            font-size: 1.05rem;
+            color: var(--accent);
+        }
+
+        .q-block {
+            background: #f8fafc;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 0.9rem 1rem;
+            margin-bottom: 0.85rem;
+        }
+
+        .q-block p {
+            margin: 0 0 0.55rem;
+            font-weight: 600;
+            font-size: 0.94rem;
+        }
+
+        button.action {
+            background: var(--primary);
+            color: #fff;
+            border: none;
+            border-radius: 6px;
+            padding: 0.42rem 0.85rem;
+            font-size: 0.86rem;
+            font-weight: 600;
+            cursor: pointer;
+            margin-right: 0.35rem;
+        }
+
+        button.action.secondary {
+            background: #e2e8f0;
+            color: #1e293b;
+        }
+
+        button.action:hover {
+            opacity: 0.92;
+        }
+
+        input[type="text"],
+        textarea,
+        select {
+            padding: 0.4rem 0.55rem;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            font-family: inherit;
+        }
+
+        textarea {
+            width: 100%;
+            min-height: 62px;
+            margin-bottom: 0.45rem;
+        }
+
+        .feedback {
+            margin-top: 0.5rem;
+            padding: 0.45rem 0.7rem;
+            border-radius: 6px;
+            font-size: 0.87rem;
+            display: none;
+        }
+
+        .feedback.ok {
+            display: block;
+            background: var(--ok-bg);
+            color: var(--ok-text);
+        }
+
+        .feedback.err {
+            display: block;
+            background: var(--err-bg);
+            color: var(--err-text);
+        }
+
+        .match-row {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .order-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 0.4rem;
+        }
+
+        .order-item select {
+            width: 58px;
+        }
+
+        /* Flashcards */
+        .flashcard-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .flashcard {
+            perspective: 900px;
+            height: 175px;
+            cursor: pointer;
+        }
+
+        .flashcard-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            transition: transform 0.5s;
+            transform-style: preserve-3d;
+        }
+
+        .flashcard.flipped .flashcard-inner {
+            transform: rotateY(180deg);
+        }
+
+        .flashcard-face {
+            position: absolute;
+            inset: 0;
+            backface-visibility: hidden;
+            border-radius: 10px;
+            padding: 1rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            border: 1px solid var(--border);
+            font-size: 0.92rem;
+        }
+
+        .flashcard-front {
+            background: #eff6ff;
+            color: #1e3a8a;
+            font-weight: 600;
+        }
+
+        .flashcard-back {
+            background: #0f766e;
+            color: #fff;
+            transform: rotateY(180deg);
+        }
+
+        .flashcard-label {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            opacity: 0.75;
+            margin-bottom: 0.4rem;
+        }
+
+        footer {
+            text-align: center;
+            color: var(--muted);
+            font-size: 0.85rem;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="header-top">
+            <div class="header-titles">
+                <small id="course-name">KP1 Online Learning Module</small>
+                <h1 id="module-title">Loading module…</h1>
+                <p id="module-subtitle"></p>
+            </div>
+            <div class="module-nav">
+                <a href="index.html">← All Modules</a>
+                <button type="button" id="summary-pdf-btn">Summary Sheet (PDF)</button>
+                <select id="module-switcher" aria-label="Switch Module"></select>
+            </div>
+        </div>
+        <div class="tab-bar" id="header-tab-bar"></div>
+    </header>
+
+    <main class="container" id="app"></main>
+
+    <footer>
+        <p>KP1: Foundations of Resistance Training &amp; Movement Coaching — Technique Before Load</p>
+    </footer>
+
+    <script>
+        const kp1Modules = [
+            { file: "7.5_deadlift.json", title: "Deadlift" },
+            { file: "6.3_back_squat.json", title: "Back Squat" },
+            { file: "8.1_bench_press.json", title: "Bench Press" },
+            { file: "9.1_bo_row.json", title: "Bent-Over Row" },
+            { file: "10.1_oh_press.json", title: "Overhead Press" },
+            { file: "6.2_front_squat.json", title: "Front Squat" },
+            { file: "7.4_rdl.json", title: "Romanian Deadlift (RDL)" },
+            { file: "11.1_lat_pulldown.json", title: "Lat Pulldown" },
+            { file: "5.2_jump_shrug.json", title: "Jump Shrug" },
+            { file: "5.3_push_press.json", title: "Push Press" }
+
+        ];
+
+        const params = new URLSearchParams(window.location.search);
+        const jsonFile = params.get("module");
+
+        if (!jsonFile) {
+            window.location.replace("index.html");
+        }
+
+        const switcher = document.getElementById("module-switcher");
+        kp1Modules.forEach((m) => {
+            const opt = document.createElement("option");
+            opt.value = m.file;
+            opt.textContent = m.title;
+            if (m.file === jsonFile) opt.selected = true;
+            switcher.appendChild(opt);
+        });
+        switcher.addEventListener("change", (e) => {
+            window.location.href = `viewer.html?module=${encodeURIComponent(e.target.value)}`;
         });
 
-        const scoreBanner = document.getElementById("exam-score-banner");
-        const pct = Math.round((score / examData.questions.length) * 100);
-        scoreBanner.style.display = "block";
-        scoreBanner.style.background = pct >= 80 ? "var(--success-bg)" : "var(--danger-bg)";
-        scoreBanner.style.color = pct >= 80 ? "var(--success)" : "var(--danger)";
-        scoreBanner.style.border = `1px solid ${pct >= 80 ? "var(--success)" : "var(--danger)"}`;
-        scoreBanner.innerHTML = `Assessment Completed: ${score} / ${examData.questions.length} (${pct}%)`;
-        scoreBanner.scrollIntoView({ behavior: "smooth" });
-      };
-    }
+        function shuffle(arr) {
+            const a = [...arr];
+            for (let i = a.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [a[i], a[j]] = [a[j], a[i]];
+            }
+            return a;
+        }
 
-    /* Dynamic Moment Arm Simulator */
-    function initMomentArmSimulator() {
-      const slider = document.getElementById("bar-drift-slider");
-      const driftVal = document.getElementById("drift-val");
-      const metricArm = document.getElementById("metric-moment-arm");
-      const metricTorque = document.getElementById("metric-torque");
+        function showFeedback(el, ok, msg) {
+            el.className = "feedback " + (ok ? "ok" : "err");
+            el.textContent = msg;
+        }
 
-      slider.addEventListener("input", (e) => {
-        const drift = parseFloat(e.target.value);
-        driftVal.textContent = `${drift.toFixed(1)} cm`;
-        
-        // Baseline anatomical horizontal moment arm to L4/S1 hinge: ~25cm
-        const baseMomentArmMeters = (25 + drift) / 100;
-        const totalMassKg = 100; // barbell load
-        const forceNewtons = totalMassKg * 9.81;
-        const torqueNm = Math.round(forceNewtons * baseMomentArmMeters);
+        function openSummaryPDF(data) {
+            const s = data.summarySheet;
+            const cuesHtml = (s.keyCues || []).map(c => `<li>${c}</li>`).join("");
+            const win = window.open("", "_blank");
+            if (!win) {
+                alert("Please allow pop-ups in your browser to open and download the Summary Sheet PDF.");
+                return;
+            }
 
-        metricArm.textContent = `${(baseMomentArmMeters * 100).toFixed(1)} cm`;
-        metricTorque.textContent = `${torqueNm} N·m`;
-      });
-    }
+            win.document.write(`
+                <!DOCTYPE html>
+                <html lang="en">
+                <head>
+                    <meta charset="UTF-8" />
+                    <title>${data.title} — Quick-Reference Summary Sheet</title>
+                    <style>
+                        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #1e293b; max-width: 780px; margin: 2rem auto; padding: 0 1.5rem; line-height: 1.6; }
+                        header { border-bottom: 3px solid #1e3a8a; padding-bottom: 0.75rem; margin-bottom: 1.5rem; }
+                        small { color: #0f766e; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; }
+                        h1 { margin: 0.2rem 0; color: #1e3a8a; font-size: 1.8rem; }
+                        .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1.5rem; }
+                        .box { background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 0.85rem 1rem; }
+                        .box strong { display: block; color: #1e3a8a; font-size: 0.78rem; text-transform: uppercase; margin-bottom: 0.25rem; }
+                        .cues { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 0.9rem 1.15rem; border-radius: 6px; }
+                        .cues h2 { margin: 0 0 0.4rem; font-size: 1.05rem; color: #0f766e; }
+                        ul { margin: 0; padding-left: 1.25rem; }
+                        @media print {
+                            body { margin: 0.5rem; }
+                            .no-print { display: none; }
+                        }
+                    </style>
+                </head>
+                <body>
+                    <header>
+                        <small>${data.course || "KP1"} • Quick-Reference Summary Sheet</small>
+                        <h1>${data.title}</h1>
+                        <div>${data.subtitle || ""}</div>
+                    </header>
+                    <div class="grid">
+                        <div class="box"><strong>Movement Pattern</strong>${s.primaryPattern || "—"}</div>
+                        <div class="box"><strong>Primary Agonists</strong>${s.primaryAgonists || "—"}</div>
+                        <div class="box"><strong>Synergists</strong>${s.synergists || "—"}</div>
+                        <div class="box"><strong>Stabilizers / Fixators</strong>${s.stabilizers || "—"}</div>
+                    </div>
+                    <div class="cues">
+                        <h2>Key Coaching Cues</h2>
+                        <ul>${cuesHtml}</ul>
+                    </div>
+                    <p class="no-print" style="margin-top:2rem;text-align:center;">
+                        <button onclick="window.print()" style="background:#1e3a8a;color:#fff;border:none;padding:0.6rem 1.2rem;border-radius:6px;font-weight:600;cursor:pointer;">Save / Print as PDF</button>
+                    </p>
+                    <script>
+                        window.onload = function() { window.print(); };
+                    <\/script>
+                </body>
+                </html>
+            `);
+            win.document.close();
+        }
 
-    /* Print View Builder (Coaching Cue Card) */
-    function renderPrintView(data) {
-      const card = document.getElementById("print-cue-card");
-      card.innerHTML = `
-        <div class="print-header">
-          <h1>${data.title}</h1>
-          <p><strong>Series:</strong> ${data.category} | <strong>Movement Pattern:</strong> ${data.summarySheet.primaryPattern}</p>
-        </div>
-        
-        <div class="poster-grid">
-          ${data.tabs.execution.posters.map(p => `
-            <div class="poster-item">
-              <img src="${p.img}" alt="${p.phase}">
-              <div class="poster-caption">
-                <strong>${p.phase}</strong>
-                ${p.caption}
-              </div>
-            </div>
-          `).join("")}
-        </div>
+        async function init() {
+            if (!jsonFile) return;
+            try {
+                const res = await fetch(jsonFile);
+                if (!res.ok) throw new Error(`Could not load ${jsonFile}`);
+                const data = await res.json();
+                renderModule(data);
+            } catch (err) {
+                document.getElementById("app").innerHTML =
+                    `<div class="concept-card"><h2>Error loading module</h2><p>${err.message}. Make sure <code>${jsonFile}</code> is in the same folder as <code>viewer.html</code>.</p></div>`;
+            }
+        }
 
-        <div class="print-grid">
-          <div class="print-card">
-            <h2>Primary Coaching Anchors</h2>
-            <ul class="bullet-list">
-              ${data.summarySheet.keyCues.map(c => `<li>${c}</li>`).join("")}
-            </ul>
-          </div>
-          <div class="print-card">
-            <h2>Functional Musculoskeletal Profile</h2>
-            <p><strong>Agonists:</strong> ${data.summarySheet.primaryAgonists}</p>
-            <p><strong>Synergists:</strong> ${data.summarySheet.synergists}</p>
-            <p><strong>Stabilizers:</strong> ${data.summarySheet.stabilizers}</p>
-          </div>
-        </div>
+        function buildFormativeBlocks(f) {
+            const frag = document.createDocumentFragment();
+            if (!f) return frag;
 
-        <div class="print-card" style="margin-top: 0.5rem;">
-          <h2>Quick Reference: Common Faults & Corrections</h2>
-          <table class="data-table" style="font-size: 8.5pt;">
-            <thead>
-              <tr>
-                <th>Technical Fault</th>
-                <th>Etiology</th>
-                <th>Corrective Strategy</th>
-              </tr>
-            </thead>
-            <tbody>
-              ${data.tabs.analysis.missteps.map(m => `
-                <tr>
-                  <td><strong>${m.fault}</strong></td>
-                  <td>${m.cause}</td>
-                  <td>${m.correction}</td>
-                </tr>
-              `).join("")}
-            </tbody>
-          </table>
-        </div>
-      `;
-    }
-  </script>
+            (f.trueFalse || []).forEach((tf, idx) => {
+                const box = document.createElement("div");
+                box.className = "q-block";
+                box.innerHTML = `
+                    <p>T/F ${idx + 1}: ${tf.q}</p>
+                    <button type="button" class="action" data-val="true">True</button>
+                    <button type="button" class="action secondary" data-val="false">False</button>
+                    <div class="feedback"></div>
+                `;
+                const fb = box.querySelector(".feedback");
+                box.querySelectorAll("button").forEach(btn => {
+                    btn.addEventListener("click", () => {
+                        const guess = btn.dataset.val === "true";
+                        showFeedback(fb, guess === tf.answer, (guess === tf.answer ? "Correct! " : "Not quite. ") + tf.feedback);
+                    });
+                });
+                frag.appendChild(box);
+            });
+
+            (f.cloze || []).forEach((cl, idx) => {
+                const box = document.createElement("div");
+                box.className = "q-block";
+                const parts = cl.sentence.split("___");
+                box.innerHTML = `
+                    <p>Fill in the Blank ${idx + 1}:</p>
+                    <div>${parts[0]} <input type="text" placeholder="type answer" aria-label="blank" /> ${parts[1] || ""}</div>
+                    <div style="margin-top:0.5rem;">
+                        <button type="button" class="action">Check</button>
+                        <small style="color:#64748b;">Hint: ${cl.hint || ""}</small>
+                    </div>
+                    <div class="feedback"></div>
+                `;
+                const input = box.querySelector("input");
+                const fb = box.querySelector(".feedback");
+                box.querySelector("button").addEventListener("click", () => {
+                    const val = input.value.trim().toLowerCase();
+                    const valid = [cl.answer, ...(cl.altAnswers || [])].map(x => x.toLowerCase());
+                    if (!val) return showFeedback(fb, false, "Type an answer first.");
+                    const ok = valid.includes(val);
+                    showFeedback(fb, ok, ok ? `Correct! (${cl.answer})` : `Try again. Expected answer: ${cl.answer}`);
+                });
+                frag.appendChild(box);
+            });
+
+            if (f.matching) {
+                const m = f.matching;
+                const options = shuffle(m.pairs.map(p => p.match));
+                const box = document.createElement("div");
+                box.className = "q-block";
+                box.innerHTML = `<p>Matching: ${m.prompt}</p>`;
+                const rows = m.pairs.map(p => {
+                    const row = document.createElement("div");
+                    row.className = "match-row";
+                    row.innerHTML = `
+                        <span><strong>${p.item}</strong></span>
+                        <select data-answer="${p.match}">
+                            <option value="">-- Choose --</option>
+                            ${options.map(o => `<option value="${o}">${o}</option>`).join("")}
+                        </select>
+                    `;
+                    box.appendChild(row);
+                    return row;
+                });
+                const btn = document.createElement("button");
+                btn.type = "button";
+                btn.className = "action";
+                btn.textContent = "Check Matches";
+                const fb = document.createElement("div");
+                fb.className = "feedback";
+                btn.addEventListener("click", () => {
+                    let correct = 0;
+                    rows.forEach(r => {
+                        const sel = r.querySelector("select");
+                        if (sel.value === sel.dataset.answer) correct++;
+                    });
+                    showFeedback(fb, correct === rows.length, `You matched ${correct} of ${rows.length} correctly.`);
+                });
+                box.appendChild(btn);
+                box.appendChild(fb);
+                frag.appendChild(box);
+            }
+
+            if (f.ordering) {
+                const o = f.ordering;
+                const shuffled = shuffle(o.steps.map((text, idx) => ({ text, correctPos: idx + 1 })));
+                const box = document.createElement("div");
+                box.className = "q-block";
+                box.innerHTML = `<p>Ordering: ${o.prompt}</p>`;
+                const selects = shuffled.map(item => {
+                    const row = document.createElement("div");
+                    row.className = "order-item";
+                    row.innerHTML = `
+                        <select data-answer="${item.correctPos}">
+                            <option value="">#</option>
+                            ${o.steps.map((_, i) => `<option value="${i + 1}">${i + 1}</option>`).join("")}
+                        </select>
+                        <span>${item.text}</span>
+                    `;
+                    box.appendChild(row);
+                    return row.querySelector("select");
+                });
+                const btn = document.createElement("button");
+                btn.type = "button";
+                btn.className = "action";
+                btn.textContent = "Check Order";
+                const fb = document.createElement("div");
+                fb.className = "feedback";
+                btn.addEventListener("click", () => {
+                    const right = selects.filter(s => s.value === s.dataset.answer).length;
+                    showFeedback(fb, right === selects.length, `${right} of ${selects.length} steps are in the correct position.`);
+                });
+                box.appendChild(btn);
+                box.appendChild(fb);
+                frag.appendChild(box);
+            }
+
+            if (f.shortAnswer) {
+                const sa = f.shortAnswer;
+                const box = document.createElement("div");
+                box.className = "q-block";
+                box.innerHTML = `
+                    <p>Short Answer: ${sa.q}</p>
+                    <textarea placeholder="Write your response here..."></textarea>
+                    <button type="button" class="action secondary">Reveal Sample Answer</button>
+                    <div class="feedback"></div>
+                `;
+                const fb = box.querySelector(".feedback");
+                box.querySelector("button").addEventListener("click", () => {
+                    showFeedback(fb, true, "Sample Answer: " + sa.sampleAnswer);
+                });
+                frag.appendChild(box);
+            }
+
+            return frag;
+        }
+
+        function buildConceptCard(c, options = {}) {
+            const sec = document.createElement("section");
+            sec.className = "concept-card";
+
+            let mediaHtml = "";
+            if (options.videoUrl) {
+                mediaHtml += `<div class="video-wrap"><iframe src="${options.videoUrl}" title="Exercise Demonstration" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>`;
+            }
+
+            const imgHtml = c.image ? `
+                <figure>
+                    <img src="${c.image.src}" alt="${c.image.alt}" />
+                    <figcaption>${c.image.caption}</figcaption>
+                </figure>` : "";
+
+            let postersHtml = "";
+            if (options.posters && options.posters.length) {
+                postersHtml = `<div class="poster-grid">` + options.posters.map(p => `
+                    <div class="poster-card">
+                        <img src="${p.img}" alt="${p.phase}" />
+                        <div class="poster-body">
+                            <strong>${p.phase}</strong>
+                            <span>${p.caption}</span>
+                        </div>
+                    </div>`).join("") + `</div>`;
+            }
+
+            sec.innerHTML = `
+                <span class="badge">Concept ${c.number}</span>
+                <h2>${c.title}</h2>
+                ${mediaHtml}
+                ${imgHtml}
+                ${(c.content || []).map(p => `<p>${p}</p>`).join("")}
+                ${postersHtml}
+            `;
+
+            if (options.widget) {
+                sec.appendChild(buildMomentArmWidget(options.widget));
+            }
+
+            // Inline formative concept assessment at the end of each section
+            if (c.formative) {
+                const inlineBox = document.createElement("div");
+                inlineBox.className = "formative-inline";
+                inlineBox.innerHTML = `<h3>Formative Check — Concept ${c.number}</h3>`;
+                inlineBox.appendChild(buildFormativeBlocks(c.formative));
+                sec.appendChild(inlineBox);
+            }
+
+            return sec;
+        }
+
+        function buildMomentArmWidget(w) {
+            const box = document.createElement("div");
+            box.className = "widget-box";
+            box.innerHTML = `
+                <h3>${w.title || "Bar Drift & External Torque Explorer"}</h3>
+                <p style="margin:0;font-size:0.88rem;color:#475569;">${w.description || "Adjust forward bar drift relative to the midfoot to see real-time changes in hip/lumbar vs. knee torque."}</p>
+                <div class="widget-grid">
+                    <div>
+                        <div class="slider-control">
+                            <label>
+                                <span>Forward Bar Drift (cm)</span>
+                                <span id="drift-val">0 cm (Over Midfoot)</span>
+                            </label>
+                            <input type="range" id="drift-slider" min="0" max="10" step="0.5" value="0" />
+                        </div>
+                        <div class="torque-bars">
+                            <div class="bar-row">
+                                <div class="bar-label"><span>Lumbar Shear / Flexion Torque (L4–S1)</span><span id="lumbar-pct">40%</span></div>
+                                <div class="bar-track"><div class="bar-fill" id="lumbar-bar" style="width:40%;background:#0f766e;"></div></div>
+                            </div>
+                            <div class="bar-row">
+                                <div class="bar-label"><span>Hip Extensor Demand</span><span id="hip-pct">50%</span></div>
+                                <div class="bar-track"><div class="bar-fill" id="hip-bar" style="width:50%;background:#1e3a8a;"></div></div>
+                            </div>
+                            <div class="bar-row">
+                                <div class="bar-label"><span>Knee Extensor (Quad) Efficiency</span><span id="knee-pct">90%</span></div>
+                                <div class="bar-track"><div class="bar-fill" id="knee-bar" style="width:90%;background:#0f766e;"></div></div>
+                            </div>
+                        </div>
+                        <div class="widget-status" id="widget-status" style="background:#dcfce7;color:#166534;">
+                            Optimal: Bar stacked vertically over the midfoot. Balanced force transfer.
+                        </div>
+                    </div>
+                    <div class="svg-wrap">
+                        <svg viewBox="0 0 220 190" width="100%" height="185" aria-label="Squat Moment Arm Diagram">
+                            <line x1="20" y1="168" x2="200" y2="168" stroke="#94a3b8" stroke-width="3" />
+                            <line x1="90" y1="165" x2="145" y2="165" stroke="#0f172a" stroke-width="6" stroke-linecap="round" />
+                            <line x1="115" y1="18" x2="115" y2="168" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,4" />
+                            <text x="115" y="182" font-size="9" text-anchor="middle" fill="#64748b">MIDFOOT</text>
+                            <line x1="118" y1="164" x2="132" y2="115" stroke="#334155" stroke-width="6" stroke-linecap="round" />
+                            <line x1="132" y1="115" x2="80" y2="120" stroke="#334155" stroke-width="7" stroke-linecap="round" />
+                            <line id="svg-torso" x1="80" y1="120" x2="115" y2="52" stroke="#1e3a8a" stroke-width="8" stroke-linecap="round" />
+                            <line id="svg-barline" x1="115" y1="52" x2="115" y2="168" stroke="#0f766e" stroke-width="2" />
+                            <line id="svg-arm" x1="80" y1="120" x2="115" y2="120" stroke="#dc2626" stroke-width="3" />
+                            <circle id="svg-bar" cx="115" cy="52" r="10" fill="#0f766e" stroke="#fff" stroke-width="2" />
+                            <circle cx="80" cy="120" r="4" fill="#fff" />
+                            <circle cx="132" cy="115" r="4" fill="#fff" />
+                        </svg>
+                    </div>
+                </div>
+            `;
+
+            const slider = box.querySelector("#drift-slider");
+            const driftVal = box.querySelector("#drift-val");
+            const lumbarPct = box.querySelector("#lumbar-pct");
+            const lumbarBar = box.querySelector("#lumbar-bar");
+            const hipPct = box.querySelector("#hip-pct");
+            const hipBar = box.querySelector("#hip-bar");
+            const kneePct = box.querySelector("#knee-pct");
+            const kneeBar = box.querySelector("#knee-bar");
+            const status = box.querySelector("#widget-status");
+            const svgTorso = box.querySelector("#svg-torso");
+            const svgBar = box.querySelector("#svg-bar");
+            const svgBarLine = box.querySelector("#svg-barline");
+            const svgArm = box.querySelector("#svg-arm");
+
+            slider.addEventListener("input", () => {
+                const cm = parseFloat(slider.value);
+                driftVal.textContent = cm === 0 ? "0 cm (Over Midfoot)" : `+${cm.toFixed(1)} cm Forward`;
+
+                const lumbar = Math.min(98, Math.round(40 + cm * 5.8));
+                const hip = Math.min(95, Math.round(50 + cm * 4.5));
+                const knee = Math.max(25, Math.round(90 - cm * 6.0));
+
+                lumbarPct.textContent = lumbar + "%";
+                lumbarBar.style.width = lumbar + "%";
+                lumbarBar.style.background = cm >= 6 ? "#dc2626" : cm >= 2.5 ? "#d97706" : "#0f766e";
+
+                hipPct.textContent = hip + "%";
+                hipBar.style.width = hip + "%";
+
+                kneePct.textContent = knee + "%";
+                kneeBar.style.width = knee + "%";
+                kneeBar.style.background = cm >= 6 ? "#94a3b8" : "#0f766e";
+
+                const barX = 115 + cm * 4.2;
+                const barY = 52 + cm * 1.4;
+                svgTorso.setAttribute("x2", barX);
+                svgTorso.setAttribute("y2", barY);
+                svgBar.setAttribute("cx", barX);
+                svgBar.setAttribute("cy", barY);
+                svgBar.setAttribute("fill", cm >= 6 ? "#dc2626" : cm >= 2.5 ? "#d97706" : "#0f766e");
+                svgBarLine.setAttribute("x1", barX);
+                svgBarLine.setAttribute("y1", barY);
+                svgBarLine.setAttribute("x2", barX);
+                svgBarLine.setAttribute("stroke", cm >= 6 ? "#dc2626" : cm >= 2.5 ? "#d97706" : "#0f766e");
+                svgArm.setAttribute("x2", barX);
+
+                if (cm < 2.5) {
+                    status.style.background = "#dcfce7";
+                    status.style.color = "#166534";
+                    status.textContent = "Optimal: Bar stacked vertically over the midfoot. Balanced force transfer.";
+                } else if (cm < 6) {
+                    status.style.background = "#fef3c7";
+                    status.style.color = "#92400e";
+                    status.textContent = "Moderate Drift: Torso tipping forward — lumbar moment arm and hip demand rising.";
+                } else {
+                    status.style.background = "#fee2e2";
+                    status.style.color = "#991b1b";
+                    status.textContent = "High Risk: 'Good-Morning' breakdown. High L4–S1 shear torque & heel lift likely.";
+                }
+            });
+
+            return box;
+        }
+
+        function renderModule(data) {
+            document.getElementById("course-name").textContent = data.course || "KP1";
+            document.getElementById("module-title").textContent = data.title;
+            document.getElementById("module-subtitle").textContent = data.subtitle || "";
+            const app = document.getElementById("app");
+            const bar = document.getElementById("header-tab-bar");
+            app.innerHTML = "";
+            bar.innerHTML = "";
+
+            // Summary Sheet -> Printable PDF button in sticky banner
+            const pdfBtn = document.getElementById("summary-pdf-btn");
+            if (data.summarySheet) {
+                pdfBtn.style.display = "inline-block";
+                pdfBtn.onclick = () => openSummaryPDF(data);
+            } else {
+                pdfBtn.style.display = "none";
+            }
+
+            // 5 Tabs rendered inside the Sticky Banner
+            const tabs = [
+                { id: "tab-exec", label: "Overview & Execution" },
+                { id: "tab-bio", label: "Anatomy & Biomechanics" },
+                { id: "tab-err", label: "Errors & Coaching" },
+                { id: "tab-app", label: "Scaling & Applications" },
+                { id: "tab-review", label: "Study & Review" }
+            ];
+
+            const panels = {};
+
+            tabs.forEach((t, i) => {
+                const btn = document.createElement("button");
+                btn.type = "button";
+                btn.className = "tab-btn" + (i === 0 ? " active" : "");
+                btn.textContent = t.label;
+                btn.addEventListener("click", () => {
+                    bar.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+                    Object.values(panels).forEach(p => p.classList.remove("active"));
+                    btn.classList.add("active");
+                    panels[t.id].classList.add("active");
+                    window.scrollTo({ top: 0, behavior: "smooth" });
+                });
+                bar.appendChild(btn);
+
+                const panel = document.createElement("div");
+                panel.className = "tab-panel" + (i === 0 ? " active" : "");
+                panel.id = t.id;
+                panels[t.id] = panel;
+                app.appendChild(panel);
+            });
+
+            // Route concepts into tabs (with inline formative checks at the end of each)
+            (data.concepts || []).forEach(c => {
+                if (c.number === 1) {
+                    panels["tab-exec"].appendChild(buildConceptCard(c, { videoUrl: data.videoUrl }));
+                } else if (c.number === 2) {
+                    panels["tab-exec"].appendChild(buildConceptCard(c, { posters: data.posters }));
+                } else if (c.number === 3) {
+                    panels["tab-bio"].appendChild(buildConceptCard(c));
+                } else if (c.number === 4) {
+                    panels["tab-bio"].appendChild(buildConceptCard(c, { widget: data.interactiveWidget }));
+                } else if (c.number === 5) {
+                    panels["tab-err"].appendChild(buildConceptCard(c));
+                } else if (c.number >= 6) {
+                    panels["tab-app"].appendChild(buildConceptCard(c));
+                }
+            });
+
+            // Flashcards in Study & Review tab
+            if (data.flashcards && data.flashcards.length) {
+                const fcSec = document.createElement("section");
+                fcSec.className = "concept-card";
+                fcSec.innerHTML = `
+                    <span class="badge">Active Recall</span>
+                    <h2>Module Flashcards (${data.flashcards.length} Cards)</h2>
+                    <p style="color:#64748b;margin-top:0;">Click any card to flip between the question and answer.</p>
+                    <div class="flashcard-grid"></div>
+                `;
+                const grid = fcSec.querySelector(".flashcard-grid");
+                data.flashcards.forEach((fc, idx) => {
+                    const card = document.createElement("div");
+                    card.className = "flashcard";
+                    card.innerHTML = `
+                        <div class="flashcard-inner">
+                            <div class="flashcard-face flashcard-front">
+                                <div class="flashcard-label">Card ${idx + 1} • Question</div>
+                                <div>${fc.front}</div>
+                            </div>
+                            <div class="flashcard-face flashcard-back">
+                                <div class="flashcard-label">Answer</div>
+                                <div>${fc.back}</div>
+                            </div>
+                        </div>
+                    `;
+                    card.addEventListener("click", () => card.classList.toggle("flipped"));
+                    grid.appendChild(card);
+                });
+                panels["tab-review"].appendChild(fcSec);
+            }
+        }
+
+        init();
+    </script>
 </body>
+
 </html>

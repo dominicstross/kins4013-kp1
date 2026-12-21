@@ -1,0 +1,446 @@
+{
+    "moduleId": "9.1_bo_row",
+    "course": "KP1: Kinesiology Practicum I",
+    "title": "Bent-Over Row",
+    "subtitle": "Phase 1: Core Lift — Bilateral Horizontal Pull Pattern (Hinged)",
+    "videoUrl": "https://www.youtube-nocookie.com/embed/FWJR5Ve8bnQ",
+    "summarySheet": {
+        "primaryPattern": "Bilateral Horizontal Pull (Hinged — OKC upper extremity / isometric CKC hip-hinge base, 3rd Class Lever)",
+        "primaryAgonists": "Latissimus dorsi, Rhomboids (Major & Minor), Middle/Lower trapezius, Posterior deltoid",
+        "synergists": "Biceps brachii, Brachialis, Brachioradialis, Teres major",
+        "stabilizers": "Erector spinae, Gluteus maximus, Hamstring complex, Core cylinder (Transverse abdominis, Obliques, Diaphragm)",
+        "keyCues": [
+            "Hinge firmly at the hips with a neutral spine (~45° torso angle or lower depending on variation)",
+            "Tripod foot rooting with weight balanced squarely over the midfoot",
+            "Pull with the elbows: drive them back toward the hips rather than yanking solely with the hands",
+            "Keep the torso angle fixed throughout the set—avoid using momentum or lumbar extension to heave the bar"
+        ]
+    },
+    "posters": [
+        {
+            "phase": "1. Hinged Setup / Hang",
+            "img": "https://placehold.co/600x400/2a3b4c/ffffff?text=1.+Hinged+Setup",
+            "caption": "Feet hip-width apart, knees slightly bent, hips pushed back into a rigid ~45° hinge. Spine neutral, arms fully extended directly under shoulders."
+        },
+        {
+            "phase": "2. Concentric Pull / Peak",
+            "img": "https://placehold.co/600x400/2a3b4c/ffffff?text=2.+Peak+Contraction",
+            "caption": "Elbows driven smoothly back toward the hip crease, scapulae fully retracted, bar making controlled contact with the lower sternum or upper abdomen."
+        },
+        {
+            "phase": "3. Controlled Eccentric",
+            "img": "https://placehold.co/600x400/2a3b4c/ffffff?text=3.+Controlled+Return",
+            "caption": "Bar lowered under full muscular control to arm's length while allowing slight scapular protraction at the bottom—torso angle stays locked."
+        }
+    ],
+    "interactiveWidget": {
+        "type": "moment-arm-slider",
+        "title": "Bar Drift & Lumbar Moment Arm Explorer",
+        "description": "Observe how allowing the barbell to drift forward away from the thighs increases the external flexion moment arm at L4-S1, drastically elevating isometric lower-back fatigue."
+    },
+    "concepts": [
+        {
+            "id": "c1",
+            "number": 1,
+            "title": "Purpose & Framework Placement",
+            "image": {
+                "src": "https://placehold.co/900x400/eff6ff/1e3a8a?text=Image+1.1%3A+The+Barbell+Bent-Over+Row+(Horizontal+Pull+Core+Lift)",
+                "alt": "Side-view illustration of a lifter holding a flat 45-degree hip hinge while pulling a barbell smoothly toward their lower chest.",
+                "caption": "Figure 1.1 — The Bent-Over Row balances the Bench Press as KP1's primary bilateral horizontal pull."
+            },
+            "content": [
+                "The Barbell Bent-Over Row completes Phase 1 (Core 4 Lifts) as our primary horizontal pull movement pattern. It serves as the direct biomechanical counterbalance to the Barbell Bench Press (Week 4)—strengthening the upper back, lats, and posterior shoulders to keep posture balanced and shoulders healthy.",
+                "Uniquely, the bent-over row is performed while holding a static (isometric) hip hinge. That means your lower back, glutes, and hamstrings must work continuously to freeze your torso at roughly a 45° angle while your arms and upper back pull the barbell up and down."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "The Barbell Bent-Over Row is classified as a bilateral horizontal pull movement pattern.",
+                        "answer": true,
+                        "feedback": "True. You pull resistance straight toward your torso perpendicular to your spine."
+                    },
+                    {
+                        "q": "The Bent-Over Row serves as the direct biomechanical counterbalance to the Back Squat.",
+                        "answer": false,
+                        "feedback": "False. It balances the Bench Press (Horizontal Push vs. Horizontal Pull)."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "In KP1, the bent-over row balances the bench press by training the ___ pull pattern.",
+                        "answer": "horizontal",
+                        "altAnswers": [],
+                        "hint": "Perpendicular to your torso"
+                    },
+                    {
+                        "sentence": "During the row, your lower back and hamstrings contract ___ to hold the hip hinge still.",
+                        "answer": "isometrically",
+                        "altAnswers": [
+                            "isometric"
+                        ],
+                        "hint": "Holding tension without changing length"
+                    }
+                ],
+                "shortAnswer": {
+                    "q": "In 1–2 sentences, explain why horizontal pulling lifts like the bent-over row are essential for lifters who bench press regularly.",
+                    "sampleAnswer": "They strengthen the upper back, lats, and rhomboids to balance out chest/front-shoulder strength—promoting healthy posture and reducing shoulder impingement risk."
+                }
+            }
+        },
+        {
+            "id": "c2",
+            "number": 2,
+            "title": "Technical Execution (The 5-Step Setup)",
+            "image": {
+                "src": "https://placehold.co/900x400/ecfdf5/065f46?text=Image+2.1%3A+The+5-Step+Bent-Over+Row+Setup+(Hinge,+Grip,+Brace,+Pull,+Control)",
+                "alt": "Five-panel illustration showing the barbell bent-over row from standing midfoot setup and 45-degree hinge to pulling elbows past ribs and controlled lowering.",
+                "caption": "Figure 2.1 — Freeze the 45° hip hinge first; let your arms and upper back do the moving."
+            },
+            "content": [
+                "Because your torso has no bench supporting it, setup discipline is everything: (1) Stand with feet hip-width apart (tripod feet) and the barbell over your midfoot. (2) Deadlift or unrack cleanly, gripping slightly wider than shoulder-width (overhand/pronated or underhand/supinated grip) with neutral wrists. (3) Unlock knees slightly and push the pelvis posteriorly into a crisp ~45° hip hinge (or parallel to the floor for Pendlay rows) with a flat neutral back.",
+                "(4) Establish 360° intra-abdominal pressure (IAP) to lock your torso frozen in space—eyes focused roughly 6 feet ahead on the floor. (5) Initiate by retracting the shoulder blades and driving the elbows smoothly backward toward the hips (~45° tuck). Pull the bar into the lower sternum/upper abdomen without shrugging, pause briefly at the top, and lower under full control to arm's length."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "For a standard Barbell Bent-Over Row, your torso should stay roughly frozen at a ~45° hip-hinge angle.",
+                        "answer": true,
+                        "feedback": "True. Keep your hips back and spine neutral—do not heave your torso upright."
+                    },
+                    {
+                        "q": "You should pull the barbell straight up toward your collarbone or neck during a strict bent-over row.",
+                        "answer": false,
+                        "feedback": "False. Pull toward your lower sternum or upper abdomen (navel height) with elbows tucked ~45°."
+                    },
+                    {
+                        "q": "Keeping your eyes roughly 6 feet ahead on the floor helps maintain a neutral neck and spine.",
+                        "answer": true,
+                        "feedback": "True. Looking straight up at a wall or mirror arches the neck and breaks neutral alignment."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "Grip the barbell slightly wider than shoulder-width, just outside your ___.",
+                        "answer": "knees",
+                        "altAnswers": [
+                            "legs",
+                            "thighs"
+                        ],
+                        "hint": "Middle joint of the leg"
+                    },
+                    {
+                        "sentence": "Pull the barbell toward your lower sternum or upper ___ while squeezing your shoulder blades.",
+                        "answer": "abdomen",
+                        "altAnswers": [
+                            "stomach",
+                            "belly",
+                            "ribcage",
+                            "ribs"
+                        ],
+                        "hint": "Midsection just below the chest"
+                    }
+                ],
+                "ordering": {
+                    "prompt": "Put the 5 Bent-Over Row execution steps in correct chronological order:",
+                    "steps": [
+                        "Stand with feet hip-width apart (tripod feet) and the barbell over your midfoot.",
+                        "Hinge down, grip slightly wider than shoulder-width, and stand tall with the bar.",
+                        "Push hips back into a crisp ~45° hip hinge with flat back and soft knees.",
+                        "Establish 360° intra-abdominal pressure (IAP) to freeze your torso completely still.",
+                        "Drive elbows back toward the hips to pull the bar to your lower sternum/upper abdomen; lower under control."
+                    ]
+                },
+                "shortAnswer": {
+                    "q": "Why should you pause briefly at the top of each row instead of letting the barbell drop immediately?",
+                    "sampleAnswer": "Pausing briefly confirms true scapular retraction and upper-back control rather than relying on sloppy momentum."
+                }
+            }
+        },
+        {
+            "id": "c3",
+            "number": 3,
+            "title": "Functional Anatomy (The 4 Muscle Roles)",
+            "image": {
+                "src": "https://placehold.co/900x400/f3e8ff/581c87?text=Image+3.1%3A+Bent-Over+Row+Anatomy+(Lats,+Rhomboids,+Mid%2FLow-Traps,+Rear+Delts,+Biceps,+Erectors)",
+                "alt": "Posterior anatomical diagram highlighting the latissimus dorsi, rhomboids, middle/lower trapezius, posterior deltoid, biceps/brachialis, and erector spinae.",
+                "caption": "Figure 3.1 — Back muscles pull the weight while the erectors, glutes, and hamstrings lock your torso at 45°."
+            },
+            "content": [
+                "The bent-over row trains nearly every muscle on the back of your body. The primary Agonists (prime movers) are the Latissimus Dorsi (shoulder extension), Middle & Lower Trapezius, Rhomboids (Major & Minor, scapular retraction), and Posterior Deltoid. Assisting as Synergists are the Biceps Brachii, Brachialis, & Brachioradialis (elbow flexion) and Teres Major (assists shoulder extension & adduction).",
+                "Meanwhile, the Erector Spinae (massive isometric anti-flexion demand), Gluteus Maximus & Hamstring Complex (isometric hip extension torque), and Core Cylinder (Transverse abdominis, Obliques, Diaphragm) act as relentless Fixators (stabilizers) holding your torso solidly in the ~45° hinge."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "The latissimus dorsi, rhomboids, middle/lower trapezius, and posterior deltoid are the primary agonists of the bent-over row.",
+                        "answer": true,
+                        "feedback": "True. They pull the upper arms back and retract the shoulder blades."
+                    },
+                    {
+                        "q": "During a strict bent-over row, the hamstrings and glutes act as primary agonists moving the torso upright on every rep.",
+                        "answer": false,
+                        "feedback": "False. They act as fixators contracting isometrically to hold your hip-hinge posture steady."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "The ___ brachii, brachialis, and brachioradialis act as synergists to flex the elbows.",
+                        "answer": "biceps",
+                        "altAnswers": [],
+                        "hint": "Front of the upper arm"
+                    },
+                    {
+                        "sentence": "The ___ spinae, glutes, and hamstrings contract isometrically to hold the ~45° hip hinge.",
+                        "answer": "erector",
+                        "altAnswers": [],
+                        "hint": "Muscles running vertically along the spine"
+                    }
+                ],
+                "matching": {
+                    "prompt": "Match each muscle group to its primary role in the Barbell Bent-Over Row:",
+                    "pairs": [
+                        {
+                            "item": "Latissimus Dorsi & Rhomboids",
+                            "match": "Agonist (Prime Mover)"
+                        },
+                        {
+                            "item": "Middle/Lower Trapezius & Post. Deltoid",
+                            "match": "Agonist (Scapular retraction & pull)"
+                        },
+                        {
+                            "item": "Biceps, Brachialis, Brachioradialis",
+                            "match": "Synergist (Elbow flexion)"
+                        },
+                        {
+                            "item": "Erector Spinae, Glutes & Hamstrings",
+                            "match": "Fixator (Isometric hinge anti-flexion)"
+                        }
+                    ]
+                },
+                "shortAnswer": {
+                    "q": "Explain why the lower back often fatigues before the upper back during heavy barbell bent-over rows.",
+                    "sampleAnswer": "The erector spinae must contract continuously (isometrically) to resist gravity pulling the torso forward at 45° while the bar hangs out in front of the hips."
+                }
+            }
+        },
+        {
+            "id": "c4",
+            "number": 4,
+            "title": "Biomechanical Foundations (Torso Angle & Leverage)",
+            "image": {
+                "src": "https://placehold.co/900x400/fffbeb/92400e?text=Image+4.1%3A+Row+Torso+Angles+(Upright+Shrug+vs.+45+Deg+Row+vs.+90+Deg+Horizontal)",
+                "alt": "Three-panel side view comparing a 75-degree upright torso (shrug emphasis), a 45-degree hinge (standard row), and a 90-degree parallel torso (Pendlay row).",
+                "caption": "Figure 4.1 — The closer your torso gets to parallel, the longer the moment arm on your lower back."
+            },
+            "content": [
+                "Operating in the Sagittal/Transverse planes as an Open Kinetic Chain (OKC) for the upper extremity (anchored by a closed-chain isometric hip-hinge base; 3rd Class Lever across the shoulder, scapular, and elbow axes), torso angle transforms the biomechanics of the row. Bending closer to parallel (90°, Pendlay Row) maximizes horizontal pull leverage on the lats and rhomboids, but creates the longest possible L4–S1 flexion moment arm.",
+                "Standing more upright (70°–80°) shortens the lower-back moment arm, but shifts the pull into an upper-trap shrug. Grip also matters: an underhand (supinated) grip places the biceps in a stronger line of pull and naturally tucks elbows closer to the ribs, emphasizing the lower lats. KP1 teaches the ~45° hip hinge as the sweet spot for balanced leverage."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "Lowering your torso closer to parallel (90°) lengthens the external moment arm on the lower back.",
+                        "answer": true,
+                        "feedback": "True. More horizontal torso angle increases isometric lower-back demand."
+                    },
+                    {
+                        "q": "Standing nearly straight upright (80°) maximizes horizontal pulling demand on the rhomboids.",
+                        "answer": false,
+                        "feedback": "False. Standing too upright turns the row into an inefficient upper-trap shrug."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "KP1 teaches a ~___ degree hip-hinge torso angle as the sweet spot for balanced leverage.",
+                        "answer": "45",
+                        "altAnswers": [
+                            "45°"
+                        ],
+                        "hint": "Halfway between vertical and horizontal"
+                    },
+                    {
+                        "sentence": "A barbell row where the torso is parallel to the floor (90°) and resets on the ground each rep is called a ___ Row.",
+                        "answer": "Pendlay",
+                        "altAnswers": [
+                            "pendlay"
+                        ],
+                        "hint": "Named after a weightlifting coach"
+                    }
+                ],
+                "shortAnswer": {
+                    "q": "What happens biomechanically to the exercise if a tired lifter stands almost completely upright during the last 3 reps of a row?",
+                    "sampleAnswer": "They shorten the lower-back moment arm to cheat the fatigue, shifting the movement away from a horizontal upper-back row into an upper-trap shrug."
+                }
+            }
+        },
+        {
+            "id": "c5",
+            "number": 5,
+            "title": "Common Missteps, Faults & Coaching Cues",
+            "image": {
+                "src": "https://placehold.co/900x400/fef2f2/991b1b?text=Image+5.1%3A+Common+Row+Errors+(Hip+Heaving,+Rounded+Back,+Shrugging%2F90+Deg+Flare)",
+                "alt": "Three-panel illustration showing torso heaving upward with hip momentum, lower-back rounding, and shrugging/elbows flaring out to 90 degrees.",
+                "caption": "Figure 5.1 — Spot torso heaving, lumbar rounding, and shrugging/elbow flare early; fix each with one crisp cue."
+            },
+            "content": [
+                "1. Torso Rising / 'Body English' (Heaving the Weight): Load exceeds strict upper-back strength, causing the lifter to use hip momentum to jerk the bar upward. Fix: Reduce weight 15–25%, cue 'freeze your chest angle,' or switch temporarily to chest-supported rows.",
+                "2. Lumbar Flexion (Rounding Lower Back): Erector spinae fatigue, inadequate IAP bracing, or weak hinge awareness. Fix: Reset the hinge before every set, cue 'proud chest / flat back,' or use Pendlay rows from the floor to reset tension each rep.",
+                "3. Shrugging Shoulders Toward Ears / Elbow Flare: Upper trapezius dominance compensating for weak lower traps/rhomboids, or pulling too high toward the throat. Fix: Cue 'pull your elbows down into your back pockets' and pause for 1 second at the top with shoulders depressed."
+            ],
+            "formative": {
+                "matching": {
+                    "prompt": "Match each Bent-Over Row fault to its primary coaching cue or fix:",
+                    "pairs": [
+                        {
+                            "item": "Torso Rising / 'Body English'",
+                            "match": "Freeze your chest angle / reduce load 15–25%"
+                        },
+                        {
+                            "item": "Lumbar Flexion (Rounded Back)",
+                            "match": "Proud chest / reset hinge or use Pendlay rows"
+                        },
+                        {
+                            "item": "Shrugging Shoulders Toward Ears",
+                            "match": "Pull elbows down into your back pockets"
+                        }
+                    ]
+                },
+                "shortAnswer": {
+                    "q": "A partner keeps jerking their chest upward every time they pull the barbell off the bottom. Give ONE short, positive coaching cue to fix it.",
+                    "sampleAnswer": "Examples: 'Freeze your torso like a statue,' 'Lighten the weight and pull strictly with your elbows,' or 'Keep your chest facing the floor.'"
+                }
+            }
+        },
+        {
+            "id": "c6",
+            "number": 6,
+            "title": "Progressions & Regressions",
+            "image": {
+                "src": "https://placehold.co/900x400/ecfeff/155e75?text=Image+6.1%3A+Row+Regression+Ladder+(Chest-Supported+%E2%86%92+Single-Arm+DB+%E2%86%92+BB+Row+%E2%86%92+Pendlay)",
+                "alt": "Progression ladder moving from Chest-Supported Dumbbell Row and Seated Cable Row to Barbell Bent-Over Row and Pendlay Row / Tempo Eccentric Row.",
+                "caption": "Figure 6.1 — Add chest support or hand bracing to train the upper back without exhausting the lower back."
+            },
+            "content": [
+                "Regressions (Motor Pattern / Rehab): Chest-Supported Dumbbell Row or Seated Cable Row (eliminating isometric anti-flexion torque on the lumbar spine) or Single-Arm Dumbbell Row (bracing one hand supports the spine and fixes left-to-right imbalances).",
+                "Baseline (Health & Foundation): Barbell Bent-Over Row at a rigid ~45° torso angle.",
+                "Progressions (Athletic Performance): Pendlay Row (dead-stop from the floor at parallel torso angle) or Tempo Eccentric Barbell Row (with 2-second isometric pause at the top)."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "A Chest-Supported Dumbbell Row removes isometric lower-back demand so lifters can isolate the upper back safely.",
+                        "answer": true,
+                        "feedback": "True. The incline bench supports the entire torso."
+                    },
+                    {
+                        "q": "A Pendlay Row is an easier beginner regression than a Chest-Supported Dumbbell Row.",
+                        "answer": false,
+                        "feedback": "False. A Pendlay Row requires holding a full 90° torso angle from a dead stop—it is a progression."
+                    }
+                ],
+                "shortAnswer": {
+                    "q": "Which horizontal pull regression would you assign right after heavy deadlifts if a client's lower back is already tired?",
+                    "sampleAnswer": "A Chest-Supported Dumbbell Row (or Seated Cable Row)—it supports the torso so the lower back doesn't fatigue further."
+                }
+            }
+        },
+        {
+            "id": "c7",
+            "number": 7,
+            "title": "Derivatives & Related Exercises ('The Family Tree')",
+            "image": {
+                "src": "https://placehold.co/900x400/f1f5f9/0f172a?text=Image+7.1%3A+Row+Family+Tree+(Barbell+Row,+Pendlay,+Seated+Cable,+Face+Pull)",
+                "alt": "Comparison grid of four horizontal pull variations: Barbell Bent-Over Row, Pendlay Row, Seated Cable Row, and Cable Face Pull.",
+                "caption": "Figure 7.1 — Changing equipment, grip, or torso angle lets you target posture, lats, or power."
+            },
+            "content": [
+                "The Barbell Bent-Over Row anchors an entire family of pulling lifts. The Seated Cable Row offers smooth, constant tension through the full range of motion with zero lower-back standing fatigue. The Pendlay Row trains explosive horizontal pulling power from a dead stop on the floor.",
+                "For shoulder health and posture, the Cable Face Pull uses a rope attachment pulled high toward the eyes with external rotation—directly targeting the rear deltoids, rhomboids, and rotator cuff."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "A Seated Cable Row provides constant cable tension without requiring you to stand in a hip hinge.",
+                        "answer": true,
+                        "feedback": "True. It is a great low-fatigue alternative for upper-back hypertrophy."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "A Cable ___ Pull targets the rear delts, rhomboids, and shoulder external rotators.",
+                        "answer": "face",
+                        "altAnswers": [],
+                        "hint": "Pulled toward your eyes"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "c8",
+            "number": 8,
+            "title": "Everyday, Tactical, Rehab & Performance Applications",
+            "image": {
+                "src": "https://placehold.co/900x400/eff6ff/1e3a8a?text=Image+8.1%3A+Horizontal+Pull+in+Everyday,+Tactical,+Rehab+%26+Performance",
+                "alt": "Split panel showing a physical therapy client doing a light chest-supported dumbbell row and a rower/swimmer doing an athletic barbell row.",
+                "caption": "Figure 8.1 — One horizontal pulling pattern transfers across daily life, tactical duty, rehab, and sport."
+            },
+            "content": [
+                "Everyday Function: Pulling heavy doors, starting lawn mowers, dragging heavy yard bags, and pulling bulky household items safely toward the body.",
+                "Tactical Applications: Dragging gear or casualties backward, climbing/hauling ropes, and reinforcing posterior-chain posture under heavy ballistic vests.",
+                "Rehabilitation Framing: Physical therapists prescribe chest-supported dumbbell rows, seated cable rows, or light band pulls to safely rebuild scapular retraction and endurance without compressing the lumbar spine.",
+                "Athletic Performance: Balances anterior pushing volume (bench/overhead press) to protect shoulder health, enhances pulling power in grappling/swimming/rowing, and builds upper-back rigidity for heavy deadlifts and squats."
+            ],
+            "formative": {
+                "cloze": [
+                    {
+                        "sentence": "In rehab, chest-supported rows rebuild ___ retraction without stressing the lower back.",
+                        "answer": "scapular",
+                        "altAnswers": [
+                            "shoulder blade",
+                            "shoulder-blade"
+                        ],
+                        "hint": "Shoulder blade squeezing"
+                    }
+                ],
+                "shortAnswer": {
+                    "q": "A client has mild lower-back fatigue from deadlifting and still needs to train their upper back horizontally. Name ONE modification and explain why it works.",
+                    "sampleAnswer": "Chest-Supported Dumbbell Row (or Seated Cable Row)—it removes the isometric lower-back stabilization demand so the upper back can still be trained hard and safely."
+                }
+            }
+        }
+    ],
+    "flashcards": [
+        {
+            "front": "Movement pattern & kinetic chain of the Barbell Bent-Over Row?",
+            "back": "Bilateral Horizontal Pull (Hinged); OKC upper extremity / isometric CKC hip-hinge base; 3rd Class Lever."
+        },
+        {
+            "front": "Which Core 4 lift does the Bent-Over Row directly counterbalance?",
+            "back": "The Barbell Bench Press (Horizontal Push vs. Horizontal Pull)."
+        },
+        {
+            "front": "Primary Agonists of the Bent-Over Row?",
+            "back": "Latissimus Dorsi, Rhomboids (Major/Minor), Middle & Lower Trapezius, and Posterior Deltoid."
+        },
+        {
+            "front": "What role do the Erector Spinae, Glutes, and Hamstrings play?",
+            "back": "Fixators (stabilizers) contracting isometrically to hold the ~45° hip hinge still."
+        },
+        {
+            "front": "Where should the bar make contact on the torso?",
+            "back": "Between the lower sternum and upper abdomen (navel height) with elbows tucked ~45°."
+        },
+        {
+            "front": "How does an underhand (supinated) grip change the row?",
+            "back": "Puts biceps in a stronger line of pull and tucks elbows closer to ribs, emphasizing the lower lats."
+        },
+        {
+            "front": "One cue to fix torso heaving ('body English')?",
+            "back": "'Freeze your chest angle / only your arms move' (reduce load 15–25% if needed)."
+        },
+        {
+            "front": "Best regression if a client's lower back is fatigued or painful?",
+            "back": "Chest-Supported Dumbbell Row (or Seated Cable Row)—removes isometric hinge demand."
+        }
+    ]
+}

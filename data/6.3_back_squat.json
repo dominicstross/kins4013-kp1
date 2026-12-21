@@ -1,0 +1,388 @@
+{
+    "moduleId": "6.3_back_squat",
+    "course": "KP1: Kinesiology Practicum I",
+    "title": "Back Squat",
+    "subtitle": "Phase 1: Core Lift — Bilateral Knee-Dominant Pattern",
+    "videoUrl": "https://www.youtube-nocookie.com/embed/bEv6CCg2BC8",
+    "summarySheet": {
+        "primaryPattern": "Bilateral Knee-Dominant Squat (Closed Kinetic Chain, 3rd Class Lever)",
+        "primaryAgonists": "Quadriceps femoris (Rectus femoris, Vastus lateralis, Vastus medialis, Vastus intermedius), Gluteus maximus",
+        "synergists": "Adductor magnus (posterior fibers), Hamstring complex (Lombard's Paradox co-contraction), Soleus & Gastrocnemius",
+        "stabilizers": "Erector spinae, Core cylinder (Transverse abdominis, Diaphragm, Obliques, Pelvic floor), Middle/Lower trapezius, Rhomboids",
+        "keyCues": [
+            "Tripod foot rooting (equal pressure across 1st MTP, 5th MTP, and calcaneus)",
+            "Establish 360° intra-abdominal pressure (IAP) before initiating descent",
+            "Break at hips and knees simultaneously while keeping the bar centered over midfoot",
+            "Drive upward into the bar while pushing the floor away evenly"
+        ]
+    },
+    "posters": [
+        {
+            "phase": "1. Setup & Unrack",
+            "img": "https://placehold.co/600x400/2a3b4c/ffffff?text=1.+Setup+%2F+Walkout",
+            "caption": "Bar secured firmly on upper traps (high-bar) or posterior deltoids (low-bar). Neutral spine, elbows tucked slightly under bar, 360° brace set."
+        },
+        {
+            "phase": "2. Bottom / Amortization",
+            "img": "https://placehold.co/600x400/2a3b4c/ffffff?text=2.+Bottom+%2F+Depth",
+            "caption": "Hip crease below top of patella (parallel or below). Knees tracking in line with toes, heels firmly planted, neutral torso-to-shin angle."
+        },
+        {
+            "phase": "3. Terminal Lockout",
+            "img": "https://placehold.co/600x400/2a3b4c/ffffff?text=3.+Terminal+Lockout",
+            "caption": "Full, simultaneous hip and knee extension. Ribs stacked directly over pelvis without excessive lumbar hyperextension."
+        }
+    ],
+    "interactiveWidget": {
+        "type": "moment-arm-slider",
+        "title": "Bar Drift & External Torque Explorer",
+        "description": "Observe how forward bar drift off the midfoot shifts the external moment arm, increasing lumbar flexion/shear torque at L4–S1 and reducing quadriceps efficiency."
+    },
+    "concepts": [
+        {
+            "id": "c1",
+            "number": 1,
+            "title": "Purpose & Framework Placement",
+            "image": {
+                "src": "https://placehold.co/900x400/eff6ff/1e3a8a?text=Image+1.1%3A+The+Barbell+Back+Squat+(High-Bar+vs.+Low-Bar+Overview)",
+                "alt": "Side-view illustration of a lifter performing a barbell back squat with the bar resting across the upper back and hips dropping parallel to the knees.",
+                "caption": "Figure 1.1 — The Barbell Back Squat is KP1's primary bilateral knee-dominant strength builder."
+            },
+            "content": [
+                "The Barbell Back Squat is the flagship knee-dominant lift of Phase 1 (Core 4 Lifts). Often called the cornerstone of lower-body strength training, it allows lifters to move substantial external weight through a deep, full-body range of motion—building strength across the quadriceps, glutes, adductors, and core.",
+                "Unlike the deadlift (which begins from a dead stop on the floor with a concentric pull), the back squat begins standing tall with an eccentric (lowering) phase followed immediately by a concentric (standing) phase. Functionally, squatting mirrors everyday tasks like sitting down, standing up, and absorbing landing forces."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "The Barbell Back Squat is classified as a bilateral knee-dominant movement pattern.",
+                        "answer": true,
+                        "feedback": "True. Both hips and knees flex deeply together to lower the body straight down."
+                    },
+                    {
+                        "q": "Every repetition of a back squat begins from a dead stop on the floor.",
+                        "answer": false,
+                        "feedback": "False. The back squat begins standing tall (eccentric descent first, then concentric stand-up)."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "The back squat begins with the ___ (lowering) phase before reversing into the concentric stand-up.",
+                        "answer": "eccentric",
+                        "altAnswers": [],
+                        "hint": "Lengthening phase under control"
+                    }
+                ],
+                "shortAnswer": {
+                    "q": "In 1–2 sentences, explain the biggest difference in starting phase between a Back Squat and a Conventional Deadlift.",
+                    "sampleAnswer": "The back squat starts standing tall with an eccentric lowering phase first, whereas the conventional deadlift starts from a dead stop on the floor with a concentric pull first."
+                }
+            }
+        },
+        {
+            "id": "c2",
+            "number": 2,
+            "title": "Technical Execution (The 5-Step Setup)",
+            "image": {
+                "src": "https://placehold.co/900x400/ecfdf5/065f46?text=Image+2.1%3A+The+5-Step+Back+Squat+Setup+(Shelf,+Walkout,+Brace,+Depth,+Drive)",
+                "alt": "Five-panel illustration showing the barbell back squat sequence from setting the upper-back shelf and two-step walkout to bottom depth and vertical lockout.",
+                "caption": "Figure 2.1 — Mid-sternum J-hooks, a crisp walkout, and a tripod foot preserve energy before rep 1."
+            },
+            "content": [
+                "Safe squatting starts before you ever bend your knees: (1) Set rack J-hooks at mid-sternum height so you never rise onto your toes to unrack. Grip symmetrically and pull shoulder blades together and down to form a rigid muscular 'shelf' across the upper traps (High-Bar) or rear deltoids (Low-Bar). (2) Stand tall to unrack and take a controlled 2-to-3 step walkout, setting feet roughly shoulder-width apart with 15–30° outward toe flare.",
+                "(3) Inhale deeply to establish 360° intra-abdominal pressure (IAP) and anchor your tripod foot (equal pressure across 1st MTP, 5th MTP, and calcaneus). (4) Break at the hips and knees simultaneously, tracking knees out over the 2nd and 3rd toes until hip crease reaches parallel or slightly below—keeping heels glued down. (5) Drive straight up through midfoot, keeping chest and hips rising at the same rate to full simultaneous hip and knee extension."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "Rack J-hooks should be set at mid-sternum height so you never have to rise onto your toes to unrack.",
+                        "answer": true,
+                        "feedback": "True. Proper hook height protects balance and core tension during unrack and re-rack."
+                    },
+                    {
+                        "q": "Keeping your toes turned slightly out (15°–30°) helps align your hips and knees during descent.",
+                        "answer": true,
+                        "feedback": "True. Slight external rotation opens the hips for a deeper, more comfortable squat."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "Standard KP1 squat depth is achieved when the hip crease drops to ___ or slightly below the top of the patella.",
+                        "answer": "parallel",
+                        "altAnswers": [],
+                        "hint": "Level with the knees"
+                    }
+                ],
+                "ordering": {
+                    "prompt": "Put the 5 Back Squat setup & execution steps in correct chronological order:",
+                    "steps": [
+                        "Set J-hooks at mid-sternum height and build a tight upper-back muscular shelf.",
+                        "Unrack and take a crisp 2-to-3 step walkout; set feet shoulder-width with 15–30° toe flare.",
+                        "Establish 360° IAP bracing breath and anchor your tripod foot.",
+                        "Break at hips and knees simultaneously until hip crease reaches parallel or below.",
+                        "Drive straight up through the midfoot with chest and hips rising together to tall lockout."
+                    ]
+                },
+                "shortAnswer": {
+                    "q": "Why should your walkout be limited to just 2–3 crisp steps backward instead of wandering out of the rack?",
+                    "sampleAnswer": "A short walkout conserves energy, maintains upper-back tightness, and keeps you directly over the safety spotter arms/pins inside the rack."
+                }
+            }
+        },
+        {
+            "id": "c3",
+            "number": 3,
+            "title": "Functional Anatomy (The 4 Muscle Roles)",
+            "image": {
+                "src": "https://placehold.co/900x400/f3e8ff/581c87?text=Image+3.1%3A+Back+Squat+Anatomy+(Quads,+Glutes,+Adductors,+Hamstrings,+Core,+Erectors)",
+                "alt": "Anterior and posterior muscle diagram labeling the quadriceps femoris, gluteus maximus, adductor magnus, hamstrings, core cylinder, and erector spinae.",
+                "caption": "Figure 3.1 — Full lower-body agonist/synergist drive anchored by the core cylinder and upper-back fixators."
+            },
+            "content": [
+                "The primary Agonists (prime movers) are the Quadriceps Femoris (Rectus femoris, Vastus lateralis, Vastus medialis, Vastus intermedius) performing knee extension, and the Gluteus Maximus performing hip extension. Working alongside them as Synergists are the Adductor Magnus (posterior fibers, highly active out of the bottom hole), the Hamstring Complex (dynamic co-contraction via Lombard's Paradox), and the Soleus/Gastrocnemius.",
+                "Acting isometrically as Fixators (stabilizers) are the Erector Spinae (spinal extension torque), the Core Cylinder (Transverse abdominis, Diaphragm, Internal/External obliques, Pelvic floor generating IAP bracing), and the Middle/Lower Trapezius & Rhomboids (maintaining bar shelf integrity)."
+            ],
+            "formative": {
+                "matching": {
+                    "prompt": "Match each muscle group to its primary anatomical role in the Barbell Back Squat:",
+                    "pairs": [
+                        {
+                            "item": "Quadriceps femoris & Gluteus maximus",
+                            "match": "Primary Agonist (Knee & Hip extension)"
+                        },
+                        {
+                            "item": "Adductor magnus (posterior fibers)",
+                            "match": "Synergist (Drive out of bottom hole)"
+                        },
+                        {
+                            "item": "Hamstring complex",
+                            "match": "Synergist (Lombard's Paradox co-contraction)"
+                        },
+                        {
+                            "item": "Core cylinder & Middle/Lower traps",
+                            "match": "Fixator (IAP bracing & bar shelf)"
+                        }
+                    ]
+                },
+                "cloze": [
+                    {
+                        "sentence": "The three tripod foot pressure points are the 1st MTP, 5th MTP, and the ___.",
+                        "answer": "calcaneus",
+                        "altAnswers": [
+                            "heel"
+                        ],
+                        "hint": "Heel bone"
+                    }
+                ],
+                "shortAnswer": {
+                    "q": "What happens to the bar path if the core cylinder and erector spinae relax (fail to act as fixators) at the bottom?",
+                    "sampleAnswer": "The torso collapses forward ('good-morning squat'), pushing the barbell ahead of the midfoot and increasing L4–S1 lumbar shear torque."
+                }
+            }
+        },
+        {
+            "id": "c4",
+            "number": 4,
+            "title": "Biomechanical Foundations (High-Bar vs. Low-Bar)",
+            "image": {
+                "src": "https://placehold.co/900x400/fffbeb/92400e?text=Image+4.1%3A+High-Bar+(Upright,+Long+Knee+Lever)+vs.+Low-Bar+(Lean,+Long+Hip+Lever)",
+                "alt": "Side-by-side comparison of High-Bar Back Squat (vertical torso, knees forward) versus Low-Bar Back Squat (leaned torso, hips further back).",
+                "caption": "Figure 4.1 — Bar placement shifts external moment arms between the knee and hip joints."
+            },
+            "content": [
+                "The back squat is a Closed Kinetic Chain (CKC), 3rd Class Lever exercise moving primarily in the Sagittal Plane (with transverse/frontal stabilization at the hips). Keeping the combined center of mass directly over the midfoot maintains balance and prevents excessive tipping torque.",
+                "In a High-Bar Back Squat (upper traps), the torso stays more upright—creating a longer knee moment arm (more quadriceps and ankle dorsiflexion demand). In a Low-Bar Back Squat (posterior deltoids), the torso leans further forward and hips shift back—lengthening the hip moment arm and shortening the knee moment arm. Any forward bar drift off the midfoot dramatically increases lumbar flexion torque and shear demands at L4–S1."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "The Barbell Back Squat is classified as an Open Kinetic Chain exercise.",
+                        "answer": false,
+                        "feedback": "False. Because the feet are fixed against the floor, it is a Closed Kinetic Chain (CKC) exercise."
+                    },
+                    {
+                        "q": "Transitioning from High-Bar to Low-Bar typically increases the hip moment arm and decreases the knee moment arm.",
+                        "answer": true,
+                        "feedback": "True. More forward torso lean shifts the hips farther behind the bar."
+                    }
+                ],
+                "shortAnswer": {
+                    "q": "Why does a High-Bar Back Squat demand more ankle dorsiflexion than a Low-Bar Back Squat?",
+                    "sampleAnswer": "Because the torso stays more upright, the knees must travel farther forward over the toes to keep the barbell balanced over the midfoot."
+                }
+            }
+        },
+        {
+            "id": "c5",
+            "number": 5,
+            "title": "Common Missteps, Faults & Coaching Cues",
+            "image": {
+                "src": "https://placehold.co/900x400/fef2f2/991b1b?text=Image+5.1%3A+Common+Back+Squat+Errors+(Knee+Valgus,+Heels+Rising,+Good-Morning,+Butt+Wink)",
+                "alt": "Illustration showing dynamic knee valgus, heels lifting, good-morning squat, and butt wink (posterior pelvic tilt).",
+                "caption": "Figure 5.1 — Spot valgus, heel rise, good-morning drift, and butt wink early; fix with one crisp cue."
+            },
+            "content": [
+                "1. Dynamic Knee Valgus (Medial Collapse): Caused by weak gluteus medius, limited ankle dorsiflexion, or fatigue. Cue: 'Push your knees out over your pinky toes' / 'Spread the floor with your feet.' Use a light mini-band around the knees for reactive neuromuscular training (RNT).",
+                "2. Heels Rising: Usually limited ankle dorsiflexion mobility pitching weight onto the toes. Cue: 'Glue your heels down' or add small heel plates/wedges.",
+                "3. 'Good-Morning' Squat (Hips Rise Faster Than Chest): Quads fatigue relative to posterior chain or loss of upper-back rigidity causing forward bar drift. Cue: 'Chest proud / drive your upper back into the bar.' Program tempo, pause, or front squats.",
+                "4. Butt Wink (Posterior Pelvic Tilt at Depth): Descending past active hip flexion capacity, restricted ankles, or suboptimal stance width. Fix: Adjust stance width/toe flare, elevate heels slightly, or constrain depth just above the tilt threshold."
+            ],
+            "formative": {
+                "matching": {
+                    "prompt": "Match each squat fault to its primary coaching fix or cue:",
+                    "pairs": [
+                        {
+                            "item": "Dynamic Knee Valgus",
+                            "match": "Spread the floor / light RNT mini-band"
+                        },
+                        {
+                            "item": "Heels Rising",
+                            "match": "Glue heels down / small heel wedges"
+                        },
+                        {
+                            "item": "'Good-Morning' Squat",
+                            "match": "Drive upper back into bar / pause squats"
+                        },
+                        {
+                            "item": "Butt Wink (Posterior Pelvic Tilt)",
+                            "match": "Adjust stance width or constrain depth"
+                        }
+                    ]
+                },
+                "cloze": [
+                    {
+                        "sentence": "Posterior pelvic tilt occurring at the bottom of a deep squat is commonly called '___ wink.'",
+                        "answer": "butt",
+                        "altAnswers": [],
+                        "hint": "Refers to the hips/pelvis tucking under"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "c6",
+            "number": 6,
+            "title": "Progressions & Regressions",
+            "image": {
+                "src": "https://placehold.co/900x400/ecfeff/155e75?text=Image+6.1%3A+Squat+Regression+Ladder+(Box+%E2%86%92+Goblet+%E2%86%92+Back+Squat+%E2%86%92+Paused+%2F+Bands)",
+                "alt": "Progression ladder moving from Box Squat and Goblet Squat to Barbell Back Squat, Paused/Tempo Squats, and Accommodating Resistance.",
+                "caption": "Figure 6.1 — Match counterbalance, target height, tempos, or bands/chains to lifter readiness."
+            },
+            "content": [
+                "Regressions (Motor Pattern / Rehab): Use a Box Squat to a target height (repeatable, confidence-building depth target) or a Goblet Squat with Heel Elevation (anterior counterbalance unlocks upright depth for beginners and tight ankles).",
+                "Baseline (Health & Foundation): Barbell High-Bar Back Squat with full tripod foot and 360° IAP control.",
+                "Progressions (Athletic Performance): Tempo / Paused Back Squats (2-second bottom hold with zero bounce to build strength out of the hole) or Accommodating Resistance (Bands / Chains to match the ascending strength curve)."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "A Paused Back Squat is an easier beginner regression than a Box Squat.",
+                        "answer": false,
+                        "feedback": "False. Paused squats remove elastic bounce and increase time under tension—they are an intermediate/advanced progression."
+                    }
+                ],
+                "shortAnswer": {
+                    "q": "Which regression would you prescribe to a nervous beginner who stops halfway down because they don't know where parallel feels?",
+                    "sampleAnswer": "A Box Squat (or Goblet Squat to a box)—it provides a clear, safe, repeatable depth target."
+                }
+            }
+        },
+        {
+            "id": "c7",
+            "number": 7,
+            "title": "Derivatives & Related Exercises ('The Family Tree')",
+            "image": {
+                "src": "https://placehold.co/900x400/f1f5f9/0f172a?text=Image+7.1%3A+Squat+Family+Tree+(Back+Squat,+Front+Squat,+Bulgarian+Split+Squat,+Leg+Press)",
+                "alt": "Grid showing four knee-dominant variations: Barbell Back Squat, Front Squat, Bulgarian Split Squat, and Machine Leg Press.",
+                "caption": "Figure 7.1 — Every knee-dominant lift shifts load placement, stability demand, or symmetry."
+            },
+            "content": [
+                "The Barbell Back Squat anchors a wide family of knee-dominant derivatives. The Front Squat (Module 6.2) shifts the bar to the front shoulders, forcing a much more upright torso and greater quadriceps/upper-back demand. Unilateral options like the Bulgarian Split Squat or Reverse Lunge train one leg at a time—eliminating left-to-right strength imbalances and challenging frontal-plane hip stability.",
+                "On machines, the Leg Press and Hack Squat guide the movement path externally so you can isolate the quadriceps and glutes with zero spinal loading or balance demand—valuable hypertrophy and fatigue-management tools."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "Unilateral variations like Bulgarian Split Squats help fix left-to-right strength imbalances.",
+                        "answer": true,
+                        "feedback": "True. Training one leg at a time prevents the stronger leg from compensating."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "Shifting the barbell to the front shoulders turns a back squat into a ___ squat.",
+                        "answer": "front",
+                        "altAnswers": [],
+                        "hint": "Opposite of back"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "c8",
+            "number": 8,
+            "title": "Everyday, Tactical, Rehab & Performance Applications",
+            "image": {
+                "src": "https://placehold.co/900x400/eff6ff/1e3a8a?text=Image+8.1%3A+Everyday,+Tactical,+Rehab+%26+Performance+Transfer",
+                "alt": "Split panel showing rehab box squat, tactical loaded movement, and athletic barbell back squat.",
+                "caption": "Figure 8.1 — One foundational movement pattern transfers across daily life, tactical duty, rehab, and sport."
+            },
+            "content": [
+                "Everyday Function: Standing up from low chairs, getting off the floor, and safely picking up heavy objects without rounding the lower back.",
+                "Tactical Applications: Standing up under heavy armor/packs, breaching/lifting maneuvers, and sustaining lower-body structural resilience during long shifts.",
+                "Rehabilitation Framing: Physical therapists rely on box squats and goblet squats during knee (ACL / patellofemoral) and hip recovery. Controlling depth to a pain-free target rebuilds quadriceps and glute strength while eliminating uncontrolled bottom-position momentum.",
+                "Athletic Performance: Sits on the high-force (left) side of the force-velocity curve—foundational driver of vertical ground reaction force (GRF), jump height, sprint acceleration, and lower-extremity bone mineral density (BMD)."
+            ],
+            "formative": {
+                "cloze": [
+                    {
+                        "sentence": "Maximal back squats train high ___ output on the left side of the force-velocity curve.",
+                        "answer": "force",
+                        "altAnswers": [
+                            "strength"
+                        ],
+                        "hint": "Opposite of velocity"
+                    }
+                ],
+                "shortAnswer": {
+                    "q": "Name one tactical application and one rehabilitation use of the squat pattern.",
+                    "sampleAnswer": "Tactical: standing up under heavy armor/packs or breaching. Rehab: controlled-depth box/goblet squats during ACL or patellofemoral knee recovery."
+                }
+            }
+        }
+    ],
+    "flashcards": [
+        {
+            "front": "Movement pattern & kinetic chain of the Back Squat?",
+            "back": "Bilateral Knee-Dominant Squat; Closed Kinetic Chain (CKC), 3rd Class Lever."
+        },
+        {
+            "front": "What height should rack J-hooks be set?",
+            "back": "Mid-sternum height—never rise onto your toes to unrack."
+        },
+        {
+            "front": "Three points of the tripod foot?",
+            "back": "1st MTP (big toe ball), 5th MTP (pinky toe ball), and calcaneus (heel)."
+        },
+        {
+            "front": "Primary Agonists of the Back Squat?",
+            "back": "Quadriceps femoris (all 4 heads) and Gluteus maximus."
+        },
+        {
+            "front": "High-Bar vs. Low-Bar moment arms?",
+            "back": "High-Bar = longer knee moment arm (more quad/ankle). Low-Bar = longer hip moment arm (more glute/lean)."
+        },
+        {
+            "front": "What causes 'Butt Wink' at depth?",
+            "back": "Posterior pelvic tilt from descending past active hip flexion capacity, tight ankles, or stance mismatch."
+        },
+        {
+            "front": "Best immediate fix for Dynamic Knee Valgus?",
+            "back": "Cue 'spread the floor' / 'knees over pinky toes' or add a light RNT mini-band."
+        },
+        {
+            "front": "What does forward bar drift increase at L4–S1?",
+            "back": "Lumbar flexion torque and shear demands."
+        }
+    ]
+}

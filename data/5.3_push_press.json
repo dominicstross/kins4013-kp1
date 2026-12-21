@@ -1,0 +1,452 @@
+{
+    "moduleId": "5.3_push_press",
+    "course": "KP1: Kinesiology Practicum I",
+    "title": "Push Press",
+    "subtitle": "Phase 3: Explosive & Ballistic Lift — Dip-and-Drive Kinetic Chain Push",
+    "videoUrl": "https://www.youtube-nocookie.com/embed/iaBVSJm78ko",
+    "summarySheet": {
+        "primaryPattern": "Explosive Vertical Dip-Drive Press (CKC lower-body drive / OKC upper-extremity finish, 3rd Class Lever; 2nd Class Ankle)",
+        "primaryAgonists": "Quadriceps femoris, Gluteus maximus, Anterior deltoid, Lateral deltoid, Triceps brachii",
+        "synergists": "Gastrocnemius/Soleus (plantarflexors), Upper & lower trapezius, Serratus anterior, Pectoralis major (clavicular head)",
+        "stabilizers": "Core cylinder (Transverse abdominis, Rectus abdominis, Obliques, Diaphragm), Thoracic & lumbar erector spinae, Rotator cuff (Infraspinatus, Teres minor, Subscapularis)",
+        "keyCues": [
+            "Keep the torso strictly vertical during the shallow 2–6 inch knee dip—avoid tipping the chest forward",
+            "Keep the elbows slightly in front of the bar so the barbell stays firmly seated on the anterior deltoid shelf throughout the dip",
+            "Explode vertically through triple extension (hips, knees, ankles) before the arms begin pressing ('legs launch, arms finish')",
+            "Push the head slightly forward ('through the window') at lockout so the bar stacks directly over ears, shoulders, hips, and midfoot"
+        ]
+    },
+    "posters": [
+        {
+            "phase": "1. Setup & Vertical Dip",
+            "img": "https://placehold.co/600x400/2a3b4c/ffffff?text=1.+Setup+%2F+Shallow+Dip",
+            "caption": "Bar resting on anterior deltoids/clavicle, elbows slightly ahead of the bar. Shallow 2–6 inch vertical dip with knees tracking over toes, weight centered over midfoot, and torso upright."
+        },
+        {
+            "phase": "2. Explosive Drive & Transition",
+            "img": "https://placehold.co/600x400/2a3b4c/ffffff?text=2.+Drive+%2F+Transition",
+            "caption": "Violent upward reversal via simultaneous hip, knee, and ankle extension launches the bar off the shoulders. Arms take over seamlessly once lower-body extension peaks."
+        },
+        {
+            "phase": "3. Dynamic Lockout",
+            "img": "https://placehold.co/600x400/2a3b4c/ffffff?text=3.+Terminal+Lockout",
+            "caption": "Elbows locked out straight, scapulae upwardly rotated, and head pushed gently forward so the barbell stacks vertically over the ears, shoulders, hips, and midfoot."
+        }
+    ],
+    "interactiveWidget": {
+        "type": "moment-arm-slider",
+        "title": "Forward Bar Drift & Lumbar Moment Arm Explorer",
+        "description": "Observe how launching the barbell forward off the midfoot line during the dip-drive creates a horizontal moment arm that kills vertical bar velocity and amplifies lumbar hyperextension torque."
+    },
+    "concepts": [
+        {
+            "id": "c1",
+            "number": 1,
+            "title": "Purpose & Framework Placement",
+            "image": {
+                "src": "https://placehold.co/900x400/fffbeb/92400e?text=Image+1.1%3A+The+Barbell+Push+Press+(Phase+3+Ballistic+Push)",
+                "alt": "Side-view illustration of a lifter performing a barbell push press, transitioning from a vertical shallow dip to explosive leg drive and stacked overhead lockout.",
+                "caption": "Figure 1.1 — The Push Press completes Phase 3 by linking lower-body leg drive directly into an overhead lockout."
+            },
+            "content": [
+                "The Barbell Push Press is the capstone ballistic push of Phase 3 (and the final core lift of KP1). It builds directly upon two previous modules: the Strict Overhead Press (Week 7) for stacked overhead mechanics, and the Jump Shrug (Week 11) for explosive triple extension.",
+                "Unlike the strict press—where your lower body stays frozen—the Push Press adds a quick, vertical dip followed by an explosive upward drive through the legs. That kinetic-chain transfer overcomes inertia at the bottom and lets athletes launch roughly 20%–35% more weight overhead than they can press strictly, teaching the body to generate force in the hips and deliver it seamlessly through the arms."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "The Push Press keeps the knees completely locked straight throughout the entire repetition.",
+                        "answer": false,
+                        "feedback": "False. Keeping the legs locked is a Strict Overhead Press (Week 7). The Push Press adds a short vertical dip-and-drive."
+                    },
+                    {
+                        "q": "Because the legs help launch the barbell, athletes can typically push press more weight than they can strict press.",
+                        "answer": true,
+                        "feedback": "True. Lower-body kinetic-chain transfer boosts total overhead output by roughly 20%–35%."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "The Push Press adds a short vertical dip-and-___ to launch the barbell explosively overhead.",
+                        "answer": "drive",
+                        "altAnswers": [],
+                        "hint": "Explosive upward push from the legs"
+                    },
+                    {
+                        "sentence": "Transferring force from the legs through a braced core into the arms is called the ___ chain.",
+                        "answer": "kinetic",
+                        "altAnswers": [],
+                        "hint": "Connected system of joints"
+                    }
+                ],
+                "shortAnswer": {
+                    "q": "In 1–2 sentences, explain the main difference in lower-body involvement between a Strict Overhead Press (Week 7) and a Push Press (Week 12).",
+                    "sampleAnswer": "The Strict OHP keeps the legs and hips locked still with zero momentum; the Push Press adds a shallow vertical dip-and-drive to launch the barbell upward using lower-body power."
+                }
+            }
+        },
+        {
+            "id": "c2",
+            "number": 2,
+            "title": "Technical Execution (The 5-Step Setup)",
+            "image": {
+                "src": "https://placehold.co/900x400/eff6ff/1e3a8a?text=Image+2.1%3A+The+5-Step+Push+Press+Setup+(Front+Rack,+Vertical+Dip,+Explode,+Punch,+Lockout)",
+                "alt": "Five-panel illustration showing the barbell push press from front-rack stance and shallow vertical dip to triple-extension drive, fast arm punch, and stacked overhead lockout.",
+                "caption": "Figure 2.1 — Keep the dip straight vertical like sliding your back down a wall—never tip your chest forward."
+            },
+            "content": [
+                "Every great Push Press is built on a vertical, patient dip: (1) Set rack J-hooks at upper-sternum height, grip slightly wider than shoulder-width with stacked wrists, rest the bar on the anterior deltoid shelf with elbows slightly ahead of the bar, and step back into hip-to-shoulder width tripod feet. (2) Take a 360° diaphragmatic bracing breath, squeeze glutes, and lock your thoracic spine tall.",
+                "(3) Perform a quick, shallow, strictly **vertical dip** (roughly 2–6 inches / 10–15% knee flexion—like sliding your back straight down a wall while keeping heels glued down). (4) Instantly reverse direction using the stretch-shortening cycle to **explode vertically** into full triple extension (ankles, knees, hips) while keeping the bar seated on your shoulders until peak leg speed. (5) Punch aggressively upward ('poke your head through the window') to lock out stacked over ears, shoulders, hips, and midfoot. Cushion the lowering phase by re-bending the knees smoothly as the bar returns to the front rack."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "During the dip phase of a Push Press, you should lean your chest far forward like a deadlift.",
+                        "answer": false,
+                        "feedback": "False. Keep your torso strictly vertical like sliding down a wall so the bar drives straight upward."
+                    },
+                    {
+                        "q": "Your arms should wait to punch upward until your legs have driven the barbell off your shoulders.",
+                        "answer": true,
+                        "feedback": "True. Pressing too early wastes the explosive momentum generated by the lower body."
+                    },
+                    {
+                        "q": "The dip should be shallow (roughly 2–6 inches) rather than dropping into a deep full squat.",
+                        "answer": true,
+                        "feedback": "True. A deep dip wastes speed, kills the stretch-shortening cycle, and loses rigid upright posture."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "During the Push Press dip, keep your heels glued down and slide your torso straight ___ vertically.",
+                        "answer": "down",
+                        "altAnswers": [],
+                        "hint": "Like sliding down a wall"
+                    },
+                    {
+                        "sentence": "A great lockout cue after punching the bar past your forehead is: 'Poke your head through the ___.'",
+                        "answer": "window",
+                        "altAnswers": [],
+                        "hint": "Same as Strict OHP"
+                    }
+                ],
+                "ordering": {
+                    "prompt": "Put the 5 Push Press execution steps in correct chronological order:",
+                    "steps": [
+                        "Set up in front rack with elbows slightly ahead of bar and tripod feet.",
+                        "Take a 360° diaphragmatic breath to lock your torso rigid and tall.",
+                        "Perform a shallow (2–6 in) vertical dip with heels glued down.",
+                        "Explode violently upward into full triple extension (ankles, knees, hips).",
+                        "Punch arms upward to lock out stacked over ears, shoulders, hips, and midfoot."
+                    ]
+                },
+                "shortAnswer": {
+                    "q": "Why should the Push Press dip be shallow (2–6 inches) instead of dropping down into a deep squat?",
+                    "sampleAnswer": "A shallow dip keeps the torso vertical, maximizes the elastic stretch-shortening cycle, and lets you reverse direction rapidly without losing power or tipping forward."
+                }
+            }
+        },
+        {
+            "id": "c3",
+            "number": 3,
+            "title": "Functional Anatomy (The 4 Muscle Roles)",
+            "image": {
+                "src": "https://placehold.co/900x400/f3e8ff/581c87?text=Image+3.1%3A+Push+Press+Anatomy+(Quads,+Glutes,+Calves,+Core,+Deltoids,+Triceps)",
+                "alt": "Full-body muscle diagram highlighting the lower-body launch chain (quads, glutes, calves), rigid core/upper-back fixators, and upper-body finishers (deltoids, triceps).",
+                "caption": "Figure 3.1 — Legs ignite the launch, core transfers the energy, and shoulders/triceps finish the lockout."
+            },
+            "content": [
+                "The Push Press recruits a complete bottom-to-top kinetic chain. The Lower-Body Agonists igniting the drive are the Quadriceps Femoris (dip deceleration & explosive drive) and Gluteus Maximus (explosive hip extension). Once the bar leaves the shoulders, the Upper-Body Agonists—Anterior & Lateral Deltoids and Triceps Brachii—fire rapidly to finish the overhead lockout. Synergists include Gastrocnemius/Soleus (plantarflexion drive), Upper & Lower Trapezius, Serratus Anterior (scapular upward rotation), and Pectoralis Major (clavicular head).",
+                "Connecting the two halves together are the Fixators: Core Cylinder (Transverse abdominis, Rectus abdominis, Obliques, Diaphragm), Thoracic & Lumbar Erector Spinae (preventing collapse during the dip-to-drive transition), and Rotator Cuff (Infraspinatus, Teres minor, Subscapularis)."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "The quadriceps, glutes, and calves ignite the initial upward drive of the barbell.",
+                        "answer": true,
+                        "feedback": "True. Triple extension from the lower body launches the bar off the front rack."
+                    },
+                    {
+                        "q": "A relaxed, soft core helps absorb leg power better during the Push Press.",
+                        "answer": false,
+                        "feedback": "False. A rigid, braced core transfers power seamlessly without energy leaks or lower-back arching."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "The ___ and triceps brachii finish the overhead punch and lockout once the legs drive the bar up.",
+                        "answer": "deltoids",
+                        "altAnswers": [
+                            "shoulders",
+                            "anterior deltoids",
+                            "delts"
+                        ],
+                        "hint": "Shoulder muscles"
+                    },
+                    {
+                        "sentence": "A braced core prevents power from leaking out between the hips and the ___.",
+                        "answer": "barbell",
+                        "altAnswers": [
+                            "arms",
+                            "shoulders",
+                            "bar"
+                        ],
+                        "hint": "The weight you are pressing"
+                    }
+                ],
+                "matching": {
+                    "prompt": "Match each muscle group to its primary role in the Barbell Push Press:",
+                    "pairs": [
+                        {
+                            "item": "Quads, Glutes & Calves",
+                            "match": "Launch Agonist/Synergist (Triple extension drive)"
+                        },
+                        {
+                            "item": "Anterior/Lateral Delts & Triceps",
+                            "match": "Finish Agonist (Overhead lockout)"
+                        },
+                        {
+                            "item": "Upper/Lower Traps & Serratus",
+                            "match": "Upward Rotators (Safe overhead scapula)"
+                        },
+                        {
+                            "item": "Core Cylinder, Erectors & Rotator Cuff",
+                            "match": "Fixator (Zero energy leaks & joint stability)"
+                        }
+                    ]
+                },
+                "shortAnswer": {
+                    "q": "Why do coaches call a soft torso an 'energy leak' during the Push Press?",
+                    "sampleAnswer": "If the core collapses or the lower back arches during the drive, the upward force generated by the legs dissipates in the spine instead of launching the barbell overhead."
+                }
+            }
+        },
+        {
+            "id": "c4",
+            "number": 4,
+            "title": "Biomechanical Foundations (Kinetic Chain & Vertical Line)",
+            "image": {
+                "src": "https://placehold.co/900x400/fffbeb/92400e?text=Image+4.1%3A+Vertical+Dip+(Straight+Path)+vs.+Forward+Tip+(Missed+Bar+Path)",
+                "alt": "Side-by-side line diagram showing a vertical dip launching the bar straight over the ears versus a forward-tipped chest launching the bar out in front of the forehead.",
+                "caption": "Figure 4.1 — The angle of your dip predicts the angle of your launch: dip forward, and the bar flies forward."
+            },
+            "content": [
+                "Operating in the Sagittal/Scapular planes as a Closed Kinetic Chain (CKC) lower-body drive into an Open Kinetic Chain (OKC) upper-extremity finish (3rd Class Lever at knee/hip/shoulder/elbow; 2nd Class at ankle plantarflexion), the Push Press obeys the Law of Vertical Launch: the barbell always travels in the direction your torso points during the dip.",
+                "When your chest stays strictly vertical and heels stay glued to the floor, 100% of your leg drive sends the bar straight up over your ears into a stacked lockout. Even a slight forward torso lean projects the bar anteriorly—lengthening the horizontal moment arm and forcing lumbar hyperextension to save the rep."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "If your chest tips forward during the dip, the barbell will launch forward out in front of your forehead.",
+                        "answer": true,
+                        "feedback": "True. A forward dip creates a forward launch angle and forces lower-back compensation."
+                    },
+                    {
+                        "q": "The Push Press sits on the Force-Velocity Curve closer to the power zone than a slow Strict Overhead Press.",
+                        "answer": true,
+                        "feedback": "True. Adding explosive leg drive shifts overhead pressing toward higher speed and peak power."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "Keeping the torso strictly ___ during the dip ensures the barbell launches straight up over the ears.",
+                        "answer": "vertical",
+                        "altAnswers": [
+                            "upright",
+                            "tall"
+                        ],
+                        "hint": "Straight up and down"
+                    },
+                    {
+                        "sentence": "Launching the bar forward lengthens the horizontal ___ arm at lockout.",
+                        "answer": "moment",
+                        "altAnswers": [
+                            "lever"
+                        ],
+                        "hint": "Distance creating torque"
+                    }
+                ],
+                "shortAnswer": {
+                    "q": "A lifter's chest tips forward during the short dip of a Push Press. What happens to the barbell as they explode upward?",
+                    "sampleAnswer": "It launches forward out in front of the forehead, lengthening the moment arm and forcing the lower back to arch backward to compensate."
+                }
+            }
+        },
+        {
+            "id": "c5",
+            "number": 5,
+            "title": "Common Missteps, Faults & Coaching Cues",
+            "image": {
+                "src": "https://placehold.co/900x400/fef2f2/991b1b?text=Image+5.1%3A+Common+Push+Press+Errors+(Forward+Dip,+Too+Deep,+Early+Press,+Re-Dip)",
+                "alt": "Three-panel illustration showing forward chest tipping during the dip, pressing early with the arms before leg drive, and bending the knees again at the catch (push jerk).",
+                "caption": "Figure 5.1 — Watch for forward dips, overly deep dips, early arm pressing, and double-knee bending ('re-dipping')."
+            },
+            "content": [
+                "1. Forward Dip / Elbows Dropping: Weight shifts onto the toes during the dip due to tight lats/thoracic spine or weak upper-back rigidity—launching the bar out front. Cue: 'Slide your back straight down a wall' and keep elbows slightly forward.",
+                "2. Dipping Too Deep: Mistaking the dip for a squat slows reversal and kills the elastic stretch-shortening cycle. Fix: Constrain dip to 2–6 inches; cue 'quick dip, explosive snap.'",
+                "3. Early Arm Press: Pressing before hips and knees finish extending leaks leg-drive power. Cue: 'Legs launch, arms finish / jump the bar off your shoulders first.'",
+                "4. Re-Dipping Under the Bar: Bending the knees a second time at the top turns the Push Press into a Push Jerk. Cue: 'Finish tall—lock your knees and punch straight up.'"
+            ],
+            "formative": {
+                "matching": {
+                    "prompt": "Match each Push Press fault to its primary coaching cue or fix:",
+                    "pairs": [
+                        {
+                            "item": "Forward Dip / Elbows Dropping",
+                            "match": "Slide your back straight down a wall (heels down)"
+                        },
+                        {
+                            "item": "Dipping Too Deep",
+                            "match": "Constrain to 2–6 inches ('quick dip, explosive snap')"
+                        },
+                        {
+                            "item": "Early Arm Press",
+                            "match": "Legs launch, arms finish"
+                        },
+                        {
+                            "item": "Re-Dipping Under the Bar",
+                            "match": "Finish tall—lock knees straight (Push Jerk fix)"
+                        }
+                    ]
+                },
+                "shortAnswer": {
+                    "q": "A partner keeps tipping their chest forward on the dip of every Push Press. Give ONE short, positive coaching cue to fix it.",
+                    "sampleAnswer": "Examples: 'Slide your back down a wall,' 'Keep your elbows high during the dip,' or 'Glue your heels down and stay tall.'"
+                }
+            }
+        },
+        {
+            "id": "c6",
+            "number": 6,
+            "title": "Progressions & Regressions",
+            "image": {
+                "src": "https://placehold.co/900x400/ecfeff/155e75?text=Image+6.1%3A+Push+Press+Ladder+(DB+Push+Press+%E2%86%92+Landmine+%E2%86%92+BB+Push+Press+%E2%86%92+Push+Jerk)",
+                "alt": "Progression ladder moving from Dumbbell Push Press and Landmine Push Press to Barbell Push Press, Push Jerk, and Split Jerk.",
+                "caption": "Figure 6.1 — Scale wrist freedom, pressing angle, or catch speed to match every lifter."
+            },
+            "content": [
+                "Regressions (Motor Pattern / Rehab): Neutral-Grip Dumbbell Push Press (palms facing frees wrists and opens subacromial space), Landmine Push Press (angled pressing path), or Standing Strict Overhead Press (slower base pattern).",
+                "Baseline (Health & Foundation): Barbell Push Press with vertical dip-and-drive and stacked overhead lockout.",
+                "Progressions (Athletic Performance): Push Jerk (adding a rapid second dip-under catch) or Split Jerk—the pinnacle of overhead Olympic weightlifting power."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "A Neutral-Grip Dumbbell Push Press is a shoulder- and wrist-friendly regression from a straight barbell.",
+                        "answer": true,
+                        "feedback": "True. Dumbbells eliminate tight wrist rack demands and let the shoulders move naturally."
+                    },
+                    {
+                        "q": "A Split Jerk is an easier beginner regression than a Dumbbell Push Press.",
+                        "answer": false,
+                        "feedback": "False. A Split Jerk requires high-speed footwork and overhead stabilization—it is an advanced progression."
+                    }
+                ],
+                "shortAnswer": {
+                    "q": "Which Push Press regression would you assign to an athlete who feels mild shoulder pinching with a straight barbell overhead?",
+                    "sampleAnswer": "A Landmine Push Press (angled path) or Neutral-Grip Dumbbell Push Press—both open subacromial shoulder space while preserving explosive leg drive."
+                }
+            }
+        },
+        {
+            "id": "c7",
+            "number": 7,
+            "title": "Derivatives & Related Exercises ('The Family Tree')",
+            "image": {
+                "src": "https://placehold.co/900x400/f1f5f9/0f172a?text=Image+7.1%3A+Explosive+Overhead+Family+Tree+(Strict+OHP,+Push+Press,+Push+Jerk,+Med+Ball+Throw)",
+                "alt": "Comparison grid showing four overhead pushing variations: Strict OHP, Barbell Push Press, Push Jerk, and Overhead Medicine Ball Push Throw.",
+                "caption": "Figure 7.1 — Every derivative tunes load, speed, or catching complexity along the overhead continuum."
+            },
+            "content": [
+                "The Push Press sits right in the middle of the overhead power continuum. On the slow strength side sits the Strict Overhead Press (Week 7). Moving faster toward pure ballistic release sits the Medicine Ball Overhead Push Throw (zero deceleration—you literally launch the ball into the air!).",
+                "Moving upward in technical complexity sit the Push Jerk and Split Jerk, which allow Olympic lifters to drive even heavier loads overhead by dropping rapidly underneath the bar."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "A Medicine Ball Overhead Throw lets an athlete accelerate straight through release with zero deceleration.",
+                        "answer": true,
+                        "feedback": "True. Releasing the ball removes the need to slow down at the top, maximizing pure velocity."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "Launching a weighted ___ ball straight overhead trains ballistic power with zero deceleration.",
+                        "answer": "medicine",
+                        "altAnswers": [
+                            "med"
+                        ],
+                        "hint": "Rubber weighted ball"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "c8",
+            "number": 8,
+            "title": "Everyday, Tactical, Rehab & Performance Applications",
+            "image": {
+                "src": "https://placehold.co/900x400/fffbeb/92400e?text=Image+8.1%3A+Push+Press+in+Everyday,+Tactical,+Rehab+%26+Performance",
+                "alt": "Split panel showing a physical therapy client practicing light overhead rhythm with a medicine ball and a shot-putter performing a barbell push press.",
+                "caption": "Figure 8.1 — One ballistic overhead pattern transfers across daily life, tactical duty, rehab, and sport."
+            },
+            "content": [
+                "Everyday Function: Using quick leg and hip drive to safely boost heavy boxes, luggage, or household supplies onto high shelves.",
+                "Tactical Applications: Rapid ground-to-overhead hoisting of gear, rescue equipment, or heavy supplies over high walls and barriers.",
+                "Rehabilitation (Late-Stage Return to Sport): Light landmine push presses and overhead medicine ball tosses re-coordinate hip-to-shoulder timing so the powerful hips and legs share the workload with healing shoulders.",
+                "Athletic Performance: Bridges lower-body triple extension power with upper-body vertical pressing force—critical for throwers (shot put, javelin), volleyball hitters, basketball rebounders, and football linemen."
+            ],
+            "formative": {
+                "cloze": [
+                    {
+                        "sentence": "In late-stage rehab, light push presses teach the powerful ___ to share work with the shoulders.",
+                        "answer": "hips",
+                        "altAnswers": [
+                            "legs",
+                            "lower body"
+                        ],
+                        "hint": "Lower-body powerhouse"
+                    }
+                ],
+                "shortAnswer": {
+                    "q": "You are designing a Week 13 5x5 workout for a club volleyball player who wants to jump higher and hit harder. Why is Push Press (3×5) a great Phase 3 choice?",
+                    "sampleAnswer": "It trains explosive triple extension (legs) seamlessly transferred through a rigid core into overhead arm power—mirroring the exact kinetic chain of jumping and spiking."
+                }
+            }
+        }
+    ],
+    "flashcards": [
+        {
+            "front": "How does the Push Press differ from the Strict Overhead Press?",
+            "back": "Push Press adds a shallow vertical dip-and-drive from the legs (~20%–35% heavier loads)."
+        },
+        {
+            "front": "How deep should the Push Press dip be?",
+            "back": "Shallow: roughly 2–6 inches—keep heels down and torso straight vertical."
+        },
+        {
+            "front": "What happens if your chest tips forward during the dip?",
+            "back": "The barbell launches forward out in front of the forehead, forcing lower-back arching."
+        },
+        {
+            "front": "Kinetic chain & lever class of the Barbell Push Press?",
+            "back": "CKC lower-body drive / OKC upper finish; 3rd Class Lever (2nd Class at ankle plantarflexion)."
+        },
+        {
+            "front": "Primary Lower-Body & Upper-Body Agonists?",
+            "back": "Lower: Quadriceps & Gluteus Maximus. Upper: Anterior/Lateral Deltoids & Triceps Brachii."
+        },
+        {
+            "front": "What cue fixes pressing early with the arms before leg drive finishes?",
+            "back": "'Legs launch, arms finish' (or 'jump the bar off your shoulders first')."
+        },
+        {
+            "front": "What lift do you accidentally create if you re-dip your knees at the catch?",
+            "back": "A Push Jerk."
+        },
+        {
+            "front": "Best regression for a client with front-shoulder pinching on a straight barbell?",
+            "back": "Landmine Push Press (angled path) or Neutral-Grip Dumbbell Push Press."
+        }
+    ]
+}

@@ -1,0 +1,445 @@
+{
+    "moduleId": "6.2_front_squat",
+    "course": "KP1: Kinesiology Practicum I",
+    "title": "Front Squat",
+    "subtitle": "Phase 2: Movement Variant — Bilateral Anterior-Loaded Knee-Dominant Pattern",
+    "videoUrl": "https://www.youtube-nocookie.com/embed/m4ytaCJZpl0",
+    "summarySheet": {
+        "primaryPattern": "Bilateral Anterior-Loaded Squat (Closed Kinetic Chain, 3rd Class Lever)",
+        "primaryAgonists": "Quadriceps femoris (Rectus femoris, Vastus lateralis, Vastus medialis, Vastus intermedius), Gluteus maximus",
+        "synergists": "Adductor magnus (posterior fibers), Soleus, Hamstring complex (dynamic co-contraction)",
+        "stabilizers": "Thoracic & lumbar erector spinae, Rhomboids, Middle/Lower trapezius, Anterior deltoid (rack shelf), Core cylinder (Transverse abdominis, Diaphragm, Obliques, Pelvic floor)",
+        "keyCues": [
+            "Elbows high: keep humerus nearly parallel to the floor so the bar stays locked on the anterior deltoid shelf",
+            "Tripod foot rooting (equal pressure across 1st MTP, 5th MTP, and calcaneus)",
+            "Establish 360-degree intra-abdominal pressure (IAP) and lift the sternum before descending",
+            "Drop straight down between the knees with an upright torso, keeping the bar centered over the midfoot"
+        ]
+    },
+    "posters": [
+        {
+            "phase": "1. Setup & Front Rack",
+            "img": "https://placehold.co/600x400/2a3b4c/ffffff?text=1.+Setup+%2F+Front+Rack",
+            "caption": "Bar resting firmly across the anterior deltoids (not jammed into the throat). Elbows elevated high, upper back rigid, neutral spine, 360-degree brace set."
+        },
+        {
+            "phase": "2. Bottom / Amortization",
+            "img": "https://placehold.co/600x400/2a3b4c/ffffff?text=2.+Bottom+%2F+Depth",
+            "caption": "Hip crease below top of patella with upright torso. Knees tracking forward over toes, heels firmly planted, elbows fighting upward to prevent bar roll."
+        },
+        {
+            "phase": "3. Dynamic Lockout",
+            "img": "https://placehold.co/600x400/2a3b4c/ffffff?text=3.+Terminal+Lockout",
+            "caption": "Full, simultaneous hip and knee extension. Bar remains stacked over midfoot; ribs stacked cleanly over pelvis without leaning back."
+        }
+    ],
+    "interactiveWidget": {
+        "type": "moment-arm-slider",
+        "title": "Knee vs. Hip Moment Arm Explorer",
+        "description": "Compare how anterior loading enforces an upright torso—lengthening the knee flexion moment arm (increasing quadriceps demand) while shortening the hip and lumbar moment arm compared to a back squat."
+    },
+    "concepts": [
+        {
+            "id": "c1",
+            "number": 1,
+            "title": "Purpose & Framework Placement",
+            "image": {
+                "src": "https://placehold.co/900x400/eff6ff/1e3a8a?text=Image+1.1%3A+The+Barbell+Front+Squat+(Anterior+Front-Rack+Variant)",
+                "alt": "Side-view illustration of a lifter performing a barbell front squat with the bar resting across the anterior deltoids, elbows high, torso upright, and hips below parallel.",
+                "caption": "Figure 1.1 — Shifting the barbell to the front shoulders forces a tall, upright torso and intense quadriceps demand."
+            },
+            "content": [
+                "The Barbell Front Squat is the knee-dominant variant of Phase 2. Unlike the Back Squat—where the barbell sits behind your neck on your upper back—the Front Squat positions the barbell directly in front of your throat on your anterior deltoids (front shoulders) in the 'front-rack' position.",
+                "Because the load sits in front of your center of mass, you are physically forced to keep your torso upright: if your chest drops forward even slightly, the barbell rolls straight down onto the floor. This makes the Front Squat a self-correcting teacher of upright posture, thoracic extension, core bracing, and quadriceps strength—while also building the exact front-rack receiving position used in Olympic weightlifting (like the Power Clean)."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "The Barbell Front Squat is classified as an anteriorly loaded knee-dominant squat pattern.",
+                        "answer": true,
+                        "feedback": "True. The barbell sits in front of the body across the anterior deltoids."
+                    },
+                    {
+                        "q": "During a Front Squat, leaning your torso far forward helps balance the barbell securely on your shoulders.",
+                        "answer": false,
+                        "feedback": "False. Leaning forward rolls the barbell off your front shoulders; the torso must stay upright."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "In a Front Squat, the barbell rests on the front shoulders in the ___-rack position.",
+                        "answer": "front",
+                        "altAnswers": [],
+                        "hint": "Opposite of back"
+                    },
+                    {
+                        "sentence": "Because the load pulls forward, the Front Squat forces a much more ___ torso than a low-bar back squat.",
+                        "answer": "upright",
+                        "altAnswers": [
+                            "vertical",
+                            "tall"
+                        ],
+                        "hint": "Standing tall"
+                    }
+                ],
+                "shortAnswer": {
+                    "q": "In 1–2 sentences, explain why the Front Squat is considered a 'self-correcting' exercise for upright torso posture.",
+                    "sampleAnswer": "Because the barbell sits in front of the body on the anterior deltoids, any forward chest collapse immediately causes the bar to roll off the shoulders."
+                }
+            }
+        },
+        {
+            "id": "c2",
+            "number": 2,
+            "title": "Technical Execution (The 5-Step Setup)",
+            "image": {
+                "src": "https://placehold.co/900x400/ecfdf5/065f46?text=Image+2.1%3A+The+5-Step+Front+Squat+Setup+(Shelf,+Elbows+High,+Walkout,+Depth,+Drive)",
+                "alt": "Five-panel illustration showing the barbell front squat from setting the anterior deltoid shelf and high elbows to two-step walkout, deep upright squat, and vertical drive.",
+                "caption": "Figure 2.1 — Your shoulders support the weight; your hands only guide and steady the barbell."
+            },
+            "content": [
+                "Comfortable front squatting comes from building a solid shoulder shelf first: (1) Set rack J-hooks slightly lower than upper-sternum height, grip slightly wider than shoulder-width, and slide your elbows directly underneath the bar so it rests across your anterior deltoids (not jammed into the throat)—using either a Clean Grip (fingertips gently under bar) or a Cross-Arm Grip if wrist/lat mobility is restricted. (2) Drive your elbows HIGH so your humerus (upper arms) are roughly parallel to the floor.",
+                "(3) Stand up to unrack and step straight back 2–3 crisp steps, setting your feet roughly shoulder-width apart with 15°–30° outward toe flare (tripod feet). (4) Take a controlled 360° diaphragmatic breath, pin your sternum up, and unlock hips and knees simultaneously—sitting straight down between the knees while actively fighting to keep your elbows high. (5) Push the floor away evenly through the midfoot, keeping knees tracking over 2nd and 3rd toes and chest vertical until full lockout."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "During a proper Front Squat, your wrists and hands should bear the majority of the barbell's weight.",
+                        "answer": false,
+                        "feedback": "False. Your anterior deltoids (shoulder shelf) support the weight; your hands only steady the bar."
+                    },
+                    {
+                        "q": "Driving your elbows high (upper arms roughly parallel to the floor) creates a deep muscular shelf that prevents the bar from rolling forward.",
+                        "answer": true,
+                        "feedback": "True. High elbows elevate the anterior deltoids into a secure platform."
+                    },
+                    {
+                        "q": "A Cross-Arm Grip is a valid alternative if a lifter lacks wrist mobility for the Clean Grip.",
+                        "answer": true,
+                        "feedback": "True. Both clean grip and cross-arm grip safely support the barbell on the front shoulders."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "To build a solid shoulder shelf in the Front Squat, keep your ___ pointing high.",
+                        "answer": "elbows",
+                        "altAnswers": [],
+                        "hint": "Upper arms parallel to floor"
+                    },
+                    {
+                        "sentence": "If tight wrists make the Clean Grip painful, switch immediately to a ___-Arm Grip or lifting straps.",
+                        "answer": "cross",
+                        "altAnswers": [
+                            "crossed"
+                        ],
+                        "hint": "Arms folded in front"
+                    }
+                ],
+                "ordering": {
+                    "prompt": "Put the 5 Front Squat execution steps in correct chronological order:",
+                    "steps": [
+                        "Slide elbows under the bar and wedge it across the anterior deltoids (clean or cross-arm grip).",
+                        "Drive elbows high (upper arms roughly parallel to the floor).",
+                        "Unrack and step straight back 2–3 steps; set tripod feet with 15°–30° toe flare.",
+                        "Brace 360° and sit straight down between your knees with elbows fighting upward.",
+                        "Drive straight up through the midfoot to tall lockout with ribs stacked over pelvis."
+                    ]
+                },
+                "shortAnswer": {
+                    "q": "What is the biggest difference between how your hands hold the bar in a Back Squat versus a Front Squat Clean Grip?",
+                    "sampleAnswer": "In a Back Squat, the hands actively grip and pull the bar down into the upper back. In a Front Squat Clean Grip, the shoulders carry the weight while the fingers lightly cradle and steady the bar."
+                }
+            }
+        },
+        {
+            "id": "c3",
+            "number": 3,
+            "title": "Functional Anatomy (The 4 Muscle Roles)",
+            "image": {
+                "src": "https://placehold.co/900x400/f3e8ff/581c87?text=Image+3.1%3A+Front+Squat+Anatomy+(Quads,+Glutes,+Upper+Back%2FThoracic+Extensors,+Core)",
+                "alt": "Anterior and posterior muscle diagram labeling the quadriceps, gluteus maximus, adductors, thoracic erectors/rhomboids, and core abdominals.",
+                "caption": "Figure 3.1 — Anterior loading puts extra isometric work on the upper back and anterior core while lighting up the quads."
+            },
+            "content": [
+                "The primary Agonists (prime movers) of the Front Squat are the Quadriceps Femoris (Rectus femoris, Vastus lateralis, Vastus medialis, Vastus intermedius) and the Gluteus Maximus. Assisting as Synergists are the Adductor Magnus (posterior fibers assisting hip extension at depth), Soleus & Gastrocnemius (stabilizing forward tibial translation), and the Hamstring Complex (dynamic co-contraction).",
+                "Where the Front Squat shines differently is in its Fixators (stabilizers). Because gravity pulls the bar downward and forward in front of the spine, the Thoracic & Lumbar Erector Spinae, Rhomboids, Middle/Lower Trapezius, Anterior Deltoid (rack shelf), and Core Cylinder (Transverse abdominis, Diaphragm, Obliques, Pelvic floor) must fire intensely isometrically to keep the chest tall and elbows high."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "The Front Squat places heavy isometric stabilization demand on the thoracic erector spinae, rhomboids, and middle/lower trapezius.",
+                        "answer": true,
+                        "feedback": "True. Anterior loading pulls the upper back into flexion, forcing the thoracic extensors to fight back."
+                    },
+                    {
+                        "q": "The quadriceps are completely inactive during a Barbell Front Squat.",
+                        "answer": false,
+                        "feedback": "False. The quadriceps are primary agonists and typically experience even greater relative demand than in a low-bar back squat."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "The primary prime mover extending the knees during a Front Squat is the ___.",
+                        "answer": "quadriceps",
+                        "altAnswers": [
+                            "quads"
+                        ],
+                        "hint": "Front of the thigh"
+                    },
+                    {
+                        "sentence": "Because the bar pulls the chest forward, the upper-back ___ extensors act as key fixators.",
+                        "answer": "thoracic",
+                        "altAnswers": [
+                            "spinal",
+                            "erector",
+                            "mid-back"
+                        ],
+                        "hint": "Upper/mid portion of the spine"
+                    }
+                ],
+                "matching": {
+                    "prompt": "Match each muscle group to its primary role in the Barbell Front Squat:",
+                    "pairs": [
+                        {
+                            "item": "Quadriceps Femoris (4 heads)",
+                            "match": "Agonist (High knee-extension demand)"
+                        },
+                        {
+                            "item": "Gluteus Maximus",
+                            "match": "Agonist (Hip extension)"
+                        },
+                        {
+                            "item": "Adductor Magnus & Soleus",
+                            "match": "Synergist (Depth drive & tibial stability)"
+                        },
+                        {
+                            "item": "Thoracic Erectors, Rhomboids & Core",
+                            "match": "Fixator (Prevents upper-back rounding)"
+                        }
+                    ]
+                },
+                "shortAnswer": {
+                    "q": "Why do lifters often feel their upper back tiring out before their legs during their first few weeks of Front Squats?",
+                    "sampleAnswer": "The anterior barbell constantly pulls the thoracic spine forward, demanding high isometric endurance from the thoracic erectors, rhomboids, and middle/lower traps to keep the elbows high."
+                }
+            }
+        },
+        {
+            "id": "c4",
+            "number": 4,
+            "title": "Biomechanical Foundations (Anterior Loading)",
+            "image": {
+                "src": "https://placehold.co/900x400/fffbeb/92400e?text=Image+4.1%3A+Front+Squat+(Short+Lumbar+Lever)+vs.+Low-Bar+Back+Squat+(Long+Lumbar+Lever)",
+                "alt": "Side-by-side line diagram comparing the vertical torso and short lumbar moment arm of the Front Squat with the leaned-forward torso and long lumbar moment arm of the Low-Bar Back Squat.",
+                "caption": "Figure 4.1 — The Front Squat trades lower-back shear stress for higher knee/quadriceps and ankle demand."
+            },
+            "content": [
+                "Operating in the Sagittal plane (with transverse/frontal hip stabilization) as a Closed Kinetic Chain (CKC) exercise and 3rd Class Lever across the knee, hip, and thoracic spine axes, the Front Squat dramatically shifts joint moment arms compared to a Low-Bar Back Squat. Keeping the torso vertical over the midfoot creates a much shorter moment arm at the lumbar spine (L4–S1)—meaning significantly less compressive shear stress on the lower back.",
+                "However, that vertical torso forces the knees further forward over the toes, lengthening the knee flexion moment arm (increasing quadriceps demand) and requiring greater ankle dorsiflexion mobility."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "Compared to a Low-Bar Back Squat, the Front Squat creates LESS shear stress on the lower back.",
+                        "answer": true,
+                        "feedback": "True. A more upright torso shortens the lumbar moment arm."
+                    },
+                    {
+                        "q": "The Front Squat requires less ankle dorsiflexion mobility than a Low-Bar Back Squat.",
+                        "answer": false,
+                        "feedback": "False. Staying upright forces the knees further forward over the toes, demanding greater ankle mobility."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "A more upright torso in the Front Squat shortens the moment arm at the ___ spine.",
+                        "answer": "lumbar",
+                        "altAnswers": [
+                            "lower"
+                        ],
+                        "hint": "Lower back region"
+                    },
+                    {
+                        "sentence": "Because the knees travel further forward, the Front Squat demands greater ankle ___ mobility.",
+                        "answer": "dorsiflexion",
+                        "altAnswers": [],
+                        "hint": "Shin angling forward over toes"
+                    }
+                ],
+                "shortAnswer": {
+                    "q": "In 1–2 sentences, explain why a Front Squat is often a great squat choice for a lifter who wants to train their legs hard while giving their lower back a break.",
+                    "sampleAnswer": "The upright torso shortens the horizontal moment arm at the lumbar spine, drastically lowering lower-back shear stress while still heavily loading the quadriceps and glutes."
+                }
+            }
+        },
+        {
+            "id": "c5",
+            "number": 5,
+            "title": "Common Missteps, Faults & Coaching Cues",
+            "image": {
+                "src": "https://placehold.co/900x400/fef2f2/991b1b?text=Image+5.1%3A+Common+Front+Squat+Errors+(Elbows+Dropping,+Heels+Rising,+Wrist+Pain)",
+                "alt": "Three-panel illustration showing elbows dropping toward the knees (upper-back rounding), heels lifting off the floor, and painful wrist hyperextension.",
+                "caption": "Figure 5.1 — Spot dropping elbows, heel rise, and jammed wrists early; fix each with one crisp cue."
+            },
+            "content": [
+                "1. Elbows Dropping / Thoracic Collapse: Caused by weak thoracic erectors, tight latissimus dorsi/triceps limiting the front-rack position, or excessive load. Cue: 'Elbows to the ceiling / proud chest' out of the bottom; add lat/tricep stretches or lifting straps looped around the bar.",
+                "2. Heels Rising / Pitching Onto Toes: Limited ankle dorsiflexion restricts the forward knee travel needed to stay upright. Fix: Elevate heels with small plates or Olympic weightlifting shoes; work on calf/soleus mobility.",
+                "3. Wrist Pain / Supporting Bar With Hands: Holding the bar in the palm with low elbows instead of resting it on the anterior deltoid shelf. Fix: Allow bar to roll onto 2–3 fingertips with elbows high, use lifting straps, or switch temporarily to a cross-arm grip."
+            ],
+            "formative": {
+                "matching": {
+                    "prompt": "Match each Front Squat fault to its primary coaching cue or fix:",
+                    "pairs": [
+                        {
+                            "item": "Elbows Dropping / Thoracic Collapse",
+                            "match": "Elbows to the ceiling + lat/tricep mobility"
+                        },
+                        {
+                            "item": "Heels Rising / Pitching Onto Toes",
+                            "match": "Elevate heels (plates/shoes) + soleus mobility"
+                        },
+                        {
+                            "item": "Wrist Pain (Clean Grip)",
+                            "match": "Cross-arm grip, lifting straps, or 2–3 fingertips"
+                        }
+                    ]
+                },
+                "shortAnswer": {
+                    "q": "A brand-new lifter says their wrists hurt badly in the Clean Grip during Front Squats. Name two immediate adjustments you can offer today.",
+                    "sampleAnswer": "Any two of: Cross-arm grip, lifting straps looped around the bar, resting the bar on fewer fingertips (2–3 fingers), or switching to a Goblet / DB Front-Rack Squat."
+                }
+            }
+        },
+        {
+            "id": "c6",
+            "number": 6,
+            "title": "Progressions & Regressions",
+            "image": {
+                "src": "https://placehold.co/900x400/ecfeff/155e75?text=Image+6.1%3A+Front+Squat+Ladder+(Goblet+%E2%86%92+Cross-Arm+%E2%86%92+Clean-Grip+%E2%86%92+Zombie)",
+                "alt": "Progression ladder moving from Goblet Squat and Cross-Arm Front Squat to Clean-Grip Barbell Front Squat and Zombie Squat.",
+                "caption": "Figure 6.1 — Use goblet, strap, or cross-arm holds to build upright squat skill before clean-grip mastery."
+            },
+            "content": [
+                "Regressions (Motor Pattern / Rehab): Goblet Squat, Zercher Squat, Heel-Elevated Dumbbell Front Squat, or Strap-Assisted / Cross-Arm Front Squat (eliminating extreme wrist extension while preserving the anterior shelf).",
+                "Baseline (Health & Foundation): Barbell Front Squat (Clean Grip or Cross-Arm Grip).",
+                "Progressions (Athletic Performance): Pause Front Squat (2-second dead stop at bottom), Zombie Squat (arms straight out forward with zero hands on bar—forcing 100% honest upright balance), or 1.5-Rep Front Squat."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "Looping lifting straps around the barbell lets lifters with tight wrists perform Front Squats safely without wrist pain.",
+                        "answer": true,
+                        "feedback": "True. Straps eliminate extreme wrist extension while preserving the exact front-rack shoulder shelf."
+                    },
+                    {
+                        "q": "A Zombie Squat (arms straight forward, no hands on bar) is an easier beginner regression than a Goblet Squat.",
+                        "answer": false,
+                        "feedback": "False. Zombie squats demand exceptional upright balance and core rigidity—they are an advanced drill."
+                    }
+                ],
+                "shortAnswer": {
+                    "q": "Which Front Squat regression would you choose for a tall athlete with tight wrists who still wants to load a barbell heavy?",
+                    "sampleAnswer": "A Cross-Arm Front Squat or a Strap-Assisted Barbell Front Squat—both allow heavy anterior loading without wrist pain."
+                }
+            }
+        },
+        {
+            "id": "c7",
+            "number": 7,
+            "title": "Derivatives & Related Exercises ('The Family Tree')",
+            "image": {
+                "src": "https://placehold.co/900x400/f1f5f9/0f172a?text=Image+7.1%3A+Anterior+Squat+Family+Tree+(Front+Squat,+Goblet,+DB+Front-Rack,+Thruster)",
+                "alt": "Comparison grid showing four anterior squat variations: Barbell Front Squat, Goblet Squat, Double DB Front-Rack Squat, and Barbell Thruster.",
+                "caption": "Figure 7.1 — Anteriorly loaded squats scale seamlessly from rehab goblets to explosive thrusters."
+            },
+            "content": [
+                "The Barbell Front Squat connects to an entire family of anteriorly loaded movements. The Goblet Squat is the gold-standard teaching tool for beginners. The Double Dumbbell Front-Rack Squat lets lifters use neutral wrists and equal left/right loading without needing a barbell rack.",
+                "When you add an explosive overhead press straight out of the top of a Front Squat, the movement becomes a Thruster—a demanding total-body conditioning lift. The front-rack shelf also serves directly as the receiving position for the Power Clean and Squat Clean."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "Combining a Front Squat directly into an explosive overhead press creates a Thruster.",
+                        "answer": true,
+                        "feedback": "True. Thrusters link anterior knee-dominant squatting directly to vertical pushing."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "Combining a Front Squat smoothly into an explosive overhead press creates a ___.",
+                        "answer": "thruster",
+                        "altAnswers": [],
+                        "hint": "Starts with 'th'"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "c8",
+            "number": 8,
+            "title": "Everyday, Tactical, Rehab & Performance Applications",
+            "image": {
+                "src": "https://placehold.co/900x400/eff6ff/1e3a8a?text=Image+8.1%3A+Anterior+Squat+in+Everyday,+Tactical,+Rehab+%26+Performance",
+                "alt": "Split panel showing a physical therapy client doing a heel-elevated goblet squat and an athlete performing a barbell front squat.",
+                "caption": "Figure 8.1 — Short lumbar moment arms protect healing backs while overloading quadriceps power."
+            },
+            "content": [
+                "Everyday Function: Picking up and carrying awkward, front-loaded objects (laundry baskets, heavy boxes, small children) safely against the chest without rounding the back.",
+                "Tactical Applications: Carrying heavy equipment, sandbags, or victims in front of the body while maintaining upright posture and core stability.",
+                "Rehabilitation Framing: Physical therapists choose Goblet Squats or Front Squats over Low-Bar Back Squats for patients managing mild lower-back pain—the upright torso drastically cuts lumbar shear stress while safely rebuilding quads, glutes, and core endurance.",
+                "Athletic Performance: Direct transfer to receiving positions in Olympic weightlifting (power clean/squat clean), vertical jump power, and quadriceps hypertrophy with reduced lumbar spine stress."
+            ],
+            "formative": {
+                "cloze": [
+                    {
+                        "sentence": "In low-back rehab, anterior squats are popular because they minimize lumbar ___ stress.",
+                        "answer": "shear",
+                        "altAnswers": [
+                            "compressive",
+                            "back"
+                        ],
+                        "hint": "Forward-pulling force on discs"
+                    }
+                ],
+                "shortAnswer": {
+                    "q": "A volleyball player with tight wrists and mild low-back stiffness needs to build jumping quad strength. Which derivative would you prescribe and why?",
+                    "sampleAnswer": "A Cross-Arm or Strap-Assisted Front Squat (or Heel-Elevated Goblet Squat)—it keeps the torso upright to protect the lower back while eliminating wrist pain and overloading the quadriceps."
+                }
+            }
+        }
+    ],
+    "flashcards": [
+        {
+            "front": "Where does the barbell sit during a Front Squat?",
+            "back": "Across the anterior deltoids (front shoulders) at the base of the throat—the front-rack position."
+        },
+        {
+            "front": "Which body part carries the weight: hands or shoulders?",
+            "back": "Anterior deltoids (shoulder shelf). Hands only lightly guide and steady the bar."
+        },
+        {
+            "front": "How does lumbar shear stress compare to a Low-Bar Back Squat?",
+            "back": "It decreases—the upright torso shortens the horizontal moment arm at the lumbar spine."
+        },
+        {
+            "front": "Primary Agonists & key upper-back Fixators?",
+            "back": "Agonists: Quadriceps (4 heads) & Gluteus Maximus. Fixators: Thoracic erectors, Rhomboids, Mid/Lower traps & Core cylinder."
+        },
+        {
+            "front": "What happens immediately if your elbows drop toward your knees?",
+            "back": "The upper back rounds and the barbell rolls forward off the anterior deltoid shelf."
+        },
+        {
+            "front": "Best immediate fixes for painful wrist bending in the Clean Grip?",
+            "back": "Cross-arm grip, lifting straps looped around the bar, 2–3 fingertips, or Goblet/DB front-rack."
+        },
+        {
+            "front": "What mobility limitation often causes heels to lift in a Front Squat?",
+            "back": "Limited ankle dorsiflexion mobility. Fix: small heel wedges/weightlifting shoes + soleus mobility."
+        },
+        {
+            "front": "How does a Front Squat prepare athletes for Phase 3 Olympic lifts?",
+            "back": "Builds the upright posture, thoracic mobility, and front-rack shelf needed to catch a Power Clean."
+        }
+    ]
+}

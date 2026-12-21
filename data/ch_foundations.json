@@ -1,0 +1,507 @@
+{
+    "moduleId": "kp1-week1",
+    "course": "KP1: Foundations of Resistance Training & Movement Coaching",
+    "title": "Week 1: Foundations, Weight-Room Safety & Bracing",
+    "subtitle": "Pre-Class Online Learning Module (Mini-Textbook)",
+    "concepts": [
+        {
+            "id": "c1",
+            "number": 1,
+            "title": "The 6 Foundational Movement Patterns",
+            "image": {
+                "src": "https://placehold.co/900x400/eef2ff/1e3a8a?text=Image+1.1%3A+The+6+Foundational+Movement+Patterns+(Squat,+Hinge,+H-Push,+H-Pull,+V-Push,+V-Pull)",
+                "alt": "Grid diagram showing the six foundational human movement patterns: Squat, Hip Hinge, Horizontal Push, Horizontal Pull, Vertical Push, and Vertical Pull.",
+                "caption": "Figure 1.1 — Every free-weight lift in KP1 maps to one of six primary human movement patterns."
+            },
+            "content": [
+                "Rather than memorizing hundreds of isolated gym exercises, kinesiology organizes human strength around six foundational movement patterns: Squat (knee-dominant), Hip Hinge, Horizontal Push, Horizontal Pull, Vertical Push, and Vertical Pull. Mastering these six patterns ensures that your training balances the front of the body (anterior chain) with the back of the body (posterior chain), reducing joint wear and maximizing functional strength.",
+                "In a Squat pattern (such as the Back Squat and Front Squat), the hips and knees flex deeply together to lower the body straight down. In a Hip Hinge (such as the Deadlift and Romanian Deadlift), the hips push far backward while the knees maintain only a soft, relatively fixed bend—shifting the workload to the hamstrings and glutes. Upper-body patterns are classified by the direction the load moves relative to your torso: Horizontal Push/Pull move straight in front of your chest (Bench Press, Bent-Over Row), while Vertical Push/Pull move overhead or up toward your shoulders (Overhead Press, Upright Row).",
+                "In KP1, we pair these patterns using a 5x5-style strength structure. By alternating pushing and pulling with squatting and hinging across the week, athletes develop durable, well-rounded strength before ever progressing to Phase 3 explosive lifts like the Jump Shrug and Push Press."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "The Conventional Deadlift and Romanian Deadlift (RDL) are classified as knee-dominant squat patterns.",
+                        "answer": false,
+                        "feedback": "False. Both lifts are Hip Hinge patterns where the hips push backward and the posterior chain (glutes/hamstrings) does the primary work."
+                    },
+                    {
+                        "q": "Horizontal pushing and pulling move resistance straight in front of your torso relative to an upright spine.",
+                        "answer": true,
+                        "feedback": "True. Examples include the Bench Press (horizontal push) and Bent-Over Row (horizontal pull)."
+                    },
+                    {
+                        "q": "Pairing pushing, pulling, squatting, and hinging patterns helps balance the anterior and posterior chains.",
+                        "answer": true,
+                        "feedback": "True. Balanced pattern selection prevents muscular imbalances and reduces overuse injury risk."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "The Back Squat and Front Squat are examples of the ___ movement pattern.",
+                        "answer": "squat",
+                        "altAnswers": [
+                            "knee-dominant",
+                            "knee dominant",
+                            "squat pattern"
+                        ],
+                        "hint": "Starts with 's' or 'k'"
+                    },
+                    {
+                        "sentence": "In a hip hinge, the hips push far backward to load the glutes and ___.",
+                        "answer": "hamstrings",
+                        "altAnswers": [
+                            "posterior chain"
+                        ],
+                        "hint": "Muscles on the back of the thigh"
+                    },
+                    {
+                        "sentence": "The Overhead Press is classified as a ___ push pattern.",
+                        "answer": "vertical",
+                        "altAnswers": [],
+                        "hint": "Opposite of horizontal"
+                    }
+                ],
+                "matching": {
+                    "prompt": "Match each KP1 lift to its foundational movement pattern:",
+                    "pairs": [
+                        {
+                            "item": "Back Squat",
+                            "match": "Knee-Dominant (Squat)"
+                        },
+                        {
+                            "item": "Deadlift",
+                            "match": "Hip Hinge"
+                        },
+                        {
+                            "item": "Bench Press",
+                            "match": "Horizontal Push"
+                        },
+                        {
+                            "item": "Bent-Over Row",
+                            "match": "Horizontal Pull"
+                        },
+                        {
+                            "item": "Overhead Press",
+                            "match": "Vertical Push"
+                        },
+                        {
+                            "item": "Upright Row",
+                            "match": "Vertical Pull"
+                        }
+                    ]
+                },
+                "shortAnswer": {
+                    "q": "In 1–2 sentences, explain the main difference in hip and knee movement between a Squat pattern and a Hip Hinge pattern.",
+                    "sampleAnswer": "In a squat, both the hips and knees flex deeply together to lower the body straight down. In a hip hinge, the hips travel far backward while the knees stay only slightly bent, placing greater stretch and load on the posterior chain."
+                }
+            }
+        },
+        {
+            "id": "c2",
+            "number": 2,
+            "title": "Weight-Room Safety, Equipment & Spotting",
+            "image": {
+                "src": "https://placehold.co/900x400/fef2f2/991b1b?text=Image+2.1%3A+Squat+Rack+Safety+Setup+(J-Cups,+Spotter+Arms,+Spring+Collars,+Clear+Zone)",
+                "alt": "Annotated squat rack diagram highlighting J-cup height, safety spotter arms, spring collars on barbell sleeves, and a 3-foot clear floor zone.",
+                "caption": "Figure 2.1 — Always verify J-cups, safety spotter arms, collars, and clear floor space before touching a loaded bar."
+            },
+            "content": [
+                "In KP1, our golden rule is Technique Before Load. Nearly all preventable weight-room injuries stem from rushed setups, cluttered floors, or improperly configured equipment—not from the exercises themselves. Before every set, scan for a 3-foot clear zone around your rack or platform so no loose plates, water bottles, or backpacks become tripping hazards.",
+                "Next, verify your rack hardware. Set the J-cups at mid-chest/collarbone height for squats (so you never have to tiptoe to unrack) and just below full arm extension for the bench press. Set the safety spotter arms or pins 1–2 inches below the lowest point of your bar path. When unracking a squat, always walk backward out of the rack so that when you are fatigued at the end of a set, you simply walk forward directly into the J-cups where you can see them.",
+                "Finally, always load and unload weight plates evenly side-to-side (never stack two 45-lb plates on one side of an empty bar, or the bar will tip violently off the rack) and secure both ends with spring collars whenever plates are on the bar. If a lifter fails a rep inside a rack with pins properly set, let the bar rest onto the pins rather than attempting a reckless mid-air catch."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "When unracking a loaded barbell for a Back Squat, you should walk forward out of the rack and step backward to re-rack it.",
+                        "answer": false,
+                        "feedback": "False. Always walk backward to unrack so you can walk forward to re-rack safely when fatigued."
+                    },
+                    {
+                        "q": "Safety spotter arms should be set roughly 1–2 inches below the lowest point of your bar path.",
+                        "answer": true,
+                        "feedback": "True. This allows full range of motion while catching the bar immediately if you fail a rep."
+                    },
+                    {
+                        "q": "You should leave at least a 3-foot clear zone around your lifting platform free of bags, bottles, and loose plates.",
+                        "answer": true,
+                        "feedback": "True. Clear floor space prevents tripping and allows safe movement around the bar."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "Always load and unload weight plates ___ on both sides of the barbell to prevent it from flipping off the rack.",
+                        "answer": "evenly",
+                        "altAnswers": [
+                            "equally",
+                            "symmetrically"
+                        ],
+                        "hint": "Balanced on left and right"
+                    },
+                    {
+                        "sentence": "Secure plates on both sleeves of a loaded barbell using spring ___.",
+                        "answer": "collars",
+                        "altAnswers": [
+                            "clips"
+                        ],
+                        "hint": "Clips that lock plates in place"
+                    },
+                    {
+                        "sentence": "For a back squat, set the J-cups roughly at ___ height so you never have to tiptoe to unrack.",
+                        "answer": "mid-chest",
+                        "altAnswers": [
+                            "collarbone",
+                            "chest",
+                            "mid chest"
+                        ],
+                        "hint": "Just below the shoulders"
+                    }
+                ],
+                "ordering": {
+                    "prompt": "Put these pre-lift safety steps in the logical order you should perform them:",
+                    "steps": [
+                        "Clear a 3-foot zone around the rack of bags, bottles, and loose plates.",
+                        "Adjust J-cups and set safety spotter arms 1–2 inches below bottom ROM.",
+                        "Load plates evenly side-to-side on the barbell.",
+                        "Attach spring collars securely to both sleeves.",
+                        "Perform your set, walking backward out of the rack (for squats)."
+                    ]
+                },
+                "shortAnswer": {
+                    "q": "What should happen if a lifter fails a heavy squat inside a power rack where the safety pins are already set properly?",
+                    "sampleAnswer": "The lifter should smoothly lower the barbell onto the set safety pins/arms rather than attempting to fight out of position or having a spotter make a reckless catch."
+                }
+            }
+        },
+        {
+            "id": "c3",
+            "number": 3,
+            "title": "Anatomical Planes & The 4 Muscle Roles",
+            "image": {
+                "src": "https://placehold.co/900x400/ecfdf5/065f46?text=Image+3.1%3A+The+Three+Anatomical+Planes+(Sagittal,+Frontal,+Transverse)",
+                "alt": "Diagram of a human body intersected by three colored planes: Sagittal (left/right), Frontal (front/back), and Transverse (top/bottom).",
+                "caption": "Figure 3.1 — Most KP1 compound lifts move primarily in the sagittal plane (forward/backward)."
+            },
+            "content": [
+                "To coach movement accurately, kinesiology uses three imaginary planes dividing the body. The Sagittal Plane divides you into left and right halves and governs forward-and-backward motion—making it the primary plane for Squats, Deadlifts, Presses, and Rows. The Frontal Plane divides you into front and back halves and governs side-to-side motion (such as lateral raises or upright row shoulder abduction). The Transverse Plane divides you into top and bottom halves and governs rotational movements (such as torso twists).",
+                "Within those planes, muscles cooperate by taking on four distinct roles during every repetition. The Agonist (prime mover) generates the primary force driving the movement—for example, the quadriceps extending the knees as you stand up from a squat. The Synergist acts as a helper assisting the prime mover, such as the triceps extending the elbow to help the chest finish a bench press.",
+                "The Fixator (stabilizer) contracts without changing length (isometrically) to keep a joint or the spine steady while other body parts move—like your core and erector spinae holding a flat back during a Bent-Over Row. Finally, the Antagonist sits on the opposite side of the joint, relaxing or lengthening to control and oppose the movement (like the hamstrings and biceps opposing knee and elbow extension)."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "The sagittal plane divides the body into left and right halves and is the primary plane for squats and deadlifts.",
+                        "answer": true,
+                        "feedback": "True. Forward/backward flexion and extension motions occur in the sagittal plane."
+                    },
+                    {
+                        "q": "A fixator muscle is the primary prime mover creating the largest joint motion in a lift.",
+                        "answer": false,
+                        "feedback": "False. The agonist is the prime mover; a fixator stabilizes a joint or spine isometrically."
+                    },
+                    {
+                        "q": "An antagonist muscle sits on the opposite side of the joint from the agonist to control or oppose the motion.",
+                        "answer": true,
+                        "feedback": "True. For example, the biceps act as the antagonist to the triceps during elbow extension."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "Side-to-side movements like a dumbbell lateral raise occur in the ___ plane.",
+                        "answer": "frontal",
+                        "altAnswers": [
+                            "coronal"
+                        ],
+                        "hint": "Divides front and back halves"
+                    },
+                    {
+                        "sentence": "The ___ is the helper muscle that assists the prime mover during a compound lift.",
+                        "answer": "synergist",
+                        "altAnswers": [],
+                        "hint": "Starts with 's'"
+                    },
+                    {
+                        "sentence": "During a bent-over row, the core and erector spinae act as ___ to hold the spine steady.",
+                        "answer": "fixators",
+                        "altAnswers": [
+                            "stabilizers",
+                            "fixator",
+                            "stabilizer"
+                        ],
+                        "hint": "Holds a joint or spine still"
+                    }
+                ],
+                "matching": {
+                    "prompt": "Match each muscle role to its job during a lift:",
+                    "pairs": [
+                        {
+                            "item": "Agonist",
+                            "match": "Prime mover driving the main joint action"
+                        },
+                        {
+                            "item": "Synergist",
+                            "match": "Helper muscle assisting the prime mover"
+                        },
+                        {
+                            "item": "Fixator",
+                            "match": "Stabilizer holding a joint/spine steady"
+                        },
+                        {
+                            "item": "Antagonist",
+                            "match": "Opposer controlling or slowing the opposite side"
+                        }
+                    ]
+                },
+                "shortAnswer": {
+                    "q": "Name one KP1 lift and identify one agonist (prime mover) and one fixator (stabilizer) used during it.",
+                    "sampleAnswer": "Example (Bent-Over Row): Agonist = Latissimus Dorsi / Rhomboids; Fixator = Erector Spinae / Core holding the ~45° torso steady."
+                }
+            }
+        },
+        {
+            "id": "c4",
+            "number": 4,
+            "title": "Neutral Spine & 360° Bracing (IAP)",
+            "image": {
+                "src": "https://placehold.co/900x400/fffbeb/92400e?text=Image+4.1%3A+Chest+Breathing+(Weak)+vs.+360+Degree+Soda-Can+Bracing+(Strong+IAP)",
+                "alt": "Side-by-side torso comparison showing shoulders shrugging up (weak chest breath) versus 360-degree outward waist expansion (strong intra-abdominal pressure).",
+                "caption": "Figure 4.1 — Stacking the ribs over the pelvis and expanding 360° creates rigid intra-abdominal pressure (IAP)."
+            },
+            "content": [
+                "Your spine is strongest and most resilient in its neutral position—maintaining its gentle natural curves rather than rounding forward like a cat (excessive flexion) or over-arching backward like a banana (excessive extension). Under barbell load, protecting a neutral spine requires turning your midsection into a pressurized cylinder.",
+                "This cylinder is created through 360° bracing, which builds intra-abdominal pressure (IAP). Imagine an unopened aluminum soda can: you can stand on it without crushing it because internal pressure presses evenly outward against its walls. To build IAP before a rep, gently stack your ribs down over your pelvis, then take a deep breath outward into your belly, sides, and lower back—never shrugging your shoulders toward your ears.",
+                "Once your waist expands 360°, gently stiffen your abdominal wall as if preparing for a light poke to the stomach. Maintain that rigid brace through the entire repetition (especially at the bottom of a squat or the pull of a deadlift) before resetting your breath at the top."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "Shrugging your shoulders up toward your ears while sucking your stomach in creates the strongest core brace.",
+                        "answer": false,
+                        "feedback": "False. That is shallow chest breathing; true bracing expands outward 360° into the belly, sides, and lower back."
+                    },
+                    {
+                        "q": "A neutral spine preserves the spine's gentle natural curves rather than forcing it completely flat or over-arched.",
+                        "answer": true,
+                        "feedback": "True. Neutral alignment distributes load evenly across the discs and vertebrae."
+                    },
+                    {
+                        "q": "Stacking your ribs down over your pelvis aligns the diaphragm over the pelvic floor to maximize IAP.",
+                        "answer": true,
+                        "feedback": "True. Proper rib-to-pelvis stacking closes the cylinder so pressure builds efficiently."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "Creating pressurized rigidity inside the torso is called ___ pressure (IAP).",
+                        "answer": "intra-abdominal",
+                        "altAnswers": [
+                            "intra abdominal",
+                            "intraabdominal"
+                        ],
+                        "hint": "Pressure inside the abdomen"
+                    },
+                    {
+                        "sentence": "Think of a properly braced torso like an unopened ___ can supporting weight from above.",
+                        "answer": "soda",
+                        "altAnswers": [
+                            "pop",
+                            "aluminum"
+                        ],
+                        "hint": "Fizzy drink container"
+                    },
+                    {
+                        "sentence": "During a 360° breath, air should expand outward into your belly, ___, and lower back.",
+                        "answer": "sides",
+                        "altAnswers": [
+                            "obliques",
+                            "ribs",
+                            "waist"
+                        ],
+                        "hint": "Left and right edges of your waist"
+                    }
+                ],
+                "shortAnswer": {
+                    "q": "Why do coaches tell lifters to pull their 'ribs down over their pelvis' before taking a bracing breath?",
+                    "sampleAnswer": "It prevents the lower back from over-arching and aligns the diaphragm directly above the pelvic floor, allowing maximum 360° intra-abdominal pressure to protect the spine."
+                }
+            }
+        },
+        {
+            "id": "c5",
+            "number": 5,
+            "title": "The Bodyweight Hip Hinge (3-Point Dowel Rod)",
+            "image": {
+                "src": "https://placehold.co/900x400/f3e8ff/581c87?text=Image+5.1%3A+3-Point+Dowel+Rod+Hip+Hinge+(Head,+Upper+Back,+Tailbone)",
+                "alt": "Side-view diagram of a lifter holding a dowel rod vertically along their spine with three green dots marking contact at the back of the head, upper back, and tailbone.",
+                "caption": "Figure 5.1 — Maintaining all three dowel-rod contact points proves the hinge is coming from the hips, not the lower back."
+            },
+            "content": [
+                "The hip hinge is the gateway skill for Week 2 (Deadlift), Week 5 (Bent-Over Row), Week 9 (RDL), and Week 11 (Jump Shrug). The most common beginner error is mistaking spinal rounding for hip bending—reaching downward toward the floor by flexing the lumbar spine instead of pushing the hips backward.",
+                "To teach and verify a true neutral hip hinge without load, KP1 uses the 3-Point Dowel Rod Drill. Hold a PVC pipe or wooden dowel vertically along your spine with one hand behind your neck and the other in the small of your lower back. Three points must stay glued to the rod throughout the entire rep: (1) the back of your head, (2) your upper back between the shoulder blades, and (3) your tailbone (sacrum).",
+                "With a soft (~15°) bend in your knees and your eyes focused roughly 6 feet ahead on the floor, push your hips straight backward as if closing a car door behind you. Stop lowering the instant your tailbone begins to peel away from the dowel rod—that exact point marks your safe, active hip-hinge range of motion."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "If your tailbone loses contact with the dowel rod during a hinge, your lower back is rounding.",
+                        "answer": true,
+                        "feedback": "True. Losing sacrum contact indicates lumbar flexion ('butt wink' / rounding)."
+                    },
+                    {
+                        "q": "Looking straight up at the ceiling during a hip hinge keeps your neck aligned with your spine.",
+                        "answer": false,
+                        "feedback": "False. Looking straight up extends the neck and peels the back of your head/upper back away from neutral alignment."
+                    },
+                    {
+                        "q": "You should keep pushing downward until you touch your toes, even if your lower back rounds.",
+                        "answer": false,
+                        "feedback": "False. Stop lowering the instant your hips stop moving backward or your neutral spine breaks."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "The three dowel-rod contact points are the back of the head, the upper back, and the ___.",
+                        "answer": "tailbone",
+                        "altAnswers": [
+                            "sacrum",
+                            "glutes",
+                            "hips"
+                        ],
+                        "hint": "Base of the spine"
+                    },
+                    {
+                        "sentence": "A classic coaching cue to push the hips straight back is: '___ a car door behind you with your hips.'",
+                        "answer": "close",
+                        "altAnswers": [
+                            "shut"
+                        ],
+                        "hint": "Push it shut"
+                    },
+                    {
+                        "sentence": "During a hip hinge, keep your gaze roughly ___ feet ahead of you on the floor to keep the neck neutral.",
+                        "answer": "6",
+                        "altAnswers": [
+                            "six",
+                            "5",
+                            "4"
+                        ],
+                        "hint": "A single-digit number between 5 and 7"
+                    }
+                ],
+                "shortAnswer": {
+                    "q": "While observing a partner from the side during the dowel-rod hip hinge, what tells you their exact stopping point at the bottom?",
+                    "sampleAnswer": "They should stop lowering the exact moment their hips stop moving backward or the tailbone/sacrum begins to lose contact with the dowel rod."
+                }
+            }
+        },
+        {
+            "id": "c6",
+            "number": 6,
+            "title": "The Tripod Foot & Active Stance",
+            "image": {
+                "src": "https://placehold.co/900x400/ecfeff/155e75?text=Image+6.1%3A+The+Tripod+Foot+(Big+Toe,+Pinky+Toe,+Center+of+Heel)",
+                "alt": "Bottom-view diagram of a human foot showing three glowing pressure points forming a stable triangle: base of the big toe, base of the pinky toe, and center of the heel.",
+                "caption": "Figure 6.1 — Equal pressure across all three tripod points keeps barbell weight centered safely over the midfoot."
+            },
+            "content": [
+                "Stability during every standing lift in KP1—Deadlift, Squat, Overhead Press, Row, Jump Shrug, and Push Press—starts at your connection to the floor. If weight drifts onto your toes, your heels lift and the barbell pitches forward; if weight rocks onto your heels, your toes lift and balance falters.",
+                "To anchor yourself solidly, coaches teach the Tripod Foot. Imagine three balanced corners underneath each foot: (1) the base of the big toe, (2) the base of the pinky toe, and (3) the center of the heel. Together, these three points form a stable triangle centered directly under your midfoot.",
+                "Before every standing set, take a moment to gently rock forward (feeling your toes), rock backward (feeling your heels), and then settle straight into the center with equal pressure across all three tripod corners—gripping the floor subtly while keeping your natural arch alive. Combined with a braced 360° core and neutral spine, the tripod foot completes the foundation for Week 2."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "During a heavy squat or deadlift, you should shift 100% of your weight onto the fronts of your toes.",
+                        "answer": false,
+                        "feedback": "False. Weight should stay centered over the midfoot with equal pressure across all three tripod points."
+                    },
+                    {
+                        "q": "The three corners of the tripod foot are the big toe base, the pinky toe base, and the center of the heel.",
+                        "answer": true,
+                        "feedback": "True. Those three points create a stable triangular base on the floor."
+                    },
+                    {
+                        "q": "Maintaining a tripod foot helps keep the barbell path balanced vertically over the midfoot.",
+                        "answer": true,
+                        "feedback": "True. Ground-up stability prevents forward/backward bar drift."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "The tripod foot distributes weight equally across the big toe base, the ___ base, and the center of the heel.",
+                        "answer": "pinky toe",
+                        "altAnswers": [
+                            "little toe",
+                            "pinky"
+                        ],
+                        "hint": "Outer toe"
+                    },
+                    {
+                        "sentence": "Balanced tripod pressure keeps your center of mass centered directly over your ___.",
+                        "answer": "midfoot",
+                        "altAnswers": [
+                            "mid-foot",
+                            "arch"
+                        ],
+                        "hint": "Middle of the foot"
+                    },
+                    {
+                        "sentence": "In KP1, our core safety philosophy is always ___ Before Load.",
+                        "answer": "technique",
+                        "altAnswers": [
+                            "form"
+                        ],
+                        "hint": "How well you move comes before weight"
+                    }
+                ],
+                "shortAnswer": {
+                    "q": "Describe what typically happens to a lifter's heels and bar path if their weight shifts too far forward onto their toes during a squat.",
+                    "sampleAnswer": "Their heels lift off the floor and the barbell pitches forward away from the midfoot, reducing stability and increasing forward torso lean."
+                }
+            }
+        }
+    ],
+    "flashcards": [
+        {
+            "front": "What are the 6 foundational movement patterns in KP1?",
+            "back": "Squat (knee-dominant), Hip Hinge, Horizontal Push, Horizontal Pull, Vertical Push, and Vertical Pull."
+        },
+        {
+            "front": "Which direction do you walk when unracking and re-racking a Back Squat?",
+            "back": "Walk BACKWARD to unrack; walk FORWARD straight into the J-cups to re-rack safely when fatigued."
+        },
+        {
+            "front": "Where should safety spotter arms/pins be set inside a squat rack?",
+            "back": "1–2 inches BELOW the lowest point of your squat or bench press bar path."
+        },
+        {
+            "front": "Which anatomical plane governs Squats, Deadlifts, Presses, and Rows?",
+            "back": "The Sagittal Plane (dividing left/right halves; forward & backward motion)."
+        },
+        {
+            "front": "Difference between an Agonist and a Fixator?",
+            "back": "Agonist = prime mover doing the main action. Fixator = stabilizer holding a joint or spine steady isometrically."
+        },
+        {
+            "front": "What is Intra-Abdominal Pressure (IAP)?",
+            "back": "360° internal pressure built by stacking ribs over pelvis and breathing outward into belly, sides, and lower back ('soda can')."
+        },
+        {
+            "front": "What are the 3 contact points of the Dowel-Rod Hip Hinge?",
+            "back": "(1) Back of the head, (2) Upper back (between shoulder blades), and (3) Tailbone (sacrum)."
+        },
+        {
+            "front": "When do you stop lowering during a bodyweight Hip Hinge?",
+            "back": "The exact instant your hips stop moving backward or your tailbone/lower back begins to peel away from neutral."
+        },
+        {
+            "front": "What are the 3 corners of the Tripod Foot?",
+            "back": "(1) Base of the big toe, (2) Base of the pinky toe, and (3) Center of the heel—centered over midfoot."
+        },
+        {
+            "front": "What is KP1's core weight-room safety philosophy?",
+            "back": "Technique Before Load—master safe alignment, bracing, and control before adding external weight."
+        }
+    ]
+}

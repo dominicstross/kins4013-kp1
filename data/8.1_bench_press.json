@@ -1,0 +1,455 @@
+{
+    "moduleId": "8.1_bench_press",
+    "course": "KP1: Kinesiology Practicum I",
+    "title": "Bench Press",
+    "subtitle": "Phase 1: Core Lift — Bilateral Horizontal Push Pattern",
+    "videoUrl": "https://www.youtube-nocookie.com/embed/rT7DgCr-3pg",
+    "summarySheet": {
+        "primaryPattern": "Bilateral Horizontal Press (Open Kinetic Chain, 3rd Class Lever)",
+        "primaryAgonists": "Pectoralis major (sternal and clavicular heads), Anterior deltoid, Triceps brachii (lateral, medial, and long heads)",
+        "synergists": "Biceps brachii (short head, dynamic shoulder stabilizer), Serratus anterior, Coracobrachialis",
+        "stabilizers": "Rotator cuff (Supraspinatus, Infraspinatus, Teres minor, Subscapularis), Latissimus dorsi, Rhomboids, Middle/Lower trapezius, Core & hip musculature (leg drive)",
+        "keyCues": [
+            "5-point body contact (head, upper back, glutes on bench; both feet firmly planted on floor)",
+            "Scapular retraction and depression ('pinch and tuck' shoulder blades into back pockets)",
+            "Maintain 45°–75° glenohumeral abduction ('arrow shape') to protect the shoulder capsule",
+            "Controlled J-curve bar path: lower to lower sternum/xiphoid, press up and slightly back over shoulders"
+        ]
+    },
+    "posters": [
+        {
+            "phase": "1. Setup & Unrack",
+            "img": "https://placehold.co/600x400/2a3b4c/ffffff?text=1.+Setup+%2F+Arch",
+            "caption": "5-point contact established, scapulae retracted and depressed into the bench, wrists stacked straight over elbows directly above the shoulder joints."
+        },
+        {
+            "phase": "2. Bottom / Touch",
+            "img": "https://placehold.co/600x400/2a3b4c/ffffff?text=2.+Bottom+%2F+Touch",
+            "caption": "Bar makes light, controlled contact with the lower sternum/xiphoid region. Forearms vertical in both sagittal and frontal planes; elbows tucked ~45–75° from torso."
+        },
+        {
+            "phase": "3. Dynamic Lockout",
+            "img": "https://placehold.co/600x400/2a3b4c/ffffff?text=3.+Terminal+Lockout",
+            "caption": "Elbows fully extended with bar finishing directly over the glenohumeral joints. Shoulder blades remain pinned back and down without protracting off the bench."
+        }
+    ],
+    "interactiveWidget": {
+        "type": "moment-arm-slider",
+        "title": "Bar Path & Glenohumeral Torque Explorer",
+        "description": "Adjust the horizontal offset from the shoulder joint axis to observe how flaring the elbows or pressing too far toward the abdomen alters external shoulder flexion torque."
+    },
+    "concepts": [
+        {
+            "id": "c1",
+            "number": 1,
+            "title": "Purpose & Framework Placement",
+            "image": {
+                "src": "https://placehold.co/900x400/eff6ff/1e3a8a?text=Image+1.1%3A+The+Barbell+Bench+Press+(Horizontal+Push+Core+Lift)",
+                "alt": "Side-view illustration of a lifter performing a barbell bench press lying flat on a bench with eyes under the bar, feet planted flat, and shoulder blades pinched back.",
+                "caption": "Figure 1.1 — The Barbell Bench Press is KP1's primary bilateral horizontal pushing strength builder."
+            },
+            "content": [
+                "The Barbell Bench Press is the flagship horizontal push lift of Phase 1 (Core 4 Lifts). Performed lying supine (face-up) on a flat bench, it allows lifters to safely load the pectoralis major, anterior deltoids, and triceps brachii with substantial weight—building upper-body pushing strength, hypertrophy, and joint stability.",
+                "Unlike a free-standing push-up where the core must suspend the entire body off the floor, the bench supports your spine externally. This external support lets you focus maximum force production through the chest, shoulders, and arms while learning how to lock your shoulder blades down into a safe, stable pressing platform."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "The Barbell Bench Press is classified as a bilateral horizontal push movement pattern.",
+                        "answer": true,
+                        "feedback": "True. You push resistance straight out in front of your torso relative to an upright spine."
+                    },
+                    {
+                        "q": "Because you lie on a bench, your shoulder blades should slide freely forward and flat against the pad on every rep.",
+                        "answer": false,
+                        "feedback": "False. Pinning your shoulder blades back and down (retraction and depression) protects the shoulder joint."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "The bench press is performed lying face-up, also known as the ___ position.",
+                        "answer": "supine",
+                        "altAnswers": [],
+                        "hint": "Opposite of prone"
+                    },
+                    {
+                        "sentence": "In KP1, the bench press trains the ___ push movement pattern.",
+                        "answer": "horizontal",
+                        "altAnswers": [],
+                        "hint": "Straight out in front of the chest"
+                    }
+                ],
+                "shortAnswer": {
+                    "q": "In 1–2 sentences, explain the biggest stability difference between a Barbell Bench Press and a bodyweight Push-Up.",
+                    "sampleAnswer": "In a bench press, the bench externally stabilizes the torso and limits scapular movement, allowing heavier loading; in a push-up, the core must stabilize the spine and the shoulder blades move freely around the ribcage."
+                }
+            }
+        },
+        {
+            "id": "c2",
+            "number": 2,
+            "title": "Technical Execution (The 5-Step Setup)",
+            "image": {
+                "src": "https://placehold.co/900x400/ecfdf5/065f46?text=Image+2.1%3A+The+5-Step+Bench+Press+Setup+(Eyes,+Scapulae,+Grip,+Touch,+Lockout)",
+                "alt": "Five-panel illustration showing the barbell bench press sequence from eyes under the bar and retracted shoulder blades to lower-chest touch and J-curve lockout.",
+                "caption": "Figure 2.1 — Eyes under the bar, 5-point contact, pinched shoulder blades, and vertical forearms set up every safe rep."
+            },
+            "content": [
+                "A safe, strong bench press is built from the ground up: (1) Lie supine with eyes positioned directly underneath the racked barbell (to avoid clipping the J-hooks on ascent) and establish 5-point body contact (head, upper back, glutes on bench; both feet firmly planted under or slightly behind the knees for continuous isometric leg drive). (2) Pinch your shoulder blades back and down (retraction and depression — 'back pockets') to create a stable thoracic arch and shelf.",
+                "(3) Grip slightly wider than shoulder-width with wrists stacked/neutral (bar seated over the heel of the palm, knuckles pointing to the ceiling) and thumbs wrapped securely. (4) Inhale into a 360° brace, 'pull' the bar off the rack with lats engaged, and lower diagonally toward the lower sternum/xiphoid—keeping forearms vertical and elbows tucked 45°–75° ('arrow shape'). (5) Touch lightly without bouncing and press up and slightly backward in a gentle J-curve to lock out directly over the glenohumeral joints."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "During the bench press, your knuckles should point toward the ceiling so your wrists stay stacked over your forearms.",
+                        "answer": true,
+                        "feedback": "True. Stacked wrists transfer force cleanly and prevent painful joint shear."
+                    },
+                    {
+                        "q": "You should intentionally lift your glutes off the bench when pressing heavy weight off your chest.",
+                        "answer": false,
+                        "feedback": "False. Keep your glutes glued firmly to the bench to maintain 5-point contact."
+                    },
+                    {
+                        "q": "At the bottom of the bench press, the forearms should be stacked vertically underneath the barbell and wrist joints.",
+                        "answer": true,
+                        "feedback": "True. Vertical forearms minimize wasteful horizontal moment arms at the elbow and wrist."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "Before unracking, position your ___ directly underneath the barbell.",
+                        "answer": "eyes",
+                        "altAnswers": [],
+                        "hint": "Part of your face"
+                    },
+                    {
+                        "sentence": "Pinch your shoulder blades back (___) and pull them down toward your back pockets (depression).",
+                        "answer": "retraction",
+                        "altAnswers": [
+                            "retract"
+                        ],
+                        "hint": "Squeezing together"
+                    }
+                ],
+                "ordering": {
+                    "prompt": "Put the 5 Bench Press execution steps in correct chronological order:",
+                    "steps": [
+                        "Lie supine with eyes directly under the bar and establish 5-point body contact.",
+                        "Pinch shoulder blades back and down (retraction & depression) with glutes glued down.",
+                        "Grip slightly wider than shoulder-width with stacked wrists and wrapped thumbs.",
+                        "Unrack over shoulders and lower diagonally to lower sternum with vertical forearms (45°–75° tuck).",
+                        "Press up and slightly back in a gentle J-curve to lockout over the glenohumeral joints."
+                    ]
+                },
+                "shortAnswer": {
+                    "q": "Why should you always wrap your thumbs around the barbell ('full grip') instead of using a thumbless grip?",
+                    "sampleAnswer": "A full grip locks the bar securely inside the palm and dramatically reduces the risk of the barbell slipping onto the lifter's chest or face."
+                }
+            }
+        },
+        {
+            "id": "c3",
+            "number": 3,
+            "title": "Functional Anatomy (The 4 Muscle Roles)",
+            "image": {
+                "src": "https://placehold.co/900x400/f3e8ff/581c87?text=Image+3.1%3A+Bench+Press+Anatomy+(Pec+Major,+Ant+Delt,+Triceps,+Rotator+Cuff,+Rhomboids)",
+                "alt": "Anterior and posterior anatomical diagram highlighting the pectoralis major, anterior deltoid, triceps brachii, rotator cuff, rhomboids/middle-lower trapezius, and latissimus dorsi.",
+                "caption": "Figure 3.1 — Chest, anterior deltoid, and triceps drive the press while the rotator cuff and upper back anchor the shoulder."
+            },
+            "content": [
+                "The primary Agonists (prime movers) are the Pectoralis Major (sternal and clavicular heads, performing horizontal adduction), the Anterior Deltoid, and the Triceps Brachii (lateral, medial, and long heads, performing elbow extension to lock out the rep). Assisting as Synergists are the Coracobrachialis, Serratus Anterior, and Biceps Brachii (short head — acting as a dynamic shoulder stabilizer).",
+                "Acting isometrically as Fixators (stabilizers) are the Rotator Cuff (Supraspinatus, Infraspinatus, Teres minor, Subscapularis) keeping the humeral head centered in the glenoid fossa, the Latissimus Dorsi & Teres Major (eccentric tracking/control), the Middle/Lower Trapezius & Rhomboids (maintaining the scapular platform), and the Core & Quadriceps (isometric transfer for leg drive)."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "The pectoralis major, anterior deltoid, and triceps brachii are the primary agonists of the barbell bench press.",
+                        "answer": true,
+                        "feedback": "True. They drive horizontal adduction and elbow extension."
+                    },
+                    {
+                        "q": "The rhomboids and middle/lower trapezius act as fixators to pin the shoulder blades back against the bench.",
+                        "answer": true,
+                        "feedback": "True. Isometric upper-back tension creates a stable, shoulder-safe pressing base."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "The ___ brachii (lateral, medial, and long heads) extend the elbows to lock out the top of the press.",
+                        "answer": "triceps",
+                        "altAnswers": [],
+                        "hint": "Back of the upper arm"
+                    },
+                    {
+                        "sentence": "The four muscles of the ___ cuff keep the humeral head centered in the glenoid fossa during pressing.",
+                        "answer": "rotator",
+                        "altAnswers": [],
+                        "hint": "SITS muscles"
+                    }
+                ],
+                "matching": {
+                    "prompt": "Match each muscle group to its primary anatomical role in the Barbell Bench Press:",
+                    "pairs": [
+                        {
+                            "item": "Pectoralis Major & Anterior Deltoid",
+                            "match": "Primary Agonist (Horizontal adduction)"
+                        },
+                        {
+                            "item": "Triceps Brachii (3 heads)",
+                            "match": "Primary Agonist (Elbow extension lockout)"
+                        },
+                        {
+                            "item": "Serratus Anterior & Coracobrachialis",
+                            "match": "Synergist (Assist dynamic shoulder tracking)"
+                        },
+                        {
+                            "item": "Rotator Cuff & Rhomboids/Mid-Lower Traps",
+                            "match": "Fixator (Humeral centering & scapular shelf)"
+                        }
+                    ]
+                },
+                "shortAnswer": {
+                    "q": "Why are strong upper-back fixators (rhomboids and mid/lower traps) essential for keeping the front of the shoulder healthy during the bench press?",
+                    "sampleAnswer": "They keep the shoulder blades pinned back and down so the front of the shoulder doesn't roll forward under load, reducing anterior capsule strain and impingement."
+                }
+            }
+        },
+        {
+            "id": "c4",
+            "number": 4,
+            "title": "Biomechanical Foundations (Elbow Tuck & J-Curve)",
+            "image": {
+                "src": "https://placehold.co/900x400/fffbeb/92400e?text=Image+4.1%3A+Bench+Press+Tuck+Angle+(45-75+Deg+Arrow+vs.+90+Deg+T)+%26+J-Curve+Path",
+                "alt": "Two-panel diagram comparing a safe 45-75 degree arrow elbow tuck with a risky 90-degree T-shape flare, alongside a side view of the J-curve bar path from lower chest to shoulders.",
+                "caption": "Figure 4.1 — A 45°–75° elbow tuck protects the rotator cuff, while the J-curve shortens the shoulder moment arm at lockout."
+            },
+            "content": [
+                "The Barbell Bench Press is an Open Kinetic Chain (OKC) exercise—because the distal hands move freely in space—operating as a 3rd Class Lever across the Transverse/Sagittal planes (horizontal adduction and elbow extension). Flaring the elbows perpendicular to the torso (90° 'T-shape') lengthens the glenohumeral moment arm, narrows the subacromial space, and increases anterior capsular/labral shear. Tucking the elbows roughly 45°–75° ('arrow shape') balances pectoralis major leverage with rotator cuff safety.",
+                "From the side view, the bar follows a gentle J-curve: touching the lower sternum/xiphoid region and pressing up and slightly back to finish directly over the glenohumeral joints. Locking out over the shoulders stacks the bones vertically and eliminates any awkward horizontal moment arm."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "The Barbell Bench Press is classified as an Open Kinetic Chain (OKC) exercise.",
+                        "answer": true,
+                        "feedback": "True. The distal segments (hands gripping the bar) move freely through space."
+                    },
+                    {
+                        "q": "Flaring your elbows straight out to 90° ('T-shape') is the safest angle for protecting the shoulder joint.",
+                        "answer": false,
+                        "feedback": "False. Flaring to 90° narrows the subacromial space and stresses the anterior capsule. Tuck elbows 45°–75°."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "Tucking the elbows roughly ___ degrees forms an 'arrow shape' that protects the subacromial space.",
+                        "answer": "45-75",
+                        "altAnswers": [
+                            "45",
+                            "45 to 75",
+                            "45–75",
+                            "45-60"
+                        ],
+                        "hint": "Range between 45 and 75"
+                    },
+                    {
+                        "sentence": "Viewed from the side, the barbell travels in a gentle ___-curve from lower sternum to shoulders.",
+                        "answer": "J",
+                        "altAnswers": [
+                            "j"
+                        ],
+                        "hint": "Letter of the alphabet"
+                    }
+                ],
+                "shortAnswer": {
+                    "q": "In 1–2 sentences, explain why finishing the bench press directly over the glenohumeral joints (rather than over the lower chest) makes lockout easier.",
+                    "sampleAnswer": "Locking out over the shoulders stacks the barbell directly above the supporting bones and joints, minimizing the horizontal moment arm."
+                }
+            }
+        },
+        {
+            "id": "c5",
+            "number": 5,
+            "title": "Common Missteps, Faults & Coaching Cues",
+            "image": {
+                "src": "https://placehold.co/900x400/fef2f2/991b1b?text=Image+5.1%3A+Common+Bench+Press+Errors+(90+Deg+Flare,+Hips+Lifting,+Bent+Wrists,+Chest+Bounce)",
+                "alt": "Illustration showing elbows flaring to 90 degrees, glutes lifting off the bench, wrists bending sharply backward, and bouncing off the chest.",
+                "caption": "Figure 5.1 — Spot elbow flare, hip lift, broken wrists, and chest bouncing early; fix each with one crisp cue."
+            },
+            "content": [
+                "1. Elbow Flaring (90° T-Shape): Caused by weak lat/external rotator control, overly wide grip, or touching too high on the clavicle. Cue: 'Bend/break the bar in half' to engage external rotators and lats, tucking elbows to 45°–75°.",
+                "2. Hips Lifting Off the Bench: Pressing vertically upward with the legs instead of horizontally back toward the head, violating 5-point contact. Cue: 'Slide your body up the bench toward the rack' so leg drive stays horizontal.",
+                "3. Bent ('Broken') Wrists: Hands tip sharply backward so the bar sits toward the fingers—leaking pressing force and straining wrists. Cue: 'Knuckles to the ceiling / stack your wrists.'",
+                "4. Chest Bouncing / Loss of Tension: Dropping the bar too fast to use momentum off the sternum. Fix with 'Touch your shirt quietly,' 2-second tempo eccentrics, or Spoto/competition pauses."
+            ],
+            "formative": {
+                "matching": {
+                    "prompt": "Match each bench press fault to its primary coaching cue or fix:",
+                    "pairs": [
+                        {
+                            "item": "Elbow Flaring (90° T-Shape)",
+                            "match": "Bend/break the bar in half (45°–75° tuck)"
+                        },
+                        {
+                            "item": "Hips Lifting Off the Bench",
+                            "match": "Drive legs horizontally toward the head"
+                        },
+                        {
+                            "item": "Bent ('Broken') Wrists",
+                            "match": "Knuckles to the ceiling / stack wrists"
+                        },
+                        {
+                            "item": "Chest Bouncing",
+                            "match": "2-second tempo eccentrics / Spoto pause"
+                        }
+                    ]
+                },
+                "cloze": [
+                    {
+                        "sentence": "To fix hips lifting off the bench, cue the lifter to drive their legs ___ back along the bench toward the rack.",
+                        "answer": "horizontally",
+                        "altAnswers": [
+                            "horizontal",
+                            "back",
+                            "backward"
+                        ],
+                        "hint": "Opposite of straight up vertically"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "c6",
+            "number": 6,
+            "title": "Progressions & Regressions",
+            "image": {
+                "src": "https://placehold.co/900x400/ecfeff/155e75?text=Image+6.1%3A+Bench+Press+Ladder+(Elevated+Push-Up+%E2%86%92+DB+Floor+%E2%86%92+Barbell+%E2%86%92+Paused+%2F+Bands)",
+                "alt": "Progression ladder moving from Elevated Push-Up and Dumbbell Floor Press to Barbell Bench Press, Paused Bench Press, and Banded/Chain Accommodating Resistance.",
+                "caption": "Figure 6.1 — Adjust depth, stability, tempo, or accommodating resistance to match lifter readiness."
+            },
+            "content": [
+                "Regressions (Motor Pattern / Rehab): Use an Elevated Push-Up (reduces bodyweight load while allowing free scapular motion), a Dumbbell Floor Press (floor physically stops elbows from dropping too deep), or a Neutral-Grip Dumbbell Bench Press (reduces anterior shoulder irritation).",
+                "Baseline (Health & Foundation): Barbell Flat Bench Press with full 5-point contact, scapular retraction/depression, and J-curve bar path.",
+                "Progressions (Athletic Performance): Paused Competition Bench Press (1–2 second motionless hold on the chest eliminating bounce), Close-Grip Bench Press (overloading triceps lockout), or Banded/Chain Accommodating Resistance Bench."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "A Dumbbell Floor Press limits bottom elbow depth physically, making it safer for irritated shoulders.",
+                        "answer": true,
+                        "feedback": "True. The floor acts as a built-in safety stop preventing excessive shoulder extension."
+                    },
+                    {
+                        "q": "A Paused Competition Bench Press is an easier beginner regression than an Elevated Push-Up.",
+                        "answer": false,
+                        "feedback": "False. Paused bench presses eliminate elastic bounce and increase difficulty—they are a progression."
+                    }
+                ],
+                "shortAnswer": {
+                    "q": "Which horizontal push regression would you give a beginner who cannot yet perform a full floor push-up cleanly?",
+                    "sampleAnswer": "An Elevated Push-Up (hands on a sturdy bench or rack bar)—it lowers the percentage of bodyweight lifted while keeping great core and scapular mechanics."
+                }
+            }
+        },
+        {
+            "id": "c7",
+            "number": 7,
+            "title": "Derivatives & Related Exercises ('The Family Tree')",
+            "image": {
+                "src": "https://placehold.co/900x400/f1f5f9/0f172a?text=Image+7.1%3A+Bench+Press+Family+Tree+(Flat,+Incline,+Close-Grip,+DB+Press)",
+                "alt": "Comparison grid showing four horizontal/angled push variations: Flat Barbell Bench, Incline Bench, Close-Grip Bench, and Dumbbell Bench Press.",
+                "caption": "Figure 7.1 — Changing bench angle, grip width, or implement shifts emphasis between chest, shoulders, and triceps."
+            },
+            "content": [
+                "The flat barbell bench press anchors a versatile family of upper-body pushing lifts. An Incline Bench Press (bench angled 30°–45°) shifts emphasis upward toward the clavicular head of the pectoralis major and anterior deltoids. A Close-Grip Bench Press (hands roughly shoulder-width apart) increases elbow flexion range, placing heavier emphasis on the triceps brachii.",
+                "Switching from a barbell to a Dumbbell Bench Press forces each arm to stabilize independently—fixing left-to-right strength imbalances and allowing a comfortable neutral grip with wrists angled naturally inward."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "An Incline Bench Press shifts muscular emphasis toward the upper chest and anterior deltoids.",
+                        "answer": true,
+                        "feedback": "True. Raising the bench angle 30°–45° recruits more clavicular pec and anterior-delt fibers."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "A ___ Bench Press lets each arm move independently to fix left-to-right imbalances.",
+                        "answer": "dumbbell",
+                        "altAnswers": [
+                            "db"
+                        ],
+                        "hint": "One weight in each hand"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "c8",
+            "number": 8,
+            "title": "Everyday, Tactical, Rehab & Performance Applications",
+            "image": {
+                "src": "https://placehold.co/900x400/eff6ff/1e3a8a?text=Image+8.1%3A+Everyday,+Tactical,+Rehab+%26+Performance+Transfer",
+                "alt": "Split panel showing a rehab patient performing a neutral-grip dumbbell floor press and a football lineman performing a barbell bench press.",
+                "caption": "Figure 8.1 — One foundational pushing pattern transfers across daily life, tactical duty, rehab, and sport."
+            },
+            "content": [
+                "Everyday Function: Pushing heavy doors, strollers, carts, or getting up off the floor from a prone position with shoulder stability.",
+                "Tactical Applications: Clearing obstacles, restraining/pushing force application in law enforcement, and upper-body pushing resilience under armor or gear.",
+                "Rehabilitation Framing: Physical therapists substitute Dumbbell Floor Presses (limiting bottom shoulder extension) or Elevated Push-Ups (allowing scapulae to glide freely around the ribcage) to rebuild horizontal pushing strength safely while protecting the anterior capsule and rotator cuff.",
+                "Athletic Performance: Foundational upper-body horizontal pressing strength and power transfer for football linemen, throwers, swimmers, basketball chest passes, and combat athletes."
+            ],
+            "formative": {
+                "cloze": [
+                    {
+                        "sentence": "Elevated push-ups are shoulder-friendly in rehab because they allow the shoulder ___ to move freely.",
+                        "answer": "blades",
+                        "altAnswers": [
+                            "scapulae"
+                        ],
+                        "hint": "Scapulae"
+                    }
+                ],
+                "shortAnswer": {
+                    "q": "Chloe feels a sharp pinch in the front of her shoulder when lowering a barbell all the way to her chest. Which horizontal push derivative would you prescribe and why?",
+                    "sampleAnswer": "A Dumbbell Floor Press (or Elevated Push-Up)—it physically limits bottom shoulder extension depth to protect the anterior shoulder capsule while allowing a comfortable neutral grip."
+                }
+            }
+        }
+    ],
+    "flashcards": [
+        {
+            "front": "Movement pattern & kinetic chain of the Barbell Bench Press?",
+            "back": "Bilateral Horizontal Press; Open Kinetic Chain (OKC), 3rd Class Lever."
+        },
+        {
+            "front": "What makes up 5-point body contact?",
+            "back": "Head, upper back, and glutes on the bench; both feet firmly planted on the floor."
+        },
+        {
+            "front": "Where should your eyes be positioned before unracking?",
+            "back": "Directly underneath the barbell (clears the J-hooks safely during the press)."
+        },
+        {
+            "front": "Two scapular actions that create a stable pressing shelf?",
+            "back": "Retraction (pinched together) and Depression (pulled down toward back pockets)."
+        },
+        {
+            "front": "Primary Agonists of the Barbell Bench Press?",
+            "back": "Pectoralis major (sternal & clavicular heads), Anterior deltoid, and Triceps brachii (all 3 heads)."
+        },
+        {
+            "front": "Safest elbow tuck angle (glenohumeral abduction)?",
+            "back": "45°–75° ('arrow shape')—avoid flaring elbows straight out to 90°."
+        },
+        {
+            "front": "Best coaching cue to fix hips lifting off the bench?",
+            "back": "'Slide your body up the bench toward the rack' (horizontal leg drive, not vertical)."
+        },
+        {
+            "front": "Best regression for front-shoulder pinching at the bottom?",
+            "back": "Dumbbell Floor Press (floor limits bottom depth and allows a neutral grip)."
+        }
+    ]
+}
