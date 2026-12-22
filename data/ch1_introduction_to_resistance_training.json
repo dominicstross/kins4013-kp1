@@ -1,0 +1,435 @@
+{
+    "moduleId": "intro_resistance_training",
+    "course": "KP1: Kinesiology Practicum I",
+    "title": "Introduction to Resistance Training",
+    "subtitle": "Foundational Mechanics, Equipment Literacy, Bracing, Low Back & Shoulder Safety",
+    "videoUrl": "https://www.youtube-nocookie.com/embed/PLACEHOLDER",
+    "summarySheet": {
+        "primaryPattern": "Foundational Resistance Training Principles (Equipment, Grips, Bracing & Joint Safety)",
+        "primaryAgonists": "Movement-pattern dependent (applied across squatting, hinging, pushing, and pulling)",
+        "synergists": "Varies by implement stability (highest in free weights/unilateral work, lowest in machines)",
+        "stabilizers": "Core cylinder (Transverse abdominis, Obliques, Rectus abdominis), Erector spinae, Rotator cuff, Scapular stabilizers (Serratus anterior, Upper/Lower trapezius)",
+        "keyCues": [
+            "Expand 360° into your abdomen, sides, and lower back—'brace like you're about to take a punch'",
+            "Keep your knuckles pointed to the ceiling with forearms vertical ('stacked wrists') on pressing lifts",
+            "Keep the load close to your body to minimize the moment arm and torque on the lumbar spine",
+            "Pin shoulder blades back and down on horizontal presses, but let them rotate upward freely on overhead presses"
+        ]
+    },
+    "posters": [
+        {
+            "phase": "1. Tripod Foot & 360° Core Brace",
+            "img": "https://placehold.co/600x400/2a3b4c/ffffff?text=1.+Tripod+Foot+%26+360+Brace",
+            "caption": "Big toe, pinky toe, and heel rooted evenly; ribcage stacked over pelvis; diaphragmatic expansion 360° around the midsection without lifting the shoulders."
+        },
+        {
+            "phase": "2. Neutral Spine & Short Moment Arm",
+            "img": "https://placehold.co/600x400/2a3b4c/ffffff?text=2.+Neutral+Spine+%26+Close+Bar",
+            "caption": "Motion initiated at the hip joint rather than flexing the lumbar spine. Load kept close to the body's center of mass over the midfoot."
+        },
+        {
+            "phase": "3. Stacked Wrists & Scapular Plane",
+            "img": "https://placehold.co/600x400/2a3b4c/ffffff?text=3.+Stacked+Wrists+%26+Scapular+Plane",
+            "caption": "Barbell seated deep in the heel of the palm over vertical forearms. Pressing angled ~30–45° forward of the torso to preserve subacromial space."
+        }
+    ],
+    "interactiveWidget": {
+        "type": "moment-arm-slider",
+        "title": "Moment Arm & Lumbar Torque Explorer",
+        "description": "Slide the load away from the body's midfoot axis (0 to 6 inches) to observe how Torque = Force × Moment Arm dramatically amplifies shear stress on the lumbar spine."
+    },
+    "concepts": [
+        {
+            "id": "c1",
+            "number": 1,
+            "title": "Purpose & The Continuum of Resistance Training",
+            "image": {
+                "src": "https://placehold.co/900x400/eff6ff/1e3a8a?text=Image+1.1%3A+Rehabilitation+Lens+vs.+Performance+Lens",
+                "alt": "Split visual contrasting a physical therapy rehab exercise with an athletic barbell performance lift.",
+                "caption": "Figure 1.1 — Every exercise in KP1 can be viewed through both the Rehabilitation Lens and the Performance Lens."
+            },
+            "content": [
+                "Resistance training is the intentional application of external or bodyweight force against muscle contractions to stimulate adaptation. In kinesiology, it bridges the gap between daily functional tasks, injury rehabilitation, and high-level athletic performance.",
+                "KP1 applies two complementary lenses: the Rehabilitation Lens (restoring pain-free joint range of motion, tissue healing timelines, motor control, eccentric durability, and left/right symmetry) and the Performance Lens (developing maximal force, rate of force development / power = Force × Velocity, hypertrophy, and kinetic-chain force transfer)."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "Resistance training in kinesiology is strictly focused on lifting the heaviest possible barbell loads.",
+                        "answer": false,
+                        "feedback": "False. Resistance training bridges daily function, injury rehabilitation (pain-free capacity, control, symmetry), and athletic performance."
+                    },
+                    {
+                        "q": "Power is defined biomechanically as Force × Velocity.",
+                        "answer": true,
+                        "feedback": "True. Athletic performance uses both maximal force and high-speed movement to maximize power output."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "The ___ lens prioritizes pain-free range of motion, tissue healing timelines, and left/right symmetry.",
+                        "answer": "rehabilitation",
+                        "altAnswers": [
+                            "rehab"
+                        ],
+                        "hint": "Clinic / recovery focus"
+                    },
+                    {
+                        "sentence": "The ___ lens focuses on maximal force, power (Force × Velocity), and athletic transfer.",
+                        "answer": "performance",
+                        "altAnswers": [
+                            "athletic performance"
+                        ],
+                        "hint": "Opposite of rehabilitation"
+                    }
+                ],
+                "shortAnswer": {
+                    "q": "How does the primary goal of the Rehabilitation Lens differ from the Performance Lens?",
+                    "sampleAnswer": "Rehabilitation prioritizes restoring pain-free range of motion, tissue healing, motor control, and symmetry, whereas Performance prioritizes maximal force, power, hypertrophy, and kinetic-chain output."
+                }
+            }
+        },
+        {
+            "id": "c2",
+            "number": 2,
+            "title": "Common Equipment & Resistance Profiles",
+            "image": {
+                "src": "https://placehold.co/900x400/ecfdf5/065f46?text=Image+2.1%3A+Six+Categories+of+Resistance+Training+Equipment",
+                "alt": "Grid showing barbells, dumbbells, machines, cables/pulleys, resistance bands, and bodyweight exercises.",
+                "caption": "Figure 2.1 — Equipment selection alters stability demands, resistance curves, and joint-path freedom."
+            },
+            "content": [
+                "Not all resistance feels the same. Barbells allow the highest absolute loads for progressive overload (bilateral, fixed hand spacing) but require adequate mobility and symmetry. Dumbbells move independently in 3D, allowing natural joint paths, neutral grips, and unilateral work to fix imbalances, though stabilization demand is higher.",
+                "Machines use guided tracks to eliminate balance demands—ideal for isolating muscles safely or training around an injury. Cables & Pulleys provide constant tension along any angle (horizontal, diagonal, angled). Resistance Bands supply accommodating (variable) resistance that increases as the band stretches. Bodyweight serves as the zero-equipment baseline for mastering joint control and movement patterns."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "Resistance bands provide constant, unchanging tension throughout the entire range of motion.",
+                        "answer": false,
+                        "feedback": "False. Resistance bands provide accommodating (variable) resistance—tension increases as they stretch. Cables provide constant tension."
+                    },
+                    {
+                        "q": "Machines eliminate balance demands, making them useful for isolating target muscles or training around an injury.",
+                        "answer": true,
+                        "feedback": "True. Guided tracks remove stability demands, though fixed paths may not fit every body proportion."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "Cables and pulleys provide ___ tension through the full range of motion and allow directional loading at any angle.",
+                        "answer": "constant",
+                        "altAnswers": [],
+                        "hint": "Does not drop off with gravity angle"
+                    },
+                    {
+                        "sentence": "Mastering ___ movement patterns is the zero-equipment baseline before adding external load.",
+                        "answer": "bodyweight",
+                        "altAnswers": [
+                            "calisthenics"
+                        ],
+                        "hint": "Using only your own mass"
+                    }
+                ],
+                "matching": {
+                    "prompt": "Match each equipment category to its primary strength/resistance profile:",
+                    "pairs": [
+                        {
+                            "item": "Barbells",
+                            "match": "Highest absolute load for bilateral progressive overload"
+                        },
+                        {
+                            "item": "Dumbbells",
+                            "match": "Independent hands for natural paths & unilateral symmetry"
+                        },
+                        {
+                            "item": "Cables & Pulleys",
+                            "match": "Constant tension along horizontal or diagonal angles"
+                        },
+                        {
+                            "item": "Resistance Bands",
+                            "match": "Accommodating (variable) resistance for warm-ups & rehab"
+                        }
+                    ]
+                },
+                "shortAnswer": {
+                    "q": "Why might a physical therapist choose cables or dumbbells instead of a straight barbell for a client with left/right strength imbalances and shoulder stiffness?",
+                    "sampleAnswer": "Dumbbells and cables allow independent hand movement, neutral grips, and angled paths to address left/right imbalances safely without locking the shoulders into a rigid barbell track."
+                }
+            }
+        },
+        {
+            "id": "c3",
+            "number": 3,
+            "title": "Hand Grips & Wrist Alignment",
+            "image": {
+                "src": "https://placehold.co/900x400/f3e8ff/581c87?text=Image+3.1%3A+Five+Hand+Grip+Orientations+%26+Stacked+Wrists",
+                "alt": "Photo strip of pronated, supinated, neutral, mixed, and hook grips alongside stacked vs. hyperextended wrists.",
+                "caption": "Figure 3.1 — Grip orientation alters biceps/shoulder stress; stacked wrists prevent force leaks on presses."
+            },
+            "content": [
+                "Five core grip orientations appear across KP1: Pronated (overhand, palms away/down — standard for presses, rows, and deadlifts), Supinated (underhand, palms toward/up — increases biceps recruitment), Neutral (palms facing each other — most joint-friendly for wrists/shoulders), Mixed/Alternated (one over, one under — prevents bar roll on heavy deadlifts, but places higher strain on the supinated biceps tendon), and Hook Grip (thumb tucked under index/middle fingers — locks the bar securely for ballistic pulls like the Jump Shrug).",
+                "During any pressing movement, apply the Stacked Wrists Rule: seat the bar deep in the heel of the palm directly over vertical forearm bones with knuckles pointing straight to the ceiling. 'Broken' (hyperextended) wrists leak force and cause painful wrist shear stress."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "A mixed (alternated) grip prevents bar roll on heavy deadlifts but increases strain on the biceps tendon of the supinated arm.",
+                        "answer": true,
+                        "feedback": "True. Because one hand is underhand (supinated), the biceps tendon experiences higher tensile stress under heavy load."
+                    },
+                    {
+                        "q": "During an overhead press, the barbell should roll backward toward your fingers so your wrists bend sharply.",
+                        "answer": false,
+                        "feedback": "False. Keep wrists stacked directly over the forearms ('knuckles to the ceiling') to prevent force leaks and wrist pain."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "The ___ grip tucks the thumb under the index and middle fingers to lock the bar securely during explosive ballistic pulls.",
+                        "answer": "hook",
+                        "altAnswers": [
+                            "hook grip"
+                        ],
+                        "hint": "Common in Olympic weightlifting"
+                    },
+                    {
+                        "sentence": "A ___ grip (palms facing each other) is often the most joint-friendly option for the wrists and shoulders.",
+                        "answer": "neutral",
+                        "altAnswers": [],
+                        "hint": "Used on trap bars and dumbbells"
+                    }
+                ],
+                "matching": {
+                    "prompt": "Match each grip orientation to its description:",
+                    "pairs": [
+                        {
+                            "item": "Pronated (Overhand)",
+                            "match": "Palms away/down; standard for presses and rows"
+                        },
+                        {
+                            "item": "Supinated (Underhand)",
+                            "match": "Palms toward/up; increases biceps recruitment"
+                        },
+                        {
+                            "item": "Neutral",
+                            "match": "Palms facing each other; joint-friendly alignment"
+                        },
+                        {
+                            "item": "Mixed (Alternated)",
+                            "match": "One over, one under; stops bar roll on deadlifts"
+                        }
+                    ]
+                },
+                "shortAnswer": {
+                    "q": "What is the coaching cue for the 'Stacked Wrists' rule during pressing lifts, and why does it matter?",
+                    "sampleAnswer": "'Knuckles to the ceiling! Keep forearms vertical like pillars.' It keeps the bar over the forearm bones, preventing force leaks and wrist joint strain."
+                }
+            }
+        },
+        {
+            "id": "c4",
+            "number": 4,
+            "title": "Breathing, Stability & 360° Core Bracing",
+            "image": {
+                "src": "https://placehold.co/900x400/fffbeb/92400e?text=Image+4.1%3A+360-Degree+Bracing+%26+Tripod+Foot+Rooting",
+                "alt": "Diagram showing outward 360-degree abdominal expansion (front, sides, lower back) paired with tripod foot rooting.",
+                "caption": "Figure 4.1 — Intra-abdominal pressure (IAP) creates a rigid torso cylinder so force transfers cleanly from ground to bar."
+            },
+            "content": [
+                "'You can't shoot a cannon from a canoe.' Proper 360° bracing is NOT sucking in your stomach and NOT shrugging your chest/shoulders upward. Take a deep diaphragmatic 'belly breath' that expands your abdomen, obliques, and lower back evenly, then contract firmly over that breath as if about to take a punch. Pair this with a tripod foot (big toe, pinky toe, and heel rooted evenly) and ribs stacked over the pelvis.",
+                "Choose breathing strategies based on the lifter and load: Standard Controlled Breathing (inhale on lowering, exhale on exertion) is best for beginners, rehab exercises, higher-rep sets, and clients with hypertension. The Valsalva Maneuver (briefly holding a braced breath through the sticking point) maximizes spinal stiffness for heavy sets in healthy, experienced lifters."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "During 360° core bracing, you should pull your belly button inward and lift your shoulders toward your ears.",
+                        "answer": false,
+                        "feedback": "False. Expand outward 360° into the abdomen, sides, and lower back without raising the shoulders."
+                    },
+                    {
+                        "q": "Clients with uncontrolled hypertension should use standard controlled breathing rather than the Valsalva maneuver.",
+                        "answer": true,
+                        "feedback": "True. Brief breath-holding during the Valsalva maneuver spikes blood pressure temporarily."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "Creating 360° ___ pressure builds a rigid torso that transfers force cleanly from the ground to the bar.",
+                        "answer": "intra-abdominal",
+                        "altAnswers": [
+                            "IAP"
+                        ],
+                        "hint": "Abbreviated IAP"
+                    }
+                ],
+                "shortAnswer": {
+                    "q": "When is the Valsalva maneuver appropriate, and when should you default to standard controlled breathing?",
+                    "sampleAnswer": "The Valsalva maneuver is used by healthy, experienced lifters during heavy sticking points to maximize spinal stiffness. Standard controlled breathing is best for beginners, rehab, higher-rep sets, and anyone with hypertension or cardiovascular concerns."
+                }
+            }
+        },
+        {
+            "id": "c5",
+            "number": 5,
+            "title": "Low Back Safety (Lumbar Spine Protection)",
+            "image": {
+                "src": "https://placehold.co/900x400/fef2f2/991b1b?text=Image+5.1%3A+Neutral+vs.+Rounded+Hinge+%26+Moment+Arm",
+                "alt": "Side-by-side comparison of neutral flat spine with short moment arm versus rounded 'cat back' with bar drifting forward.",
+                "caption": "Figure 5.1 — Letting the bar drift even 2–4 inches forward dramatically multiplies torque on the lumbar spine."
+            },
+            "content": [
+                "The lumbar spine is built primarily for stability, not heavy loaded bending. Three core rules prevent most low-back weight-room injuries: (1) The Neutral Spine Principle—avoid extreme flexion ('cat back' rounding in deadlifts/RDLs) and hyperextension ('banana back' over-arching in overhead presses).",
+                "(2) The Moment Arm Rule ('Keep the Load Close')—Torque (Stress) = Force × Moment Arm (Distance). Letting a bar drift 2–4 inches away from your shins or thighs dramatically multiplies shear stress on the lower back. (3) Hinge vs. Bend—motion toward the floor must occur at the hip joint (ball-and-socket), not by flexing the lumbar spine."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "Letting a barbell drift 4 inches forward away from your shins has no effect on lower-back stress as long as the weight stays the same.",
+                        "answer": false,
+                        "feedback": "False. Torque = Force × Moment Arm. Increasing horizontal distance dramatically multiplies shear stress on the lumbar spine."
+                    },
+                    {
+                        "q": "When lowering your torso during a deadlift or RDL, motion should happen at the hips rather than by flexing the lumbar spine.",
+                        "answer": true,
+                        "feedback": "True. The hip is a strong ball-and-socket joint built for load; the lumbar spine is built for stability."
+                    }
+                ],
+                "matching": {
+                    "prompt": "Match each high-risk lumbar error to its best instant fix cue:",
+                    "pairs": [
+                        {
+                            "item": "Lumbar rounding ('Cat Back')",
+                            "match": "Stop when hips stop going back; chest proud."
+                        },
+                        {
+                            "item": "Lumbar hyperextension ('Banana Back')",
+                            "match": "Ribs down, squeeze glutes hard, poke your head through."
+                        },
+                        {
+                            "item": "Bar drifting forward",
+                            "match": "Keep the bar glued to your thighs/shins."
+                        }
+                    ]
+                },
+                "shortAnswer": {
+                    "q": "State the torque equation and explain what it tells us about barbell path during pulls.",
+                    "sampleAnswer": "Torque = Force × Moment Arm (Distance). Keeping the bar brushing close to the thighs/shins keeps the moment arm as short as possible, minimizing stress on the lumbar spine."
+                }
+            }
+        },
+        {
+            "id": "c6",
+            "number": 6,
+            "title": "Shoulder Safety (Scapulohumeral Mechanics)",
+            "image": {
+                "src": "https://placehold.co/900x400/ecfeff/155e75?text=Image+6.1%3A+Scapular+Retraction+vs.+Upward+Rotation+%26+Scapular+Plane",
+                "alt": "Diagram comparing horizontal bench retraction, vertical overhead upward rotation, and 30–45° scapular-plane pressing.",
+                "caption": "Figure 6.1 — Scapular mechanics change by pressing direction; the scapular plane maximizes subacromial space."
+            },
+            "content": [
+                "The shoulder is the body's most mobile joint complex, relying on the rotator cuff and scapular stabilizers for centering. Scapular cues MUST change by movement pattern: on a Horizontal Push (Bench Press), shoulder blades are retracted and depressed (pinned back and down) to create a stable shelf. On a Vertical Push (Overhead Press / Push Press), the shoulder blades MUST rotate upward freely (upper trapezius + serratus anterior force couple) to prevent rotator cuff pinching.",
+                "Pressing slightly forward (~30°–45° ahead of the torso, the Scapular Plane) creates far more subacromial space than flaring elbows straight out to 90°. If a lifter feels sharp pinching pain at the front/side of the shoulder (red flag), stop and modify to a neutral grip, landmine/angled pressing path, or reduced end-range overhead depth."
+            ],
+            "formative": {
+                "trueFalse": [
+                    {
+                        "q": "You should pin your shoulder blades tightly back and down without letting them rotate upward during a heavy overhead press.",
+                        "answer": false,
+                        "feedback": "False. During vertical overhead pressing, the scapulae must rotate upward freely to clear room and avoid pinching the rotator cuff."
+                    },
+                    {
+                        "q": "Pressing in the scapular plane (~30°–45° forward of the torso) creates more subacromial space than flaring elbows straight out to 90°.",
+                        "answer": true,
+                        "feedback": "True. Angled pressing (such as neutral-grip DB presses or landmine presses) is much more shoulder-friendly."
+                    }
+                ],
+                "cloze": [
+                    {
+                        "sentence": "During a vertical overhead press, the upper trapezius and ___ anterior form a force couple to rotate the scapula upward.",
+                        "answer": "serratus",
+                        "altAnswers": [
+                            "serratus anterior"
+                        ],
+                        "hint": "Wraps along the side of the ribcage"
+                    },
+                    {
+                        "sentence": "The scapular plane means pressing roughly ___ degrees ahead of the torso rather than straight out to 90°.",
+                        "answer": "30-45",
+                        "altAnswers": [
+                            "30–45",
+                            "30 to 45"
+                        ],
+                        "hint": "Slightly forward of a T-shape"
+                    }
+                ],
+                "shortAnswer": {
+                    "q": "List two immediate modifications if a client feels sharp pinching pain at the front of their shoulder while pressing a straight barbell overhead.",
+                    "sampleAnswer": "Switch to a neutral grip (dumbbells or cables), angle the pressing path forward into the scapular plane (landmine press or incline), or temporarily reduce end-range overhead depth."
+                }
+            }
+        },
+        {
+            "id": "c7",
+            "number": 7,
+            "title": "Rehabilitation vs. Performance Applications",
+            "image": {
+                "src": "https://placehold.co/900x400/f1f5f9/0f172a?text=Image+7.1%3A+Programming+Contrast+Table+(Rehab+vs.+Performance)",
+                "alt": "Side-by-side comparison of equipment, tempo, breathing, and joint angles for rehab versus athletic performance.",
+                "caption": "Figure 7.1 — Adjusting equipment, grip, tempo, and breathing adapts the same fundamental patterns to either setting."
+            },
+            "content": [
+                "In Rehabilitation, practitioners typically favor joint-friendly tools (cables, bands, machines, dumbbells, bodyweight), slow controlled tempos (especially eccentric lowering), standard controlled breathing, and scapular-plane / low-axial-load joint angles to prioritize tissue healing and symmetry.",
+                "In Athletic Performance, coaches progress toward barbells, trap bars, dumbbells, and plyometrics with controlled lowering + explosive concentric intent, 360° core bracing (and selective Valsalva on heavy sets), and full athletic ranges of motion to maximize force and power."
+            ],
+            "formative": {
+                "shortAnswer": {
+                    "q": "Recommend an equipment choice, grip, and breathing strategy for Jordan (mild shoulder impingement, stiff upper back) versus Tessa (healthy athlete training Push Press & Jump Shrug).",
+                    "sampleAnswer": "Jordan (Rehab): Landmine press or high-angle cable press in the scapular plane, neutral grip, standard controlled breathing. Tessa (Performance): Barbell, pronated grip (pressing) / hook grip (pulling), deep 360° core brace."
+                }
+            }
+        }
+    ],
+    "flashcards": [
+        {
+            "front": "What are the two complementary lenses of KP1?",
+            "back": "The Rehabilitation Lens (pain-free ROM, healing, motor control, symmetry) and the Performance Lens (force, power, hypertrophy, transfer)."
+        },
+        {
+            "front": "What type of resistance do cables vs. resistance bands provide?",
+            "back": "Cables provide constant tension; resistance bands provide accommodating (variable) resistance."
+        },
+        {
+            "front": "Which hand grip prevents bar roll on heavy deadlifts, and what is its caveat?",
+            "back": "Mixed (alternated) grip; places higher tensile strain on the biceps tendon of the supinated (underhand) arm."
+        },
+        {
+            "front": "What grip locks the bar securely for ballistic pulls like the Jump Shrug?",
+            "back": "Hook grip (thumb tucked under the index and middle fingers)."
+        },
+        {
+            "front": "What is the 'Stacked Wrists' cue for pressing lifts?",
+            "back": "'Knuckles to the ceiling! Keep your forearms vertical like pillars.'"
+        },
+        {
+            "front": "How do you perform a 360° core brace?",
+            "back": "Deep diaphragmatic belly breath expanding front, sides, and lower back evenly without lifting the shoulders, then brace as if taking a punch."
+        },
+        {
+            "front": "When should you avoid the Valsalva maneuver?",
+            "back": "With beginners, rehab sets, higher-rep endurance sets, or anyone with uncontrolled hypertension / cardiovascular conditions."
+        },
+        {
+            "front": "What is the torque equation explaining why bar path matters for low back safety?",
+            "back": "Torque (Stress) = Force (Weight) × Moment Arm (Distance)."
+        },
+        {
+            "front": "How do scapular cues differ between Bench Press and Overhead Press?",
+            "back": "Bench Press: retracted and depressed (pinned back & down). Overhead Press: free upward rotation (upper trap + serratus anterior)."
+        },
+        {
+            "front": "What is the scapular plane pressing angle?",
+            "back": "Roughly 30°–45° forward of the torso (creates more subacromial space than flaring elbows to 90°)."
+        }
+    ]
+}

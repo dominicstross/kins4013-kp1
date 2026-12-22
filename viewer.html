@@ -676,7 +676,7 @@
         async function init() {
             if (!jsonFile) return;
             try {
-                const res = await fetch(jsonFile);
+                const res = await fetch('data/' + jsonFile);
                 if (!res.ok) throw new Error(`Could not load ${jsonFile}`);
                 const data = await res.json();
                 renderModule(data);

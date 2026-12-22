@@ -1,0 +1,434 @@
+{
+  "moduleId": "basic_biomechanics_resistance_training",
+  "course": "KP1: Kinesiology Practicum I",
+  "title": "Basic Biomechanics of Resistance Training",
+  "subtitle": "Anatomical Directions, Planes of Motion, Joint Terminology, Movement Patterns, Muscle Actions & Roles",
+  "videoUrl": "https://www.youtube-nocookie.com/embed/PLACEHOLDER",
+  "summarySheet": {
+    "primaryPattern": "Foundational Biomechanical Framework (Orientation -> Planes -> Joint Language -> 8 Patterns -> Muscle Actions & Roles)",
+    "primaryAgonists": "Pattern-dependent (Agonist drives motion; Antagonist opposes/brakes)",
+    "synergists": "Assist the agonist directly or neutralize unwanted secondary motions",
+    "stabilizers": "Fixators contract isometrically to lock down nearby joints or the torso",
+    "keyCues": [
+      "Always orient the body from Anatomical Position: standing tall, feet forward, palms forward (supinated)",
+      "Classify motion by plane: Sagittal (front/back), Frontal (side-to-side), Transverse (rotational)",
+      "Never judge a muscle action by 'up vs. down' alone—ask whether the muscle is shortening, lengthening, or holding still",
+      "Dissect any lift across all 6 layers: Direction, Plane, Joint Actions, Pattern, Muscle Actions, and Muscle Roles"
+    ]
+  },
+  "posters": [
+    {
+      "phase": "1. Anatomical Position & Directions",
+      "img": "https://placehold.co/600x400/2a3b4c/ffffff?text=1.+Anatomical+Position+%26+Directions",
+      "caption": "Universal reference point: standing tall, feet forward, palms forward. Core pairs: anterior/posterior, superior/inferior, medial/lateral, proximal/distal."
+    },
+    {
+      "phase": "2. The 3 Planes of Motion",
+      "img": "https://placehold.co/600x400/2a3b4c/ffffff?text=2.+Sagittal,+Frontal,+Transverse+Planes",
+      "caption": "Sagittal (forward/back, mediolateral axis), Frontal (side-to-side, anteroposterior axis), and Transverse (rotation, longitudinal axis)."
+    },
+    {
+      "phase": "3. Muscle Actions & Roles",
+      "img": "https://placehold.co/600x400/2a3b4c/ffffff?text=3.+Concentric,+Eccentric+%26+Isometric",
+      "caption": "Concentric (shortens), Eccentric (lengthens under control), Isometric (fixed length). Roles: Agonist, Antagonist, Synergist, Fixator."
+    }
+  ],
+  "interactiveWidget": {
+    "type": "plane-classifier",
+    "title": "6-Layer Lift Dissection Explorer",
+    "description": "Select a foundational KP1 exercise (Back Squat, RDL, Lat Pulldown, Overhead Press, Lateral Raise, or Cable Woodchop) to inspect its plane of motion, axis, joint actions, movement pattern, muscle actions, and four muscle roles."
+  },
+  "concepts": [
+    {
+      "id": "c1",
+      "number": 1,
+      "title": "The Map — Anatomical Position & Directional Terminology",
+      "image": {
+        "src": "https://placehold.co/900x400/eff6ff/1e3a8a?text=Image+1.1%3A+Anatomical+Position+%26+Directional+Pairs",
+        "alt": "Human figure in anatomical position labeled with anterior/posterior, superior/inferior, medial/lateral, and proximal/distal arrows.",
+        "caption": "Figure 1.1 — Anatomical position provides the universal reference frame for describing resistance training movements."
+      },
+      "content": [
+        "Every movement in kinesiology is described from Anatomical Position: standing tall, feet hip-width and facing forward, arms at the sides, and palms facing forward (supinated). From this universal reference point, directional pairs describe exactly where structures are located and how loads travel.",
+        "Core pairs applied to the weight room include Anterior (front) vs. Posterior (back), Superior (toward the head) vs. Inferior (toward the feet), Medial (toward the midline) vs. Lateral (away from the midline), Proximal (closer to the trunk/origin) vs. Distal (farther away—critical for Open vs. Closed Kinetic Chain definitions), and Superficial vs. Deep."
+      ],
+      "formative": {
+        "trueFalse": [
+          {
+            "q": "In anatomical position, the palms of the hands face backward toward the thighs.",
+            "answer": false,
+            "feedback": "False. In anatomical position, the palms face forward (supinated)."
+          },
+          {
+            "q": "The wrist is distal to the elbow because it is farther away from the trunk.",
+            "answer": true,
+            "feedback": "True. Distal means farther from the trunk or point of origin; proximal means closer."
+          }
+        ],
+        "cloze": [
+          {
+            "sentence": "When knees cave inward during a squat (knee valgus), they move ___ toward the midline.",
+            "answer": "medially",
+            "altAnswers": [
+              "medial"
+            ],
+            "hint": "Opposite of lateral"
+          },
+          {
+            "sentence": "Pressing a barbell overhead moves the load ___ (toward the head).",
+            "answer": "superiorly",
+            "altAnswers": [
+              "superior"
+            ],
+            "hint": "Opposite of inferior"
+          }
+        ],
+        "shortAnswer": {
+          "q": "Explain why proximal and distal are essential terms when classifying Open vs. Closed Kinetic Chain exercises.",
+          "sampleAnswer": "Kinetic chain classification depends on whether the distal segment (hands or feet, farthest from the trunk) is moving freely through space (OKC) or fixed against an immovable surface (CKC)."
+        }
+      }
+    },
+    {
+      "id": "c2",
+      "number": 2,
+      "title": "The Compass — Planes of Motion & Axes of Rotation",
+      "image": {
+        "src": "https://placehold.co/900x400/ecfdf5/065f46?text=Image+2.1%3A+The+Three+Planes+of+Motion",
+        "alt": "Human figure intersected by three translucent planes: Sagittal, Frontal (Coronal), and Transverse.",
+        "caption": "Figure 2.1 — Visualizing the three cardinal planes as sheets of glass passing through the body."
+      },
+      "content": [
+        "The body moves through three cardinal planes, each paired with a perpendicular axis of rotation: (1) The Sagittal Plane divides the body into left and right halves (forward/backward motion) around a mediolateral axis—examples include the Back Squat, Deadlift, RDL, Overhead Press, and Biceps Curl.",
+        "(2) The Frontal (Coronal) Plane divides the body into front and back halves (side-to-side motion) around an anteroposterior axis—examples include the Lateral Raise, Side Lunge, and Lat Pulldown abduction/adduction component. (3) The Transverse Plane divides the body into top and bottom halves (rotational motion) around a longitudinal/vertical axis—examples include the Cable Woodchop and Pallof Press (anti-rotation)."
+      ],
+      "formative": {
+        "trueFalse": [
+          {
+            "q": "A barbell Back Squat and Romanian Deadlift occur primarily in the frontal plane.",
+            "answer": false,
+            "feedback": "False. Both involve forward/backward flexion and extension in the sagittal plane."
+          },
+          {
+            "q": "The Pallof Press trains the body to resist motion (anti-rotation) in the transverse plane.",
+            "answer": true,
+            "feedback": "True. Resistance training often challenges the core to prevent unwanted motion within a plane."
+          }
+        ],
+        "cloze": [
+          {
+            "sentence": "The ___ plane divides the body into left and right halves and features forward/backward movements.",
+            "answer": "sagittal",
+            "altAnswers": [],
+            "hint": "Squats, deadlifts, and curls"
+          },
+          {
+            "sentence": "Rotational exercises like the cable woodchop occur in the ___ plane around a vertical (longitudinal) axis.",
+            "answer": "transverse",
+            "altAnswers": [],
+            "hint": "Divides top and bottom"
+          }
+        ],
+        "matching": {
+          "prompt": "Match each exercise to its primary plane of motion:",
+          "pairs": [
+            {
+              "item": "Barbell Back Squat & RDL",
+              "match": "Sagittal Plane (Mediolateral axis)"
+            },
+            {
+              "item": "Dumbbell Lateral Raise & Side Lunge",
+              "match": "Frontal Plane (Anteroposterior axis)"
+            },
+            {
+              "item": "Cable Woodchop & Pallof Press",
+              "match": "Transverse Plane (Longitudinal axis)"
+            }
+          ]
+        },
+        "shortAnswer": {
+          "q": "Why is it important to remember that most real-world athletic movements are multi-planar?",
+          "sampleAnswer": "Even though foundational lifts are categorized into one primary plane, sports tasks blend sagittal, frontal, and transverse demands—and core muscles often resist motion in secondary planes."
+        }
+      }
+    },
+    {
+      "id": "c3",
+      "number": 3,
+      "title": "The Vocabulary — Joint Movement Terminology",
+      "image": {
+        "src": "https://placehold.co/900x400/f3e8ff/581c87?text=Image+3.1%3A+Joint+Actions+Organized+by+Plane",
+        "alt": "Diagram illustrating flexion/extension, abduction/adduction, plantarflexion/dorsiflexion, elevation/depression, and pronation/supination.",
+        "caption": "Figure 3.1 — Grouping joint-action vocabulary directly by plane of motion makes exercise analysis intuitive."
+      },
+      "content": [
+        "Sagittal Plane Pairs include Flexion vs. Extension (decreasing vs. increasing joint angle), Dorsiflexion vs. Plantarflexion (ankle: toes up vs. toes pointed down), and Anterior vs. Posterior Pelvic Tilt.",
+        "Frontal Plane Pairs include Abduction vs. Adduction (moving away from vs. toward the midline), Elevation vs. Depression (scapula: shrugging up vs. tucking down), Inversion vs. Eversion (ankle/foot), and Lateral Flexion. Transverse Plane Pairs include Internal vs. External Rotation, Pronation vs. Supination (forearm: palm down vs. palm up), Horizontal Abduction vs. Adduction, and Protraction vs. Retraction (scapula: gliding forward vs. squeezing back)."
+      ],
+      "formative": {
+        "trueFalse": [
+          {
+            "q": "Plantarflexion occurs when pointing the toes downward onto your tiptoes during a jump shrug or calf raise.",
+            "answer": true,
+            "feedback": "True. Dorsiflexion pulls the toes upward toward the shin; plantarflexion points them downward."
+          },
+          {
+            "q": "Squeezing the shoulder blades back together during a seated row is called scapular protraction.",
+            "answer": false,
+            "feedback": "False. Squeezing the shoulder blades together is retraction; gliding them forward around the ribcage is protraction."
+          }
+        ],
+        "cloze": [
+          {
+            "sentence": "Turning the forearm so the palm faces downward (overhand grip) is called ___.",
+            "answer": "pronation",
+            "altAnswers": [
+              "pronated"
+            ],
+            "hint": "Opposite of supination"
+          },
+          {
+            "sentence": "Shrugging the shoulder blades straight up toward the ears is scapular ___.",
+            "answer": "elevation",
+            "altAnswers": [],
+            "hint": "Opposite of depression"
+          }
+        ],
+        "matching": {
+          "prompt": "Match each joint action to its description:",
+          "pairs": [
+            {
+              "item": "Flexion",
+              "match": "Decreasing the angle between two body segments"
+            },
+            {
+              "item": "Abduction",
+              "match": "Moving a limb away from the midline"
+            },
+            {
+              "item": "Plantarflexion",
+              "match": "Pointing the toes downward onto tiptoes"
+            },
+            {
+              "item": "Retraction",
+              "match": "Squeezing the shoulder blades back together"
+            }
+          ]
+        },
+        "shortAnswer": {
+          "q": "Distinguish between scapular elevation and scapular depression using a gym cue for each.",
+          "sampleAnswer": "Elevation raises the shoulder blades upward ('shrug to your ears'). Depression pulls them downward ('tuck your shoulder blades into your back pockets')."
+        }
+      }
+    },
+    {
+      "id": "c4",
+      "number": 4,
+      "title": "The Blueprint — The 8 Foundational Movement Patterns",
+      "image": {
+        "src": "https://placehold.co/900x400/fffbeb/92400e?text=Image+4.1%3A+The+8+Foundational+Movement+Patterns",
+        "alt": "Eight-panel icon grid showing Squat, Hip Hinge, Horizontal Push/Pull, Vertical Push/Pull, Rotation, and Bracing.",
+        "caption": "Figure 4.1 — Nearly every exercise in the weight room maps to one of these eight foundational patterns."
+      },
+      "content": [
+        "1. Squat (knee-dominant triple flexion/extension — Back Squat, Goblet Squat). 2. Hip Hinge (hip-dominant, minimal knee bend, vertical shins — Deadlift, RDL). 3. Horizontal Push (pressing away from anterior torso — Bench Press, Push-Up). 4. Horizontal Pull (pulling toward anterior torso — Seated/Bent-Over Row).",
+        "5. Vertical Push (pressing overhead — Overhead Press, Push Press). 6. Vertical Pull (pulling down from overhead — Lat Pulldown, Pull-Up). 7. Rotation & Anti-Rotation (rotating or resisting rotation around a vertical axis — Cable Woodchop, Pallof Press). 8. Bracing (isometric core stiffness protecting the spine — Plank, Dead Bug, Farmer's Carry)."
+      ],
+      "formative": {
+        "trueFalse": [
+          {
+            "q": "A Hip Hinge is knee-dominant with deep ankle dorsiflexion and hips dropping low toward the heels.",
+            "answer": false,
+            "feedback": "False. That describes a Squat. A Hip Hinge is hip-dominant with minimal knee bend and vertical shins."
+          },
+          {
+            "q": "A Farmer's Carry and a Forearm Plank are examples of the Bracing foundational movement pattern.",
+            "answer": true,
+            "feedback": "True. Both rely on isometric core stiffness to resist unwanted spinal movement."
+          }
+        ],
+        "matching": {
+          "prompt": "Match each exercise to its foundational movement pattern:",
+          "pairs": [
+            {
+              "item": "Romanian Deadlift (RDL)",
+              "match": "Hip Hinge"
+            },
+            {
+              "item": "Cable Lat Pulldown",
+              "match": "Vertical Pull"
+            },
+            {
+              "item": "Seated Cable Row",
+              "match": "Horizontal Pull"
+            },
+            {
+              "item": "Strict Overhead Press",
+              "match": "Vertical Push"
+            }
+          ]
+        },
+        "shortAnswer": {
+          "q": "In 1 sentence, explain the biggest biomechanical difference between a Squat and a Hip Hinge.",
+          "sampleAnswer": "A Squat is knee-dominant with deep hip, knee, and ankle flexion, whereas a Hip Hinge is hip-dominant with minimal knee bend and nearly vertical shins."
+        }
+      }
+    },
+    {
+      "id": "c5",
+      "number": 5,
+      "title": "How Muscles Work — The 3 Muscle Actions",
+      "image": {
+        "src": "https://placehold.co/900x400/fef2f2/991b1b?text=Image+5.1%3A+Concentric,+Eccentric+%26+Isometric+Actions",
+        "alt": "Three-panel diagram showing muscle shortening (concentric), lengthening under tension (eccentric), and fixed length (isometric).",
+        "caption": "Figure 5.1 — Always define muscle actions by length change relative to the load, not simply 'up vs. down.'"
+      },
+      "content": [
+        "Muscles produce force in three ways relative to external resistance: Concentric (muscle shortens; internal tension > external resistance), Eccentric (muscle lengthens under control; internal tension < external resistance), and Isometric (joint angle stays fixed; internal tension = external resistance).",
+        "Never judge a muscle action by 'up vs. down' alone—always ask whether the target muscle is shortening, lengthening, or holding still. For example, in a Cable Lat Pulldown, pulling the bar DOWNWARD is the concentric (shortening) phase for the lats, while controlling it UPWARD overhead is the eccentric (lengthening) phase."
+      ],
+      "formative": {
+        "trueFalse": [
+          {
+            "q": "In a Cable Lat Pulldown, pulling the bar downward toward the chest is the concentric phase for the latissimus dorsi.",
+            "answer": true,
+            "feedback": "True. The lats are shortening to overcome the cable stack resistance, even though the bar travels downward."
+          },
+          {
+            "q": "During an isometric muscle action, the muscle lengthens rapidly to absorb impact.",
+            "answer": false,
+            "feedback": "False. During an isometric action, muscle length and joint angle remain fixed (tension equals resistance)."
+          }
+        ],
+        "cloze": [
+          {
+            "sentence": "Slowly lowering a barbell down the thighs during an RDL is an ___ action for the hamstrings.",
+            "answer": "eccentric",
+            "altAnswers": [],
+            "hint": "Lengthening under control"
+          },
+          {
+            "sentence": "Holding a 30-second forearm plank with zero spinal movement is an ___ action for the core.",
+            "answer": "isometric",
+            "altAnswers": [],
+            "hint": "Fixed length, no motion"
+          }
+        ],
+        "shortAnswer": {
+          "q": "Why is eccentric training especially valuable in injury rehabilitation?",
+          "sampleAnswer": "Eccentric actions generate high force capacity under controlled lengthening, which builds tendon durability, hamstring resilience, and safe deceleration mechanics."
+        }
+      }
+    },
+    {
+      "id": "c6",
+      "number": 6,
+      "title": "Who Does What — The 4 Muscle Roles",
+      "image": {
+        "src": "https://placehold.co/900x400/ecfeff/155e75?text=Image+6.1%3A+The+4+Muscle+Roles+in+a+Standing+OHP",
+        "alt": "Diagram labeling deltoids (agonist), lats (antagonist), triceps (synergist), and core/glutes (fixators) during an overhead press.",
+        "caption": "Figure 6.1 — A muscle's role is not permanent; it changes depending on the exercise and movement phase."
+      },
+      "content": [
+        "1. Agonist (Prime Mover): The muscle(s) most directly responsible for producing the desired joint motion (e.g., deltoids in an Overhead Press). 2. Antagonist: The muscle(s) on the opposite side of the joint that lengthen/relax reciprocally—or contract to brake end-range motion (e.g., latissimus dorsi opposing shoulder elevation).",
+        "3. Synergist (Helper): Muscles that assist the agonist directly or neutralize unwanted secondary motions (e.g., triceps brachii assisting elbow extension). 4. Fixator (Stabilizer): Muscles that contract isometrically to lock down a nearby joint or torso segment so the agonist has a solid anchor (e.g., core cylinder & glutes during a standing press)."
+      ],
+      "formative": {
+        "trueFalse": [
+          {
+            "q": "Fixators contract isometrically to stabilize a nearby joint or torso segment so the agonist has a solid base.",
+            "answer": true,
+            "feedback": "True. Without fixator stability, force leaks out before reaching the load."
+          }
+        ],
+        "matching": {
+          "prompt": "Match each muscle group to its primary role during the concentric drive of a Standing Barbell Overhead Press:",
+          "pairs": [
+            {
+              "item": "Anterior & Lateral Deltoids",
+              "match": "Agonist (Prime Mover)"
+            },
+            {
+              "item": "Latissimus Dorsi",
+              "match": "Antagonist"
+            },
+            {
+              "item": "Triceps Brachii",
+              "match": "Synergist (Helper)"
+            },
+            {
+              "item": "Core Cylinder & Glutes",
+              "match": "Fixator (Stabilizer)"
+            }
+          ]
+        },
+        "shortAnswer": {
+          "q": "Can the same muscle act as an Agonist in one lift and an Antagonist in another? Give an example.",
+          "sampleAnswer": "Yes. The Latissimus Dorsi is the primary Agonist in a Lat Pulldown (shoulder adduction/extension) and acts as the Antagonist during an Overhead Press (opposing shoulder elevation/flexion)."
+        }
+      }
+    },
+    {
+      "id": "c7",
+      "number": 7,
+      "title": "Synthesis — The 6-Layer Lift Dissection",
+      "image": {
+        "src": "https://placehold.co/900x400/f1f5f9/0f172a?text=Image+7.1%3A+6-Layer+Biomechanical+Dissection+(Barbell+RDL)",
+        "alt": "Flowchart dissecting the Barbell RDL across direction, plane, joint actions, pattern, muscle actions, and muscle roles.",
+        "caption": "Figure 7.1 — Combining all six layers gives you a complete mechanical blueprint for any KP1 exercise."
+      },
+      "content": [
+        "Apply all six layers to the Barbell Romanian Deadlift (RDL): (1) Directional Orientation: load stays anterior to the spine, moving inferiorly then superiorly. (2) Plane of Motion: Sagittal plane. (3) Joint Actions (Concentric Drive): Hip extension with isometric neutral spine.",
+        "(4) Foundational Movement Pattern: Hip Hinge. (5) Muscle Actions: Eccentric lowering -> brief Isometric pause -> Concentric drive. (6) Muscle Roles: Agonists (Glutes, Hamstrings) | Antagonist (Hip Flexors/Quads) | Synergist (Adductor Magnus) | Fixators (Core, Erector Spinae, Lats, Forearm Flexors)."
+      ],
+      "formative": {
+        "shortAnswer": {
+          "q": "In your own words, list all 6 biomechanical layers you should walk through when analyzing any new resistance exercise.",
+          "sampleAnswer": "1. Directional Orientation, 2. Plane of Motion, 3. Joint Actions, 4. Foundational Movement Pattern, 5. Muscle Actions (Concentric/Eccentric/Isometric), and 6. Muscle Roles (Agonist/Antagonist/Synergist/Fixator)."
+        }
+      }
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What defines Anatomical Position?",
+      "back": "Standing tall, feet hip-width facing forward, arms at sides, palms facing forward (supinated)."
+    },
+    {
+      "front": "Proximal vs. Distal?",
+      "back": "Proximal = closer to the trunk/origin; Distal = farther away from the trunk/origin."
+    },
+    {
+      "front": "What are the 3 cardinal planes of motion?",
+      "back": "Sagittal (left/right, forward-back), Frontal (front/back, side-to-side), and Transverse (top/bottom, rotation)."
+    },
+    {
+      "front": "Sagittal plane joint-action pair at the ankle?",
+      "back": "Dorsiflexion (toes up) vs. Plantarflexion (toes pointed down)."
+    },
+    {
+      "front": "Name all 8 foundational movement patterns.",
+      "back": "Squat, Hip Hinge, Horizontal Push, Horizontal Pull, Vertical Push, Vertical Pull, Rotation/Anti-Rotation, and Bracing."
+    },
+    {
+      "front": "Biggest difference between a Squat and a Hip Hinge?",
+      "back": "Squat is knee-dominant (deep knee/hip/ankle bend); Hip Hinge is hip-dominant (minimal knee bend, vertical shins)."
+    },
+    {
+      "front": "Define Concentric, Eccentric, and Isometric muscle actions.",
+      "back": "Concentric = shortens (tension > load); Eccentric = lengthens under control (tension < load); Isometric = fixed length (tension = load)."
+    },
+    {
+      "front": "Give an example where the concentric phase moves the bar DOWNWARD.",
+      "back": "Cable Lat Pulldown — pulling the bar down shortens the latissimus dorsi."
+    },
+    {
+      "front": "What are the 4 muscle roles?",
+      "back": "Agonist (prime mover), Antagonist (opposes/brakes), Synergist (assists/neutralizes), and Fixator (isometric stabilizer)."
+    },
+    {
+      "front": "What are the 6 layers of a complete lift dissection?",
+      "back": "Direction -> Plane -> Joint Actions -> Movement Pattern -> Muscle Actions -> Muscle Roles."
+    }
+  ]
+}
