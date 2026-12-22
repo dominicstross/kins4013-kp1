@@ -19,7 +19,7 @@
     "posters": [
         {
             "phase": "1. Power Position (Mid-Thigh)",
-            "img": "C:/Users/ddstross/OneDrive - Southeastern University/_GitHub Repos/kins4013-kp1/images/jump_shrug_power_position.png",
+            "img": "images/jump_shrug_power_position.png",
             "caption": "Feet hip-width apart, knees slightly bent (~20–30°), torso leaned slightly forward (~10–15°). Bar resting tightly against the mid-thigh with elbows locked straight and lats engaged."
         },
         {
@@ -29,7 +29,7 @@
         },
         {
             "phase": "3. Soft Landing & Reset",
-            "img": "C:/Users/ddstross/OneDrive - Southeastern University/_GitHub Repos/kins4013-kp1/images/jump_shrug_soft_landing.png",
+            "img": "images/jump_shrug_soft_landing.png",
             "caption": "Barbell rides down smoothly against the thighs as the lifter absorbs ground reaction forces symmetrically through the midfoot, flexed knees, and hinged hips."
         }
     ],
@@ -44,7 +44,7 @@
             "number": 1,
             "title": "Purpose & Framework Placement",
             "image": {
-                "src": "C:/Users/ddstross/OneDrive - Southeastern University/_GitHub Repos/kins4013-kp1/images/jump_shrug_sideview.png",
+                "src": "images/jump_shrug_sideview.png",
                 "alt": "Side-view illustration of an athlete performing a barbell jump shrug in full triple extension (ankles, knees, hips extended) with straight arms and elevated shoulders.",
                 "caption": "Figure 1.1 — The Jump Shrug launches Phase 3 by turning slow hip-hinge strength into explosive vertical power."
             },
@@ -93,7 +93,7 @@
             "number": 2,
             "title": "Technical Execution (The 5-Step Setup)",
             "image": {
-                "src": "C:/Users/ddstross/OneDrive - Southeastern University/_GitHub Repos/kins4013-kp1/images/jump_shrug_5_step.jpeg",
+                "src": "images/jump_shrug_5_step.jpeg",
                 "alt": "Five-panel illustration showing the jump shrug from mid-thigh hang RDL position to explosive triple extension, forceful shrug, straight arms ('ropes'), and soft athletic quarter-squat landing.",
                 "caption": "Figure 2.1 — Jump violently through the floor with completely straight arms—let your hips throw the bar up."
             },
@@ -158,7 +158,7 @@
             "number": 3,
             "title": "Functional Anatomy (The 4 Muscle Roles)",
             "image": {
-                "src": "C:/Users/ddstross/OneDrive - Southeastern University/_GitHub Repos/kins4013-kp1/images/jump_shrug_anatomy.png",
+                "src": "images/jump_shrug_anatomy.png",
                 "alt": "Full-body muscle diagram highlighting the triple-extension chain (glutes, hamstrings, quadriceps, calves/gastrocnemius) plus the upper trapezius and core fixators.",
                 "caption": "Figure 3.1 — The entire posterior chain and legs fire violently together, capped off by an explosive trap shrug."
             },
@@ -234,7 +234,7 @@
             "number": 4,
             "title": "Biomechanical Foundations (The Force-Velocity Curve)",
             "image": {
-                "src": "C:/Users/ddstross/OneDrive - Southeastern University/_GitHub Repos/kins4013-kp1/images/jump_shrug_force_velocity.png",
+                "src": "images/jump_shrug_force_velocity.png",
                 "alt": "Graph of the Force-Velocity Curve showing Deadlift on the high-force/low-speed left side, Jump Shrug in the middle peak-power zone, and unloaded Vertical Jump on the high-speed/low-force right side.",
                 "caption": "Figure 4.1 — The Jump Shrug sits squarely in the middle peak-power zone of the Force-Velocity Curve."
             },
@@ -285,7 +285,7 @@
             "number": 5,
             "title": "Common Missteps, Faults & Coaching Cues",
             "image": {
-                "src": "C:/Users/ddstross/OneDrive - Southeastern University/_GitHub Repos/kins4013-kp1/images/jump_shrug_common_errors.png",
+                "src": "images/jump_shrug_common_errors.png",
                 "alt": "Three-panel illustration showing early elbow bending (power leak), stiff-legged heavy landing, and hips banging the bar forward away from the body.",
                 "caption": "Figure 5.1 — Watch for early arm bend, noisy landings, and horizontal bar banging."
             },
@@ -323,7 +323,7 @@
             "number": 6,
             "title": "Progressions & Regressions",
             "image": {
-                "src": "C:/Users/ddstross/OneDrive - Southeastern University/_GitHub Repos/kins4013-kp1/images/jump_shrug_regressions.png",
+                "src": "images/jump_shrug_regressions.png",
                 "alt": "Progression ladder moving from Bodyweight Countermovement Jump and Dumbbell/Trap Bar Jump Shrug to Barbell Jump Shrug, Hang High Pull, and Power Clean from Blocks.",
                 "caption": "Figure 6.1 — Master quiet bodyweight jumping before adding barbell speed or an Olympic catch."
             },
@@ -363,7 +363,7 @@
             "number": 7,
             "title": "Derivatives & Related Exercises ('The Family Tree')",
             "image": {
-                "src": "C:/Users/ddstross/OneDrive - Southeastern University/_GitHub Repos/kins4013-kp1/images/jump_shrug_family_tree.png",
+                "src": "images/jump_shrug_family_tree.png",
                 "alt": "Comparison grid showing four ballistic pulling variations: Barbell Jump Shrug, Trap Bar Jump, Hang High Pull, and Hang Power Clean.",
                 "caption": "Figure 7.1 — Every derivative tunes complexity, landing impact, or load placement."
             },
@@ -390,7 +390,7 @@
             "number": 8,
             "title": "Everyday, Tactical, Rehab & Performance Applications",
             "image": {
-                "src": "C:/Users/ddstross/OneDrive - Southeastern University/_GitHub Repos/kins4013-kp1/images/jump_shrug_adl.png",
+                "src": "images/jump_shrug_adl.png",
                 "alt": "Split panel showing a return-to-sport physical therapy patient sticking a quiet quarter-squat landing and a basketball/volleyball athlete performing a jump shrug.",
                 "caption": "Figure 8.1 — One ballistic pattern transfers across daily life, tactical duty, late-stage rehab, and sport."
             },

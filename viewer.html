@@ -577,7 +577,6 @@
             { file: "11.1_lat_pulldown.json", title: "Lat Pulldown" },
             { file: "5.2_jump_shrug.json", title: "Jump Shrug" },
             { file: "5.3_push_press.json", title: "Push Press" }
-
         ];
 
         const params = new URLSearchParams(window.location.search);
@@ -676,13 +675,13 @@
         async function init() {
             if (!jsonFile) return;
             try {
-                const res = await fetch('data/' + jsonFile);
-                if (!res.ok) throw new Error(`Could not load ${jsonFile}`);
+                const res = await fetch(`data/${jsonFile}`);
+                if (!res.ok) throw new Error(`Could not load data/${jsonFile}`);
                 const data = await res.json();
                 renderModule(data);
             } catch (err) {
                 document.getElementById("app").innerHTML =
-                    `<div class="concept-card"><h2>Error loading module</h2><p>${err.message}. Make sure <code>${jsonFile}</code> is in the same folder as <code>viewer.html</code>.</p></div>`;
+                    `<div class="concept-card"><h2>Error loading module</h2><p>${err.message}. Make sure <code>${jsonFile}</code> is in the <code>data/</code> folder.</p></div>`;
             }
         }
 
@@ -832,7 +831,7 @@
 
             let mediaHtml = "";
             if (options.videoUrl) {
-                mediaHtml += `<div class="video-wrap"><iframe src="${options.videoUrl}" title="Exercise Demonstration" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>`;
+                mediaHtml += `<div class="video-wrap"><iframe src="${options.videoUrl}" title="Exercise Demonstration" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>`;
             }
 
             const imgHtml = c.image ? `
