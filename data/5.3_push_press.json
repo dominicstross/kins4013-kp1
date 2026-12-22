@@ -19,17 +19,17 @@
     "posters": [
         {
             "phase": "1. Setup & Vertical Dip",
-            "img": "https://placehold.co/600x400/2a3b4c/ffffff?text=1.+Setup+%2F+Shallow+Dip",
+            "img": "images/push_press_setup_dip.png",
             "caption": "Bar resting on anterior deltoids/clavicle, elbows slightly ahead of the bar. Shallow 2–6 inch vertical dip with knees tracking over toes, weight centered over midfoot, and torso upright."
         },
         {
             "phase": "2. Explosive Drive & Transition",
-            "img": "https://placehold.co/600x400/2a3b4c/ffffff?text=2.+Drive+%2F+Transition",
+            "img": "images/push_press_drive_transition.png",
             "caption": "Violent upward reversal via simultaneous hip, knee, and ankle extension launches the bar off the shoulders. Arms take over seamlessly once lower-body extension peaks."
         },
         {
             "phase": "3. Dynamic Lockout",
-            "img": "https://placehold.co/600x400/2a3b4c/ffffff?text=3.+Terminal+Lockout",
+            "img": "images/push_press_lockout.png",
             "caption": "Elbows locked out straight, scapulae upwardly rotated, and head pushed gently forward so the barbell stacks vertically over the ears, shoulders, hips, and midfoot."
         }
     ],
@@ -44,7 +44,7 @@
             "number": 1,
             "title": "Purpose & Framework Placement",
             "image": {
-                "src": "https://placehold.co/900x400/fffbeb/92400e?text=Image+1.1%3A+The+Barbell+Push+Press+(Phase+3+Ballistic+Push)",
+                "src": "images/push_press_sideview.png",
                 "alt": "Side-view illustration of a lifter performing a barbell push press, transitioning from a vertical shallow dip to explosive leg drive and stacked overhead lockout.",
                 "caption": "Figure 1.1 — The Push Press completes Phase 3 by linking lower-body leg drive directly into an overhead lockout."
             },
@@ -90,7 +90,7 @@
             "number": 2,
             "title": "Technical Execution (The 5-Step Setup)",
             "image": {
-                "src": "https://placehold.co/900x400/eff6ff/1e3a8a?text=Image+2.1%3A+The+5-Step+Push+Press+Setup+(Front+Rack,+Vertical+Dip,+Explode,+Punch,+Lockout)",
+                "src": "images/push_press_5_step.png",
                 "alt": "Five-panel illustration showing the barbell push press from front-rack stance and shallow vertical dip to triple-extension drive, fast arm punch, and stacked overhead lockout.",
                 "caption": "Figure 2.1 — Keep the dip straight vertical like sliding your back down a wall—never tip your chest forward."
             },
@@ -151,7 +151,7 @@
             "number": 3,
             "title": "Functional Anatomy (The 4 Muscle Roles)",
             "image": {
-                "src": "https://placehold.co/900x400/f3e8ff/581c87?text=Image+3.1%3A+Push+Press+Anatomy+(Quads,+Glutes,+Calves,+Core,+Deltoids,+Triceps)",
+                "src": "images/push_press_anatomy.png",
                 "alt": "Full-body muscle diagram highlighting the lower-body launch chain (quads, glutes, calves), rigid core/upper-back fixators, and upper-body finishers (deltoids, triceps).",
                 "caption": "Figure 3.1 — Legs ignite the launch, core transfers the energy, and shoulders/triceps finish the lockout."
             },
@@ -226,7 +226,7 @@
             "number": 4,
             "title": "Biomechanical Foundations (Kinetic Chain & Vertical Line)",
             "image": {
-                "src": "https://placehold.co/900x400/fffbeb/92400e?text=Image+4.1%3A+Vertical+Dip+(Straight+Path)+vs.+Forward+Tip+(Missed+Bar+Path)",
+                "src": "images/push_press_kinetic_chain.png",
                 "alt": "Side-by-side line diagram showing a vertical dip launching the bar straight over the ears versus a forward-tipped chest launching the bar out in front of the forehead.",
                 "caption": "Figure 4.1 — The angle of your dip predicts the angle of your launch: dip forward, and the bar flies forward."
             },
@@ -277,7 +277,7 @@
             "number": 5,
             "title": "Common Missteps, Faults & Coaching Cues",
             "image": {
-                "src": "https://placehold.co/900x400/fef2f2/991b1b?text=Image+5.1%3A+Common+Push+Press+Errors+(Forward+Dip,+Too+Deep,+Early+Press,+Re-Dip)",
+                "src": "images/push_press_errors.png",
                 "alt": "Three-panel illustration showing forward chest tipping during the dip, pressing early with the arms before leg drive, and bending the knees again at the catch (push jerk).",
                 "caption": "Figure 5.1 — Watch for forward dips, overly deep dips, early arm pressing, and double-knee bending ('re-dipping')."
             },
@@ -320,7 +320,7 @@
             "number": 6,
             "title": "Progressions & Regressions",
             "image": {
-                "src": "https://placehold.co/900x400/ecfeff/155e75?text=Image+6.1%3A+Push+Press+Ladder+(DB+Push+Press+%E2%86%92+Landmine+%E2%86%92+BB+Push+Press+%E2%86%92+Push+Jerk)",
+                "src": "images/push_press_regression.png",
                 "alt": "Progression ladder moving from Dumbbell Push Press and Landmine Push Press to Barbell Push Press, Push Jerk, and Split Jerk.",
                 "caption": "Figure 6.1 — Scale wrist freedom, pressing angle, or catch speed to match every lifter."
             },
@@ -353,7 +353,7 @@
             "number": 7,
             "title": "Derivatives & Related Exercises ('The Family Tree')",
             "image": {
-                "src": "https://placehold.co/900x400/f1f5f9/0f172a?text=Image+7.1%3A+Explosive+Overhead+Family+Tree+(Strict+OHP,+Push+Press,+Push+Jerk,+Med+Ball+Throw)",
+                "src": "images/push_press_tree.png",
                 "alt": "Comparison grid showing four overhead pushing variations: Strict OHP, Barbell Push Press, Push Jerk, and Overhead Medicine Ball Push Throw.",
                 "caption": "Figure 7.1 — Every derivative tunes load, speed, or catching complexity along the overhead continuum."
             },
@@ -386,7 +386,7 @@
             "number": 8,
             "title": "Everyday, Tactical, Rehab & Performance Applications",
             "image": {
-                "src": "https://placehold.co/900x400/fffbeb/92400e?text=Image+8.1%3A+Push+Press+in+Everyday,+Tactical,+Rehab+%26+Performance",
+                "src": "images/push_press_adl.png",
                 "alt": "Split panel showing a physical therapy client practicing light overhead rhythm with a medicine ball and a shot-putter performing a barbell push press.",
                 "caption": "Figure 8.1 — One ballistic overhead pattern transfers across daily life, tactical duty, rehab, and sport."
             },
